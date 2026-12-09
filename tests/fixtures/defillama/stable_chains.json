@@ -1,0 +1,315 @@
+{
+  "data": [
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "5700929.954465212"
+      },
+      "name": "Manta"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": 0
+      },
+      "name": "ThunderCore"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "37023232.24667732"
+      },
+      "name": "Movement"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": 0
+      },
+      "name": "Shiden"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": 0
+      },
+      "name": "Corn"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "38772319.19333468"
+      },
+      "name": "Starknet"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "92482594149.91852",
+        "peggedRUB": "566589641.5725487",
+        "peggedCNY": "2249597.55",
+        "peggedEUR": "6492860.01826658"
+      },
+      "name": "Tron"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "706728.9900648578"
+      },
+      "name": "CORE"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "281367.45111632615"
+      },
+      "name": "ApeChain"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": 0,
+        "peggedSGD": "966226.533343912"
+      },
+      "name": "Zilliqa"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": 0
+      },
+      "name": "Evmos"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "729900.5709417185"
+      },
+      "name": "Peaq"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": 0
+      },
+      "name": "Milkomeda C1"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "507655387.680217",
+        "peggedEUR": "632618.4113685591"
+      },
+      "name": "Monad"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": 0
+      },
+      "name": "SX Network"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "807254971.8035771"
+      },
+      "name": "Aptos"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "28837252.09390898",
+        "peggedCHF": "3.594977574505936",
+        "peggedEUR": "1.5281919981993135"
+      },
+      "name": "Tezos"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "25557777.225250546"
+      },
+      "name": "PulseChain"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "239542.81586"
+      },
+      "name": "Kusama"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "11238409.96495137"
+      },
+      "name": "Immutable zkEVM"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "26062769.286998402",
+        "peggedAUD": "788.3940754516025",
+        "peggedCHF": "45046.883913010875",
+        "peggedSGD": "38564.021649999995"
+      },
+      "name": "Hedera"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "992.4810240973383",
+        "peggedVAR": 0
+      },
+      "name": "Loopring"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "114805545.52584939",
+        "peggedEUR": "402272.8650019135"
+      },
+      "name": "Algorand"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "2716022638.3679132",
+        "peggedVAR": "16103.242819172714",
+        "peggedEUR": "5984933.4061620515",
+        "peggedUAH": "3113.070939140966",
+        "peggedARS": "31474.393936741326",
+        "peggedGBP": "105206.36609705198",
+        "peggedCAD": "55051.39066498364",
+        "peggedCHF": "72195.35276801843",
+        "peggedSGD": "1668155.7012286559",
+        "peggedTRY": "47711.55195887769",
+        "peggedREAL": "6696648.009445352",
+        "peggedJPY": "7857560.219709439",
+        "peggedCLP": "15589.316701124859",
+        "peggedCOP": "2388862.0226290114",
+        "peggedMXN": "5571.119004708816",
+        "peggedPEN": "549.4358136025593",
+        "peggedAUD": "508043.6733917832",
+        "peggedKRW": "26542.64607400698",
+        "peggedBOB": "0.08327979136746667",
+        "peggedIDR": "3363.761712671435"
+      },
+      "name": "Polygon"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": 0
+      },
+      "name": "DefiChain"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "459022.8166289626"
+      },
+      "name": "MANTRA"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "59942259.78694286"
+      },
+      "name": "Unichain"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "5628929.427945245"
+      },
+      "name": "Metis"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "289591.64241009415"
+      },
+      "name": "Wanchain"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "35388264.65932084"
+      },
+      "name": "Kava"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "602291420.0504792"
+      },
+      "name": "Ink"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "155979135.21579048",
+        "peggedJPY": "3068286.3988905675"
+      },
+      "name": "Kaia"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "2139.2239523134153"
+      },
+      "name": "Reinetwork"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "57751013.79339689",
+        "peggedKRW": "312.730033547133"
+      },
+      "name": "Morph"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "13516163.004248494",
+        "peggedVAR": 0
+      },
+      "name": "Osmosis"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "3970568.083548273"
+      },
+      "name": "IoTeX"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "126881152619.76138",
+        "peggedVAR": "7593344.855236727",
+        "peggedEUR": "565701297.0483192",
+        "peggedJPY": "131137917.54620774",
+        "peggedCNY": "827500.6966870581",
+        "peggedGBP": "18342757.328194026",
+        "peggedCAD": "2651872.6668534507",
+        "peggedCHF": "30459820.958898667",
+        "peggedAUD": "6119742.077933195",
+        "peggedRUB": "9218810.468055807",
+        "peggedMXN": "1787689.9279198262",
+        "peggedSGD": "8924866.87236377",
+        "peggedTRY": "2567272.342692856",
+        "peggedARS": "6921010.085437916",
+        "peggedREAL": "2389061.5400650864",
+        "peggedCLP": "8654.616620597903",
+        "peggedCOP": "136646.62044690002",
+        "peggedPEN": "1421.1382852726156",
+        "peggedMYR": "206408.7464183381",
+        "peggedKRW": "191346.84449346515",
+        "peggedHKD": "8693828.539382558",
+        "peggedBOB": 0,
+        "peggedIDR": "107394.23837246922"
+      },
+      "name": "Ethereum"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "108400532.7258282",
+        "peggedAUD": "105717.9464423559"
+      },
+      "name": "XDC"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "55179049.16323147",
+        "peggedEUR": "193.1026134560048"
+      },
+      "name": "Cardano"
+    },
+    {
+      "totalCirculatingUSD": {
+        "peggedUSD": "36584285.56868757",
+        "peggedEUR": "157374.36462640736",
+        "peggedGBP": "29600.264888623424"
+      },
+      "name": "Linea"
+    }
+  ],
+  "provenance": {
+    "provider": "defillama",
+    "endpoint": "GET /stablecoinchains",
+    "fetched_at": "2026-12-07T01:08:43.346620Z",
+    "explorer_url": null
+  },
+  "request": {
+    "path": "/stablecoinchains",
+    "params": {}
+  },
+  "capture_note": "Excerpt of actual response; lists trimmed for offline normalization; never an HTTP simulation."
+}

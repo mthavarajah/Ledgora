@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "getBalance",
+    "address": "richxrG4HX8Fb8KaXndpKAB4xcgYe24arFu1hCfcXbV"
+  },
+  "provenance": {
+    "provider": "solana_rpc",
+    "endpoint": "getBalance",
+    "fetched_at": "2026-12-06T18:02:27.829267Z",
+    "explorer_url": null
+  },
+  "data": {
+    "context": {
+      "apiVersion": "4.5.0-rc.1",
+      "slot": 478275448
+    },
+    "value": 16356098215
+  }
+}

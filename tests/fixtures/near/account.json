@@ -1,0 +1,20 @@
+{
+  "request": {
+    "operation": "balance",
+    "address": "wrap.near"
+  },
+  "provenance": {
+    "provider": "nearblocks",
+    "endpoint": "GET /v3/accounts/wrap.near/balance",
+    "fetched_at": "2026-12-06T23:11:13.610039Z",
+    "explorer_url": null
+  },
+  "data": {
+    "data": {
+      "account_id": "wrap.near",
+      "amount": "36605622359356617977926652604058",
+      "amount_staked": "0",
+      "storage_usage": "170117711"
+    }
+  }
+}

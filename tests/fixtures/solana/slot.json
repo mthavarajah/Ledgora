@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "getSlot",
+    "address": null
+  },
+  "provenance": {
+    "provider": "solana_rpc",
+    "endpoint": "getSlot",
+    "fetched_at": "2026-12-06T18:02:30.230249Z",
+    "explorer_url": null
+  },
+  "data": 478275460
+}

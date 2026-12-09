@@ -1,0 +1,97 @@
+{
+  "request": {
+    "operation": "trx",
+    "address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+    "limit": 3
+  },
+  "provenance": {
+    "provider": "tronscan",
+    "endpoint": "GET /transfer/trx",
+    "fetched_at": "2026-12-06T23:11:19.981624Z",
+    "explorer_url": null
+  },
+  "data": {
+    "contractMap": {
+      "TU2MJ5Veik1LRAgjeSzEdvmDYx7mefJZvd": true,
+      "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5": true
+    },
+    "tokenInfo": {
+      "tokenId": "_",
+      "tokenAbbr": "trx",
+      "tokenName": "trx",
+      "tokenDecimal": 6,
+      "tokenCanShow": 1,
+      "tokenType": "trc10",
+      "tokenLogo": "https://static.tronscan.org/production/logo/trx.png",
+      "tokenLevel": "2",
+      "vip": true
+    },
+    "page_size": 3,
+    "code": 200,
+    "data": [
+      {
+        "amount": "1646626596571",
+        "block_timestamp": 1796591403000,
+        "block": 88638964,
+        "from": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+        "to": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+        "hash": "c71440c48f2f11198db170e6e9428e898fae6c40d98be762f75518131e08e225",
+        "internal_hash": "c71440c48f2f11198db170e6e9428e898fae6c40d98be762f75518131e08e225_000006",
+        "confirmed": 1,
+        "contract_type": "TriggerSmartContract",
+        "contractType": 31,
+        "internal_transaction": true,
+        "revert": 0,
+        "contract_ret": "SUCCESS",
+        "symbol": "",
+        "issue_address": "",
+        "decimals": 6,
+        "token_name": "",
+        "direction": 1,
+        "cheatStatus": false
+      },
+      {
+        "amount": "7672504031",
+        "block_timestamp": 1796591403000,
+        "block": 88638964,
+        "from": "TU2MJ5Veik1LRAgjeSzEdvmDYx7mefJZvd",
+        "to": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+        "hash": "c71440c48f2f11198db170e6e9428e898fae6c40d98be762f75518131e08e225",
+        "internal_hash": "c71440c48f2f11198db170e6e9428e898fae6c40d98be762f75518131e08e225_000004",
+        "confirmed": 1,
+        "contract_type": "TriggerSmartContract",
+        "contractType": 31,
+        "internal_transaction": true,
+        "revert": 0,
+        "contract_ret": "SUCCESS",
+        "symbol": "",
+        "issue_address": "",
+        "decimals": 6,
+        "token_name": "",
+        "direction": 2,
+        "cheatStatus": false
+      },
+      {
+        "amount": "786369077",
+        "block_timestamp": 1796589147000,
+        "block": 88638212,
+        "from": "TU2MJ5Veik1LRAgjeSzEdvmDYx7mefJZvd",
+        "to": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+        "hash": "28bee50c47d7acd43982f3de9b7a712b6340fe8d8efb6f1a703c89b14323f2a9",
+        "internal_hash": "28bee50c47d7acd43982f3de9b7a712b6340fe8d8efb6f1a703c89b14323f2a9_000004",
+        "confirmed": 1,
+        "contract_type": "TriggerSmartContract",
+        "contractType": 31,
+        "internal_transaction": true,
+        "revert": 0,
+        "contract_ret": "SUCCESS",
+        "symbol": "",
+        "issue_address": "",
+        "decimals": 6,
+        "token_name": "",
+        "direction": 2,
+        "cheatStatus": false
+      }
+    ]
+  }
+}

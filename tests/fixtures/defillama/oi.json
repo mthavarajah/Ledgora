@@ -1,0 +1,2092 @@
+{
+  "data": {
+    "totalDataChart": [],
+    "breakdown24h": null,
+    "breakdown30d": null,
+    "chain": null,
+    "allChains": [
+      "Hyperliquid L1",
+      "Derive V3",
+      "Solana",
+      "Arbitrum",
+      "zkLighter",
+      "GRVT",
+      "Robinhood Chain",
+      "Polygon",
+      "Paradex",
+      "Morph Tachyon",
+      "edgeX L1",
+      "Base",
+      "Ethereum",
+      "ValueChain",
+      "Arc",
+      "Ink",
+      "Orderly Network",
+      "dYdX",
+      "TxFlow",
+      "RISE",
+      "BULK",
+      "Zero",
+      "GateLayer",
+      "SX Rollup",
+      "ReyaChain",
+      "Bullet",
+      "BSC",
+      "Injective",
+      "Aptos",
+      "Sui",
+      "Jupnet",
+      "Katana",
+      "Avalanche",
+      "TON",
+      "N1",
+      "Hibachi",
+      "StandX",
+      "Flare",
+      "Monad",
+      "opBNB"
+    ],
+    "total24h": "13042463672.08",
+    "total48hto24h": "12860417183.08",
+    "totalLastFullDay": "9896774346.08",
+    "total7d": "91632850897.56001",
+    "total14dto7d": "96544550730.56001",
+    "total30d": "435858574399.9404",
+    "total60dto30d": "537929806778.2001",
+    "total1y": "4514792710154.552",
+    "total7DaysAgo": "13814302004.08",
+    "total30DaysAgo": 17303633851,
+    "totalAllTime": 0,
+    "change_1d": "1.42",
+    "change_7d": "-5.59",
+    "change_1m": "-24.63",
+    "change_7dover7d": "-5.09",
+    "change_30dover30d": "-18.97",
+    "protocols": [
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 0,
+        "total60dto30d": 0,
+        "total1y": 0,
+        "annualized1y": 0,
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "breakdown24h": {
+          "optimism": {
+            "Synthetix v1+v2": 0
+          }
+        },
+        "breakdown30d": {
+          "optimism": {
+            "Synthetix v1+v2": 0
+          }
+        },
+        "defillamaId": "115",
+        "name": "Synthetix v1+v2",
+        "displayName": "Synthetix v1+v2",
+        "module": "synthetix",
+        "category": "Synthetics",
+        "logo": "https://icons.llamao.fi/icons/protocols/synthetix",
+        "chains": [
+          "OP Mainnet"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/synthetix.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Fees paid by users",
+          "ProtocolRevenue": "Percentage of fees going to treasury",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#synthetix",
+        "slug": "synthetix-v1+v2",
+        "linkedProtocols": [
+          "Synthetix",
+          "Synthetix v1+v2",
+          "Synthetix V3",
+          "Synthetix V4"
+        ],
+        "id": "115"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "annualized1y": null,
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "144",
+        "name": "dYdX V3",
+        "displayName": "dYdX V3",
+        "module": "dydx",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/dydx-v3",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/1e8620166b5772c02e5e68e9dcd2cbb818724d69/dead/dexs/dydx",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#dydx",
+        "slug": "dydx-v3",
+        "linkedProtocols": [
+          "dYdX",
+          "dYdX V3",
+          "dYdX V4"
+        ],
+        "id": "144"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "annualized1y": null,
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "337",
+        "name": "GMX V1 EVM",
+        "displayName": "GMX V1 EVM",
+        "module": "gmx-derivatives",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/gmx-v1-evm",
+        "chains": [
+          "Arbitrum",
+          "Avalanche"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/907a33a21a905e24de53272e391f73b262898e8b/dexs/gmx-derivatives.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#gmx",
+        "slug": "gmx-v1-evm",
+        "linkedProtocols": [
+          "GMX",
+          "GMX V1 EVM",
+          "GMX EVM",
+          "GMX Solana"
+        ],
+        "id": "337"
+      },
+      {
+        "total24h": 298918895,
+        "total48hto24h": 298918895,
+        "total7d": 1821499923,
+        "total14dto7d": 2241252433,
+        "total30d": 9211214756,
+        "total60dto30d": 10748408391,
+        "total1y": 138697101505,
+        "annualized1y": "139078137498.1456",
+        "total7DaysAgo": 319546995,
+        "total30DaysAgo": 326084873,
+        "average1y": "381035993.1456044",
+        "monthlyAverage1y": "11598735631.352198",
+        "change_1d": 0,
+        "change_7d": "-6.46",
+        "change_1m": "-8.33",
+        "change_7dover7d": "-18.73",
+        "change_30dover30d": "-14.3",
+        "breakdown24h": {
+          "polygon": {
+            "Polymarket International": 298918895
+          }
+        },
+        "breakdown30d": {
+          "polygon": {
+            "Polymarket International": 9211214756
+          }
+        },
+        "defillamaId": "711",
+        "name": "Polymarket International",
+        "displayName": "Polymarket International",
+        "module": "polymarket-oi",
+        "category": "Prediction Market",
+        "logo": "https://icons.llamao.fi/icons/protocols/polymarket-international",
+        "chains": [
+          "Polygon"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/polymarket-oi.ts",
+        "methodology": {},
+        "parentProtocol": "parent#polymarket",
+        "slug": "polymarket-international",
+        "linkedProtocols": [
+          "Polymarket",
+          "Polymarket International",
+          "Polymarket US",
+          "Polymarket Perps"
+        ],
+        "id": "711"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": 12677211018,
+        "annualized1y": "26593000123.96552",
+        "average1y": "72857534.5862069",
+        "monthlyAverage1y": "2217783352.804138",
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "970",
+        "name": "Drift Trade",
+        "displayName": "Drift Trade",
+        "module": "drift-trade",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/drift-trade",
+        "chains": [
+          "Solana"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/79df3bd74a7bab0e7f6358ec4b7d9c6991da159b/open-interest/drift-trade.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#drift",
+        "slug": "drift-trade",
+        "linkedProtocols": [
+          "Drift",
+          "Drift Trade",
+          "Velocity"
+        ],
+        "id": "970"
+      },
+      {
+        "total24h": 2582927,
+        "total48hto24h": 2502286,
+        "totalLastFullDay": 2582927,
+        "total7d": 17959070,
+        "total14dto7d": 23028121,
+        "total30d": 81244816,
+        "total60dto30d": 70252372,
+        "total1y": 1034314330,
+        "annualized1y": "1906690557.8282828",
+        "total7DaysAgo": 2633395,
+        "total30DaysAgo": 2376324,
+        "average1y": "5223809.747474748",
+        "monthlyAverage1y": "159012768.71313134",
+        "change_1d": "3.22",
+        "change_7d": "-1.92",
+        "change_1m": "8.69",
+        "change_7dover7d": "-22.01",
+        "change_30dover30d": "15.65",
+        "breakdown24h": {
+          "megaeth": {
+            "Gains Network": 197
+          },
+          "base": {
+            "Gains Network": 664878
+          },
+          "arbitrum": {
+            "Gains Network": 1852649
+          },
+          "apechain": {
+            "Gains Network": 0
+          },
+          "polygon": {
+            "Gains Network": 65203
+          }
+        },
+        "breakdown30d": {
+          "arbitrum": {
+            "Gains Network": 60463211
+          },
+          "megaeth": {
+            "Gains Network": 27124
+          },
+          "polygon": {
+            "Gains Network": 2009606
+          },
+          "base": {
+            "Gains Network": 18744875
+          },
+          "apechain": {
+            "Gains Network": 0
+          }
+        },
+        "defillamaId": "1018",
+        "name": "Gains Network",
+        "displayName": "Gains Network",
+        "module": "gains-network",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/gains-network",
+        "chains": [
+          "MegaETH",
+          "Base",
+          "Polygon",
+          "ApeChain",
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/gains-network.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "slug": "gains-network",
+        "id": "1018"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "annualized1y": null,
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "1878",
+        "name": "ApeX Pro",
+        "displayName": "ApeX Pro",
+        "module": "apex",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/apex-protocol",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/1e8620166b5772c02e5e68e9dcd2cbb818724d69/dead/dexs/apex",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#apex-protocol",
+        "slug": "apex-pro",
+        "linkedProtocols": [
+          "ApeX Protocol",
+          "ApeX Pro",
+          "Apex Omni"
+        ],
+        "id": "1878"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total60dto30d": 30723,
+        "total1y": 151463,
+        "annualized1y": "376081.59863945574",
+        "average1y": "1030.360544217687",
+        "monthlyAverage1y": "31364.174965986393",
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "2001",
+        "name": "Demex Perp",
+        "displayName": "Demex Perp",
+        "module": "demex-perp",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/demex-perp",
+        "chains": [
+          "Carbon"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/demex-perp.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#demex",
+        "slug": "demex-perp",
+        "linkedProtocols": [
+          "Demex",
+          "Demex Perp"
+        ],
+        "id": "2001"
+      },
+      {
+        "total24h": 12711,
+        "total48hto24h": 9522,
+        "totalLastFullDay": 12711,
+        "total7d": 737318,
+        "total14dto7d": 744744,
+        "total30d": 4149643,
+        "total60dto30d": 5903283,
+        "total1y": 21721458,
+        "annualized1y": "67763522.82051282",
+        "total7DaysAgo": 98477,
+        "total30DaysAgo": 160039,
+        "average1y": "185653.4871794872",
+        "monthlyAverage1y": "5651292.1497435905",
+        "change_1d": "33.49",
+        "change_7d": "-87.09",
+        "change_1m": "-92.06",
+        "change_7dover7d": -1,
+        "change_30dover30d": "-29.71",
+        "breakdown24h": {
+          "optimism": {
+            "MUX Perps": 11
+          },
+          "fantom": {
+            "MUX Perps": 0
+          },
+          "avax": {
+            "MUX Perps": 43
+          },
+          "arbitrum": {
+            "MUX Perps": 12449
+          },
+          "bsc": {
+            "MUX Perps": 208
+          }
+        },
+        "breakdown30d": {
+          "fantom": {
+            "MUX Perps": 0
+          },
+          "bsc": {
+            "MUX Perps": 77517
+          },
+          "optimism": {
+            "MUX Perps": 634
+          },
+          "avax": {
+            "MUX Perps": 33294
+          },
+          "arbitrum": {
+            "MUX Perps": 4038198
+          }
+        },
+        "defillamaId": "2254",
+        "name": "MUX Perps",
+        "displayName": "MUX Perps",
+        "module": "mux-protocol-oi",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/mux-perps",
+        "chains": [
+          "Avalanche",
+          "Arbitrum",
+          "BSC",
+          "OP Mainnet",
+          "Fantom"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/mux-protocol-oi.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#mux-protocol",
+        "slug": "mux-perps",
+        "linkedProtocols": [
+          "MUX Protocol",
+          "MUX Perps"
+        ],
+        "id": "2254"
+      },
+      {
+        "total24h": 7498238,
+        "total48hto24h": 7061212,
+        "totalLastFullDay": 7498238,
+        "total7d": 56484762,
+        "total14dto7d": 59637249,
+        "total30d": 264422553,
+        "total60dto30d": 341333039,
+        "total1y": 3783514487,
+        "annualized1y": 3783514487,
+        "total7DaysAgo": 8539678,
+        "total30DaysAgo": 10535417,
+        "average1y": "10365793.115068493",
+        "monthlyAverage1y": "315534742.42268497",
+        "change_1d": "6.19",
+        "change_7d": "-12.2",
+        "change_1m": "-28.83",
+        "change_7dover7d": "-5.29",
+        "change_30dover30d": "-22.53",
+        "breakdown24h": {
+          "ethereum": {
+            "Aevo Perps": 7498238
+          }
+        },
+        "breakdown30d": {
+          "ethereum": {
+            "Aevo Perps": 264422553
+          }
+        },
+        "defillamaId": "2797",
+        "name": "Aevo Perps",
+        "displayName": "Aevo Perps",
+        "module": "aevo-perps-oi",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/aevo-perps",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/aevo-perps-oi.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#aevo",
+        "slug": "aevo-perps",
+        "linkedProtocols": [
+          "Aevo",
+          "Aevo Perps",
+          "Aevo Options"
+        ],
+        "id": "2797"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "annualized1y": null,
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "2886",
+        "name": "RabbitX",
+        "displayName": "RabbitX",
+        "module": "rabbitx",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/rabbitx",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/1e8620166b5772c02e5e68e9dcd2cbb818724d69/dead/dexs/rabbitx",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#rabbitx-fusion",
+        "slug": "rabbitx",
+        "linkedProtocols": [
+          "RabbitX Fusion",
+          "RabbitX"
+        ],
+        "id": "2886"
+      },
+      {
+        "total24h": 1586,
+        "total48hto24h": 1053,
+        "totalLastFullDay": 1586,
+        "total7d": 20334,
+        "total14dto7d": 26618,
+        "total30d": 92138,
+        "total60dto30d": 43191,
+        "total1y": 36567257,
+        "annualized1y": "86669148.08441558",
+        "total7DaysAgo": 1964,
+        "total30DaysAgo": 3618,
+        "average1y": "237449.72077922078",
+        "monthlyAverage1y": "7227969.500519481",
+        "change_1d": "50.62",
+        "change_7d": "-19.25",
+        "change_1m": "-56.16",
+        "change_7dover7d": "-23.61",
+        "change_30dover30d": "113.33",
+        "breakdown24h": {
+          "wc": {
+            "HoldStation DeFutures": 1586
+          }
+        },
+        "breakdown30d": {
+          "wc": {
+            "HoldStation DeFutures": 92138
+          }
+        },
+        "defillamaId": "2959",
+        "name": "HoldStation DeFutures",
+        "displayName": "HoldStation DeFutures",
+        "module": "holdstation-defutures-oi",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/holdstation-defutures",
+        "chains": [
+          "BSC",
+          "World Chain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/holdstation-defutures-oi.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "OpenInterest": "Leveraged notional of open trader positions, read from the Holdstation trading storage contract at the end of the period and valued at the collateral price (WLD on World Chain, USD stablecoins on BSC). Long and short are averaged into one figure because traders trade against the vault and there is no single-sided field."
+        },
+        "parentProtocol": "parent#holdstation",
+        "slug": "holdstation-defutures",
+        "linkedProtocols": [
+          "Holdstation",
+          "HoldStation DeFutures"
+        ],
+        "id": "2959"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": 168548892,
+        "annualized1y": "288827913.52112675",
+        "average1y": "791309.352112676",
+        "monthlyAverage1y": "24087456.678309858",
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "2982",
+        "name": "Satori Perp",
+        "displayName": "Satori Perp",
+        "module": "satori-oi",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/satori-perp",
+        "chains": [
+          "Satori",
+          "Polygon zkEVM"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/79df3bd74a7bab0e7f6358ec4b7d9c6991da159b/open-interest/satori-oi.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#satori-finance",
+        "slug": "satori-perp",
+        "linkedProtocols": [
+          "Satori Finance",
+          "Satori Perp"
+        ],
+        "id": "2982"
+      },
+      {
+        "total24h": 5077,
+        "total48hto24h": 5077,
+        "totalLastFullDay": 5077,
+        "total7d": 35539,
+        "total14dto7d": 35539,
+        "total30d": 152310,
+        "total60dto30d": 152310,
+        "total1y": 1690486,
+        "annualized1y": "2195827.0106761567",
+        "total7DaysAgo": 5077,
+        "total30DaysAgo": 5077,
+        "average1y": "6015.964412811388",
+        "monthlyAverage1y": "183125.95672597864",
+        "change_1d": 0,
+        "change_7d": 0,
+        "change_1m": 0,
+        "change_7dover7d": 0,
+        "change_30dover30d": 0,
+        "breakdown24h": {
+          "optimism": {
+            "Pika V4": 5077
+          }
+        },
+        "breakdown30d": {
+          "optimism": {
+            "Pika V4": 152310
+          }
+        },
+        "defillamaId": "3281",
+        "name": "Pika V4",
+        "displayName": "Pika V4",
+        "module": "pika-v4",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/pika-v4",
+        "chains": [
+          "OP Mainnet"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/pika-v4.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#pika-protocol",
+        "slug": "pika-v4",
+        "linkedProtocols": [
+          "Pika Protocol",
+          "Pika V4"
+        ],
+        "id": "3281"
+      },
+      {
+        "total24h": 448717,
+        "total48hto24h": 450343,
+        "totalLastFullDay": 448717,
+        "total7d": 3174509,
+        "total14dto7d": 3273116,
+        "total30d": 14119385,
+        "total60dto30d": 14562874,
+        "total1y": 104038470,
+        "annualized1y": "189870207.75",
+        "total7DaysAgo": 464644,
+        "total30DaysAgo": 489313,
+        "average1y": "520192.35",
+        "monthlyAverage1y": "15834655.134",
+        "change_1d": "-0.36",
+        "change_7d": "-3.43",
+        "change_1m": "-8.3",
+        "change_7dover7d": "-3.01",
+        "change_30dover30d": "-3.05",
+        "breakdown24h": {
+          "op_bnb": {
+            "KiloEx": 62337
+          },
+          "base": {
+            "KiloEx": 156348
+          },
+          "bsc": {
+            "KiloEx": 230032
+          }
+        },
+        "breakdown30d": {
+          "base": {
+            "KiloEx": 5127163
+          },
+          "op_bnb": {
+            "KiloEx": 2048611
+          },
+          "bsc": {
+            "KiloEx": 6943611
+          }
+        },
+        "defillamaId": "3329",
+        "name": "KiloEx",
+        "displayName": "KiloEx",
+        "module": "kiloex",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/kiloex",
+        "chains": [
+          "Base",
+          "Manta",
+          "opBNB",
+          "BSC"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/kiloex.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "slug": "kiloex",
+        "id": "3329"
+      },
+      {
+        "total24h": 33718257,
+        "total48hto24h": 31098199,
+        "totalLastFullDay": 33718257,
+        "total7d": 256036563,
+        "total14dto7d": 285324638,
+        "total30d": 1284497704,
+        "total60dto30d": 1753292367,
+        "total1y": 26759750920,
+        "annualized1y": "26833266719.23077",
+        "total7DaysAgo": 40866627,
+        "total30DaysAgo": 56385559,
+        "average1y": "73515799.23076923",
+        "monthlyAverage1y": "2237820928.5846157",
+        "change_1d": "8.43",
+        "change_7d": "-17.49",
+        "change_1m": "-40.2",
+        "change_7dover7d": "-10.26",
+        "change_30dover30d": "-26.74",
+        "breakdown24h": {
+          "arbitrum": {
+            "GMX EVM": 33235792
+          },
+          "megaeth": {
+            "GMX EVM": 3188
+          },
+          "avax": {
+            "GMX EVM": 479277
+          }
+        },
+        "breakdown30d": {
+          "avax": {
+            "GMX EVM": 53813830
+          },
+          "arbitrum": {
+            "GMX EVM": 1230536145
+          },
+          "megaeth": {
+            "GMX EVM": 147729
+          }
+        },
+        "defillamaId": "3365",
+        "name": "GMX EVM",
+        "displayName": "GMX EVM",
+        "module": "gmx-v2-gmx-v2-trade",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/gmx-evm",
+        "chains": [
+          "Arbitrum",
+          "Avalanche",
+          "MegaETH"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/gmx-v2-gmx-v2-trade.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#gmx",
+        "slug": "gmx-evm",
+        "linkedProtocols": [
+          "GMX",
+          "GMX V1 EVM",
+          "GMX EVM",
+          "GMX Solana"
+        ],
+        "id": "3365"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "annualized1y": null,
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "3373",
+        "name": "SwapBased Perp",
+        "displayName": "SwapBased Perp",
+        "module": "swapbased-perps",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/swapbased-perp",
+        "chains": [
+          "Base"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/79df3bd74a7bab0e7f6358ec4b7d9c6991da159b/dexs/swapbased-perps.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#swapbased",
+        "slug": "swapbased-perp",
+        "linkedProtocols": [
+          "SwapBased",
+          "SwapBased Perp"
+        ],
+        "id": "3373"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": 24456,
+        "annualized1y": 2231610,
+        "average1y": 6114,
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "3530",
+        "name": "BMX Classic Perps",
+        "displayName": "BMX Classic Perps",
+        "module": "bmx-derivatives",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/bmx-classic-perps",
+        "chains": [
+          "Base",
+          "Mode"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/79df3bd74a7bab0e7f6358ec4b7d9c6991da159b/dexs/bmx-derivatives.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#bmx",
+        "slug": "bmx-classic-perps",
+        "linkedProtocols": [
+          "BMX",
+          "BMX Classic Perps"
+        ],
+        "id": "3530"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 0,
+        "total60dto30d": 0,
+        "total1y": 76126896,
+        "annualized1y": "81009670.67055394",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "average1y": "221944.30320699708",
+        "monthlyAverage1y": "6755984.589620992",
+        "breakdown24h": {
+          "bsc": {
+            "THENA PERPS": 0
+          }
+        },
+        "breakdown30d": {
+          "bsc": {
+            "THENA PERPS": 0
+          }
+        },
+        "defillamaId": "3537",
+        "name": "THENA PERPS",
+        "displayName": "THENA PERPS",
+        "module": "thena-perps",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/thena-perps",
+        "chains": [
+          "BSC"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/factory/symmio.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "builder code fees from Symmio Perps Trades.",
+          "Revenue": "builder code revenue from Symmio Perps Trades.",
+          "ProtocolRevenue": "builder code revenue from Symmio Perps Trades.",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "Volume": "builder code volume from Symmio Perps Trades.",
+          "OpenInterest": "builder code openInterest from Symmio Perps Trades."
+        },
+        "parentProtocol": "parent#thena",
+        "slug": "thena-perps",
+        "linkedProtocols": [
+          "THENA",
+          "THENA PERPS"
+        ],
+        "doublecounted": true,
+        "id": "3537"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "total7d": 0,
+        "total14dto7d": 6213488,
+        "total30d": 6213488,
+        "total60dto30d": 0,
+        "total1y": 2913017504,
+        "annualized1y": "2921020299.3406596",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "average1y": "8002795.340659341",
+        "monthlyAverage1y": "243605090.16967034",
+        "change_7dover7d": -100,
+        "breakdown24h": {
+          "arbitrum": {
+            "Contango V2": 0
+          },
+          "optimism": {
+            "Contango V2": 0
+          },
+          "ethereum": {
+            "Contango V2": 0
+          },
+          "avax": {
+            "Contango V2": 0
+          },
+          "linea": {
+            "Contango V2": 0
+          },
+          "bsc": {
+            "Contango V2": 0
+          },
+          "base": {
+            "Contango V2": 0
+          },
+          "polygon": {
+            "Contango V2": 0
+          },
+          "xdai": {
+            "Contango V2": 0
+          },
+          "scroll": {
+            "Contango V2": 0
+          }
+        },
+        "breakdown30d": {
+          "arbitrum": {
+            "Contango V2": 6008448
+          },
+          "ethereum": {
+            "Contango V2": 0
+          },
+          "polygon": {
+            "Contango V2": 205040
+          },
+          "optimism": {
+            "Contango V2": 0
+          },
+          "avax": {
+            "Contango V2": 0
+          },
+          "linea": {
+            "Contango V2": 0
+          },
+          "base": {
+            "Contango V2": 0
+          },
+          "bsc": {
+            "Contango V2": 0
+          },
+          "scroll": {
+            "Contango V2": 0
+          },
+          "xdai": {
+            "Contango V2": 0
+          }
+        },
+        "defillamaId": "3602",
+        "name": "Contango V2",
+        "displayName": "Contango V2",
+        "module": "contango",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/contango-v2",
+        "chains": [
+          "Arbitrum",
+          "Ethereum",
+          "OP Mainnet",
+          "Polygon",
+          "Gnosis",
+          "Base",
+          "Avalanche",
+          "Linea",
+          "BSC",
+          "Scroll"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/dexs/contango",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#contango",
+        "slug": "contango-v2",
+        "linkedProtocols": [
+          "Contango",
+          "Contango V2"
+        ],
+        "id": "3602"
+      },
+      {
+        "total24h": 461522,
+        "total48hto24h": 457089,
+        "totalLastFullDay": 461522,
+        "total7d": 2913346,
+        "total14dto7d": 2728461,
+        "total30d": 13119443,
+        "total60dto30d": 18119942,
+        "total1y": 106162618,
+        "annualized1y": "199738946.2371134",
+        "total7DaysAgo": 385669,
+        "total30DaysAgo": 599358,
+        "average1y": "547229.9896907216",
+        "monthlyAverage1y": "16657680.886185566",
+        "change_1d": "0.97",
+        "change_7d": "19.67",
+        "change_1m": -23,
+        "change_7dover7d": "6.78",
+        "change_30dover30d": "-27.6",
+        "breakdown24h": {
+          "ton": {
+            "Storm Trade": 461522
+          }
+        },
+        "breakdown30d": {
+          "ton": {
+            "Storm Trade": 13119443
+          }
+        },
+        "defillamaId": "3883",
+        "name": "Storm Trade",
+        "displayName": "Storm Trade",
+        "module": "stormtrade-oi",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/storm-trade",
+        "chains": [
+          "TON"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/stormtrade-oi.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "slug": "storm-trade",
+        "id": "3883"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total60dto30d": 84630604,
+        "total1y": 11740849369,
+        "annualized1y": "14004607907.46732",
+        "average1y": "38368788.7875817",
+        "monthlyAverage1y": "1167945930.693987",
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "3923",
+        "name": "Derive V2",
+        "displayName": "Derive V2",
+        "module": "lyra-v2",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/derive",
+        "chains": [
+          "Derive Chain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/c6dbda42d2466dd673b7432a4ff16dc38d1132e1/open-interest/lyra-v2.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#lyra",
+        "slug": "derive-v2",
+        "linkedProtocols": [
+          "Derive",
+          "Derive V2",
+          "Derive Options",
+          "Derive V3 Perps",
+          "Derive V3 Options"
+        ],
+        "id": "3923"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": 3055347,
+        "annualized1y": "13940020.6875",
+        "average1y": "38191.8375",
+        "monthlyAverage1y": "1162559.5335000001",
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "4026",
+        "name": "FWX Derivatives",
+        "displayName": "FWX Derivatives",
+        "module": "fwx",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/fwx",
+        "chains": [
+          "Avalanche",
+          "BSC",
+          "Base"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/79df3bd74a7bab0e7f6358ec4b7d9c6991da159b/dexs/fwx",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#fwx",
+        "slug": "fwx-derivatives",
+        "linkedProtocols": [
+          "FWX",
+          "FWX Derivatives"
+        ],
+        "id": "4026"
+      },
+      {
+        "total24h": 19108860,
+        "total48hto24h": 31393065,
+        "totalLastFullDay": 19108860,
+        "total7d": 184515188,
+        "total14dto7d": 252426105,
+        "total30d": 1102001691,
+        "total60dto30d": 1326602120,
+        "total1y": 21487233942,
+        "annualized1y": 21487233942,
+        "total7DaysAgo": 30046448,
+        "total30DaysAgo": 43580673,
+        "average1y": "58869134.087671235",
+        "monthlyAverage1y": "1791976441.6287124",
+        "change_1d": "-39.13",
+        "change_7d": "-36.4",
+        "change_1m": "-56.15",
+        "change_7dover7d": "-26.9",
+        "change_30dover30d": "-16.93",
+        "breakdown24h": {
+          "dydx": {
+            "dYdX V4": 19108860
+          }
+        },
+        "breakdown30d": {
+          "dydx": {
+            "dYdX V4": 1102001691
+          }
+        },
+        "defillamaId": "4067",
+        "name": "dYdX V4",
+        "displayName": "dYdX V4",
+        "module": "dydx-v4",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/dydx-v4",
+        "chains": [
+          "dYdX"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/dexs/dydx-v4",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#dydx",
+        "slug": "dydx-v4",
+        "linkedProtocols": [
+          "dYdX",
+          "dYdX V3",
+          "dYdX V4"
+        ],
+        "id": "4067"
+      },
+      {
+        "total24h": 32357202,
+        "total48hto24h": 32357202,
+        "total7d": 342796899,
+        "total14dto7d": 452965640,
+        "total30d": 1501141887,
+        "total60dto30d": 1284251767,
+        "total1y": 20340588109,
+        "annualized1y": "20396468845.563187",
+        "total7DaysAgo": 68328096,
+        "total30DaysAgo": 42405787,
+        "average1y": "55880736.56318682",
+        "monthlyAverage1y": "1701009620.9834068",
+        "change_1d": 0,
+        "change_7d": "-52.64",
+        "change_1m": "-23.7",
+        "change_7dover7d": "-24.32",
+        "change_30dover30d": "16.89",
+        "breakdown24h": {
+          "solana": {
+            "Jupiter Perpetual Exchange": 32357202
+          }
+        },
+        "breakdown30d": {
+          "solana": {
+            "Jupiter Perpetual Exchange": 1501141887
+          }
+        },
+        "defillamaId": "4077",
+        "name": "Jupiter Perpetual Exchange",
+        "displayName": "Jupiter Perpetual Exchange",
+        "module": "jupiter-perpetual-oi",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/jupiter-perpetual-exchange",
+        "chains": [
+          "Solana"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/jupiter-perpetual-oi.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#jupiter",
+        "slug": "jupiter-perpetual-exchange",
+        "linkedProtocols": [
+          "Jupiter",
+          "Jupiter Perpetual Exchange"
+        ],
+        "id": "4077"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": 88588353,
+        "annualized1y": "256624990.8333333",
+        "average1y": "703082.1666666666",
+        "monthlyAverage1y": "21401821.153333332",
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "4107",
+        "name": "FlashTrade",
+        "displayName": "FlashTrade",
+        "module": "flashtrade-oi",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/flashtrade",
+        "chains": [
+          "Solana"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/f87f9543a7906b671a14395ef1e44db86a181100/open-interest/flashtrade-oi.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "slug": "flashtrade",
+        "id": "4107"
+      },
+      {
+        "total24h": 69066406,
+        "total48hto24h": 69066406,
+        "total7d": 493650528,
+        "total14dto7d": 435963145,
+        "total30d": 2189112556,
+        "total60dto30d": 2233690115,
+        "total1y": 11206486181,
+        "annualized1y": "11237273230.947802",
+        "total7DaysAgo": 56074569,
+        "total30DaysAgo": 67697946,
+        "average1y": "30787049.947802197",
+        "monthlyAverage1y": "937157800.411099",
+        "change_1d": 0,
+        "change_7d": "23.17",
+        "change_1m": "2.02",
+        "change_7dover7d": "13.23",
+        "change_30dover30d": -2,
+        "breakdown24h": {
+          "base": {
+            "Veranta": 69066406
+          }
+        },
+        "breakdown30d": {
+          "base": {
+            "Veranta": 2189112556
+          }
+        },
+        "defillamaId": "4108",
+        "name": "Veranta",
+        "displayName": "Veranta",
+        "module": "avantis",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/veranta",
+        "chains": [
+          "Base"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/dexs/avantis",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "Volume": "Notional size (collateral x leverage) of every trade: opens, closes, partial closes, take-profits, stop-losses, liquidations, TWAP slices and position increases.",
+          "OpenInterest": "Notional size of all open long and short positions at the end of the day, read from the protocol's contracts on Base."
+        },
+        "slug": "veranta",
+        "id": "4108"
+      },
+      {
+        "total24h": 940188,
+        "total48hto24h": 647644,
+        "totalLastFullDay": 940188,
+        "total7d": 6278935,
+        "total14dto7d": 6098825,
+        "total30d": 29267957,
+        "total60dto30d": 34792633,
+        "total1y": 457364720,
+        "annualized1y": 457364720,
+        "total7DaysAgo": 519500,
+        "total30DaysAgo": 995559,
+        "average1y": "1253054.0273972603",
+        "monthlyAverage1y": "38142964.59397261",
+        "change_1d": "45.17",
+        "change_7d": "80.98",
+        "change_1m": "-5.56",
+        "change_7dover7d": "2.95",
+        "change_30dover30d": "-15.88",
+        "breakdown24h": {
+          "base": {
+            "SynFutures V3": 940188
+          }
+        },
+        "breakdown30d": {
+          "base": {
+            "SynFutures V3": 29267957
+          }
+        },
+        "defillamaId": "4215",
+        "name": "SynFutures V3",
+        "displayName": "SynFutures V3",
+        "module": "synfutures-v3",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/synfutures.svg",
+        "chains": [
+          "Blast",
+          "Base"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/synfutures-v3.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#synfutures",
+        "slug": "synfutures-v3",
+        "linkedProtocols": [
+          "SynFutures",
+          "SynFutures V3"
+        ],
+        "id": "4215"
+      },
+      {
+        "total24h": 10,
+        "total48hto24h": 20,
+        "totalLastFullDay": 10,
+        "total7d": 130,
+        "total14dto7d": 140,
+        "total30d": 661,
+        "total60dto30d": 1554,
+        "total1y": 286715757,
+        "annualized1y": "317125003.9545455",
+        "total7DaysAgo": 20,
+        "total30DaysAgo": 21,
+        "average1y": "868835.6272727273",
+        "monthlyAverage1y": "26447356.49418182",
+        "change_1d": -50,
+        "change_7d": -50,
+        "change_1m": "-52.38",
+        "change_7dover7d": "-7.14",
+        "change_30dover30d": "-57.46",
+        "breakdown24h": {
+          "arbitrum": {
+            "MYX Finance": 0
+          },
+          "op_bnb": {
+            "MYX Finance": 0
+          },
+          "linea": {
+            "MYX Finance": 0
+          },
+          "bsc": {
+            "MYX Finance": 10
+          }
+        },
+        "breakdown30d": {
+          "arbitrum": {
+            "MYX Finance": 0
+          },
+          "bsc": {
+            "MYX Finance": 661
+          },
+          "linea": {
+            "MYX Finance": 0
+          },
+          "op_bnb": {
+            "MYX Finance": 0
+          }
+        },
+        "defillamaId": "4319",
+        "name": "MYX Finance",
+        "displayName": "MYX Finance",
+        "module": "myx-finance",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/myx-finance",
+        "chains": [
+          "BSC",
+          "Arbitrum",
+          "Linea",
+          "opBNB"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/myx-finance.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "slug": "myx-finance",
+        "id": "4319"
+      },
+      {
+        "total24h": 70226274,
+        "total48hto24h": 68109134,
+        "totalLastFullDay": 70226274,
+        "total7d": 510965945,
+        "total14dto7d": 524928976,
+        "total30d": 2316275261,
+        "total60dto30d": 2711054049,
+        "total1y": 25067573512,
+        "annualized1y": 25067573512,
+        "total7DaysAgo": 74100560,
+        "total30DaysAgo": 83929768,
+        "average1y": "68678283.59452055",
+        "monthlyAverage1y": "2090566952.6172059",
+        "change_1d": "3.11",
+        "change_7d": "-5.23",
+        "change_1m": "-16.33",
+        "change_7dover7d": "-2.66",
+        "change_30dover30d": "-14.56",
+        "breakdown24h": {
+          "off_chain": {
+            "Vest Markets": 70226274
+          }
+        },
+        "breakdown30d": {
+          "off_chain": {
+            "Vest Markets": 2316275261
+          }
+        },
+        "defillamaId": "4400",
+        "name": "Vest Markets",
+        "displayName": "Vest Markets",
+        "module": "vest-markets",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/vest-markets",
+        "chains": [
+          "Off Chain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/vest-markets.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "slug": "vest-markets",
+        "id": "4400"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "annualized1y": null,
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "4446",
+        "name": "Synthetix V3",
+        "displayName": "Synthetix V3",
+        "module": "synthetix-v3",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/synthetix-v3",
+        "chains": [
+          "Base",
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/79df3bd74a7bab0e7f6358ec4b7d9c6991da159b/open-interest/synthetix-v3.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#synthetix",
+        "slug": "synthetix-v3",
+        "linkedProtocols": [
+          "Synthetix",
+          "Synthetix v1+v2",
+          "Synthetix V3",
+          "Synthetix V4"
+        ],
+        "id": "4446"
+      },
+      {
+        "total24h": 37223292,
+        "total48hto24h": 37223292,
+        "total7d": 294603948,
+        "total14dto7d": 401223071,
+        "total30d": 1711295097,
+        "total60dto30d": 2259217429,
+        "total1y": 24281957528,
+        "annualized1y": "24348666202.527473",
+        "total7DaysAgo": 56730085,
+        "total30DaysAgo": 70126221,
+        "average1y": "66708674.527472526",
+        "monthlyAverage1y": "2030612052.6162639",
+        "change_1d": 0,
+        "change_7d": "-34.39",
+        "change_1m": "-46.92",
+        "change_7dover7d": "-26.57",
+        "change_30dover30d": "-24.25",
+        "breakdown24h": {
+          "ethereum": {
+            "Apex Omni": 37223292
+          }
+        },
+        "breakdown30d": {
+          "ethereum": {
+            "Apex Omni": 1711295097
+          }
+        },
+        "defillamaId": "4822",
+        "name": "Apex Omni",
+        "displayName": "Apex Omni",
+        "module": "apex-omni",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/apex-omni",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/dexs/apex-omni",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#apex-protocol",
+        "slug": "apex-omni",
+        "linkedProtocols": [
+          "ApeX Protocol",
+          "ApeX Pro",
+          "Apex Omni"
+        ],
+        "id": "4822"
+      },
+      {
+        "total24h": 7453162,
+        "total48hto24h": 7453162,
+        "total7d": 44451295,
+        "total14dto7d": 49698568,
+        "total30d": 242439314,
+        "total60dto30d": 257703087,
+        "total1y": 48458238893,
+        "annualized1y": "48591365922.92583",
+        "total7DaysAgo": 7382432,
+        "total30DaysAgo": 8710616,
+        "average1y": "133127029.92582418",
+        "monthlyAverage1y": "4052386790.942088",
+        "change_1d": 0,
+        "change_7d": "0.96",
+        "change_1m": "-14.44",
+        "change_7dover7d": "-10.56",
+        "change_30dover30d": "-5.92",
+        "breakdown24h": {
+          "arbitrum": {
+            "Ostium": 7453162
+          }
+        },
+        "breakdown30d": {
+          "arbitrum": {
+            "Ostium": 242439314
+          }
+        },
+        "defillamaId": "4932",
+        "name": "Ostium",
+        "displayName": "Ostium",
+        "module": "ostium",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/ostium",
+        "chains": [
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/dexs/ostium",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "slug": "ostium",
+        "id": "4932"
+      },
+      {
+        "total24h": 2786309,
+        "total48hto24h": 2915890,
+        "totalLastFullDay": 2786309,
+        "total7d": 18856752,
+        "total14dto7d": 15065829,
+        "total30d": 66371936,
+        "total60dto30d": 44314547,
+        "total1y": 2207815278,
+        "annualized1y": "2582860822.019231",
+        "total7DaysAgo": 2438823,
+        "total30DaysAgo": 1703446,
+        "average1y": "7076331.019230769",
+        "monthlyAverage1y": "215403516.22538462",
+        "change_1d": "-4.44",
+        "change_7d": "14.25",
+        "change_1m": "63.57",
+        "change_7dover7d": "25.16",
+        "change_30dover30d": "49.77",
+        "breakdown24h": {
+          "reya": {
+            "Reya Perps": 2786309
+          }
+        },
+        "breakdown30d": {
+          "reya": {
+            "Reya Perps": 66371936
+          }
+        },
+        "defillamaId": "4978",
+        "name": "Reya Perps",
+        "displayName": "Reya Perps",
+        "module": "reya-dex-oi",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/reya-perps",
+        "chains": [
+          "ReyaChain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/reya-dex-oi.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#reya",
+        "slug": "reya-perps",
+        "linkedProtocols": [
+          "Reya",
+          "Reya Perps"
+        ],
+        "id": "4978"
+      },
+      {
+        "total24h": 5317688,
+        "total48hto24h": 5041456,
+        "totalLastFullDay": 5317688,
+        "total7d": 39274426,
+        "total14dto7d": 49746878,
+        "total30d": 251820656,
+        "total60dto30d": 416079375,
+        "total1y": 1484647433,
+        "annualized1y": "3244888102.065868",
+        "total7DaysAgo": 5163413,
+        "total30DaysAgo": 12224209,
+        "average1y": "8890104.389221556",
+        "monthlyAverage1y": "270614777.6079042",
+        "change_1d": "5.48",
+        "change_7d": "2.99",
+        "change_1m": "-56.5",
+        "change_7dover7d": "-21.05",
+        "change_30dover30d": "-39.48",
+        "breakdown24h": {
+          "ethereum": {
+            "Aevo Options": 5317688
+          }
+        },
+        "breakdown30d": {
+          "ethereum": {
+            "Aevo Options": 251820656
+          }
+        },
+        "defillamaId": "5059",
+        "name": "Aevo Options",
+        "displayName": "Aevo Options",
+        "module": "aevo-options-oi",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/aevo-options",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/aevo-options-oi.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#aevo",
+        "slug": "aevo-options",
+        "linkedProtocols": [
+          "Aevo",
+          "Aevo Perps",
+          "Aevo Options"
+        ],
+        "id": "5059"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": 289852269309,
+        "annualized1y": "348013415453.2401",
+        "average1y": "953461412.2006578",
+        "monthlyAverage1y": "29023365387.388027",
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "5060",
+        "name": "Derive Options",
+        "displayName": "Derive Options",
+        "module": "derive-options",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/derive",
+        "chains": [
+          "Derive Chain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/c6dbda42d2466dd673b7432a4ff16dc38d1132e1/open-interest/derive-options.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#lyra",
+        "slug": "derive-options",
+        "linkedProtocols": [
+          "Derive",
+          "Derive V2",
+          "Derive Options",
+          "Derive V3 Perps",
+          "Derive V3 Options"
+        ],
+        "id": "5060"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": 22038,
+        "annualized1y": "201096.75000000003",
+        "average1y": "550.95",
+        "monthlyAverage1y": "16770.918",
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "5257",
+        "name": "Capybara Perps",
+        "displayName": "Capybara Perps",
+        "module": "capybara-perp",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/capybara-perps",
+        "chains": [
+          "Kaia"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/907a33a21a905e24de53272e391f73b262898e8b/open-interest/capybara-perp.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#capybara-exchange",
+        "slug": "capybara-perps",
+        "linkedProtocols": [
+          "Capybara Exchange",
+          "Capybara Perps"
+        ],
+        "id": "5257"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": 99456066,
+        "annualized1y": "281406698.372093",
+        "average1y": "770977.2558139535",
+        "monthlyAverage1y": "23468547.666976746",
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "5273",
+        "name": "Defx",
+        "displayName": "Defx",
+        "module": "defx",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/defx",
+        "chains": [
+          "Off Chain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/79df3bd74a7bab0e7f6358ec4b7d9c6991da159b/open-interest/defx.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "slug": "defx",
+        "id": "5273"
+      },
+      {
+        "total24h": 53755,
+        "total48hto24h": 53755,
+        "total7d": 398202,
+        "total14dto7d": 522016,
+        "total30d": 2455738,
+        "total60dto30d": 6908008,
+        "total1y": 17077318,
+        "annualized1y": "75099049.03614458",
+        "total7DaysAgo": 99039,
+        "total30DaysAgo": 274023,
+        "average1y": "205750.81927710844",
+        "monthlyAverage1y": "6263054.938795181",
+        "change_1d": 0,
+        "change_7d": "-45.72",
+        "change_1m": "-80.38",
+        "change_7dover7d": "-23.72",
+        "change_30dover30d": "-64.45",
+        "breakdown24h": {
+          "flare": {
+            "SparkDEX Perps": 53755
+          }
+        },
+        "breakdown30d": {
+          "flare": {
+            "SparkDEX Perps": 2455738
+          }
+        },
+        "defillamaId": "5492",
+        "name": "SparkDEX Perps",
+        "displayName": "SparkDEX Perps",
+        "module": "sparkdex-perps-oi",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/sparkdex-perps",
+        "chains": [
+          "Flare"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/open-interest/sparkdex-perps-oi.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#sparkdex",
+        "slug": "sparkdex-perps",
+        "linkedProtocols": [
+          "SparkDEX",
+          "SparkDEX Perps"
+        ],
+        "id": "5492"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": 1108285,
+        "annualized1y": "3517600.2173913047",
+        "average1y": "9637.260869565218",
+        "monthlyAverage1y": "293358.22086956527",
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "5498",
+        "name": "Mars Perps",
+        "displayName": "Mars Perps",
+        "module": "mars-perp",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/mars-perps",
+        "chains": [
+          "Neutron"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/907a33a21a905e24de53272e391f73b262898e8b/dexs/mars-perp",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees are the sum of the trading fees of all perpetual trades settled on the protocol that day.",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "The daily revenue going to the protocol is 25% of the daily fees.",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "Volume": "Volume is calculated by summing the token volume of all perpetual trades settled on the protocol that day."
+        },
+        "parentProtocol": "parent#mars-protocol",
+        "slug": "mars-perps",
+        "linkedProtocols": [
+          "Mars Protocol",
+          "Mars Perps"
+        ],
+        "id": "5498"
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "defillama",
+    "endpoint": "GET /overview/open-interest",
+    "fetched_at": "2026-12-07T01:08:50.064094Z",
+    "explorer_url": null
+  },
+  "request": {
+    "path": "/overview/open-interest",
+    "params": {}
+  },
+  "capture_note": "Excerpt of actual response; lists trimmed for offline normalization; never an HTTP simulation."
+}

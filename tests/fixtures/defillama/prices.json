@@ -1,0 +1,29 @@
+{
+  "data": {
+    "coins": {
+      "coingecko:ethereum": {
+        "price": "1419.4",
+        "symbol": "ETH",
+        "timestamp": 1796605698,
+        "confidence": "0.999"
+      },
+      "coingecko:usd-coin": {
+        "price": "0.9998693236000001",
+        "symbol": "USDC",
+        "timestamp": 1796605698,
+        "confidence": "0.999"
+      }
+    }
+  },
+  "provenance": {
+    "provider": "defillama",
+    "endpoint": "GET /prices/current/coingecko:ethereum,coingecko:usd-coin",
+    "fetched_at": "2026-12-07T01:08:29.806453Z",
+    "explorer_url": null
+  },
+  "request": {
+    "path": "/prices/current/coingecko:ethereum,coingecko:usd-coin",
+    "params": {}
+  },
+  "capture_note": "Excerpt of actual response; lists trimmed for offline normalization; never an HTTP simulation."
+}

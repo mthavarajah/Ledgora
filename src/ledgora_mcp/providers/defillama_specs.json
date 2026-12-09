@@ -1,0 +1,1030 @@
+{
+  "/protocols": {
+    "host": "https://api.llama.fi",
+    "pro_path": "/api/protocols",
+    "fields": {},
+    "pro_only": false
+  },
+  "/protocol/{protocol}": {
+    "host": "https://api.llama.fi",
+    "pro_path": "/api/protocol/{protocol}",
+    "fields": {},
+    "pro_only": false
+  },
+  "/v2/historicalChainTvl": {
+    "host": "https://api.llama.fi",
+    "pro_path": "/api/v2/historicalChainTvl",
+    "fields": {},
+    "pro_only": false
+  },
+  "/v2/historicalChainTvl/{chain}": {
+    "host": "https://api.llama.fi",
+    "pro_path": "/api/v2/historicalChainTvl/{chain}",
+    "fields": {},
+    "pro_only": false
+  },
+  "/tvl/{protocol}": {
+    "host": "https://api.llama.fi",
+    "pro_path": "/api/tvl/{protocol}",
+    "fields": {},
+    "pro_only": false
+  },
+  "/v2/chains": {
+    "host": "https://api.llama.fi",
+    "pro_path": "/api/v2/chains",
+    "fields": {},
+    "pro_only": false
+  },
+  "/prices/current/{coins}": {
+    "host": "https://coins.llama.fi",
+    "pro_path": "/coins/prices/current/{coins}",
+    "fields": {},
+    "pro_only": false
+  },
+  "/prices/historical/{timestamp}/{coins}": {
+    "host": "https://coins.llama.fi",
+    "pro_path": "/coins/prices/historical/{timestamp}/{coins}",
+    "fields": {},
+    "pro_only": false
+  },
+  "/batchHistorical": {
+    "host": "https://coins.llama.fi",
+    "pro_path": "/coins/batchHistorical",
+    "fields": {
+      "coins": {
+        "type": "string",
+        "required": true
+      }
+    },
+    "pro_only": false
+  },
+  "/chart/{coins}": {
+    "host": "https://coins.llama.fi",
+    "pro_path": "/coins/chart/{coins}",
+    "fields": {
+      "start": {
+        "type": "number",
+        "required": false
+      },
+      "end": {
+        "type": "number",
+        "required": false
+      },
+      "span": {
+        "type": "number",
+        "required": false
+      },
+      "period": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": false
+  },
+  "/percentage/{coins}": {
+    "host": "https://coins.llama.fi",
+    "pro_path": "/coins/percentage/{coins}",
+    "fields": {
+      "timestamp": {
+        "type": "number",
+        "required": false
+      },
+      "lookForward": {
+        "type": "boolean",
+        "required": false
+      },
+      "period": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": false
+  },
+  "/prices/first/{coins}": {
+    "host": "https://coins.llama.fi",
+    "pro_path": "/coins/prices/first/{coins}",
+    "fields": {},
+    "pro_only": false
+  },
+  "/block/{chain}/{timestamp}": {
+    "host": "https://coins.llama.fi",
+    "pro_path": "/coins/block/{chain}/{timestamp}",
+    "fields": {},
+    "pro_only": false
+  },
+  "/stablecoins": {
+    "host": "https://stablecoins.llama.fi",
+    "pro_path": "/stablecoins/stablecoins",
+    "fields": {
+      "includePrices": {
+        "type": "boolean",
+        "required": false
+      }
+    },
+    "pro_only": false
+  },
+  "/stablecoincharts/all": {
+    "host": "https://stablecoins.llama.fi",
+    "pro_path": "/stablecoins/stablecoincharts/all",
+    "fields": {
+      "stablecoin": {
+        "type": "integer",
+        "required": false
+      }
+    },
+    "pro_only": false
+  },
+  "/stablecoincharts/{chain}": {
+    "host": "https://stablecoins.llama.fi",
+    "pro_path": "/stablecoins/stablecoincharts/{chain}",
+    "fields": {
+      "stablecoin": {
+        "type": "integer",
+        "required": false
+      }
+    },
+    "pro_only": false
+  },
+  "/stablecoin/{asset}": {
+    "host": "https://stablecoins.llama.fi",
+    "pro_path": "/stablecoins/stablecoin/{asset}",
+    "fields": {},
+    "pro_only": false
+  },
+  "/stablecoinchains": {
+    "host": "https://stablecoins.llama.fi",
+    "pro_path": "/stablecoins/stablecoinchains",
+    "fields": {},
+    "pro_only": false
+  },
+  "/stablecoinprices": {
+    "host": "https://stablecoins.llama.fi",
+    "pro_path": "/stablecoins/stablecoinprices",
+    "fields": {},
+    "pro_only": false
+  },
+  "/pools": {
+    "host": "https://yields.llama.fi",
+    "pro_path": "/yields/v1/pools",
+    "fields": {},
+    "pro_only": true
+  },
+  "/overview/dexs": {
+    "host": "https://api.llama.fi",
+    "pro_path": "/api/overview/dexs",
+    "fields": {
+      "excludeTotalDataChart": {
+        "type": "boolean",
+        "required": true
+      },
+      "excludeTotalDataChartBreakdown": {
+        "type": "boolean",
+        "required": true
+      }
+    },
+    "pro_only": false
+  },
+  "/overview/dexs/{chain}": {
+    "host": "https://api.llama.fi",
+    "pro_path": "/api/overview/dexs/{chain}",
+    "fields": {
+      "excludeTotalDataChart": {
+        "type": "boolean",
+        "required": true
+      },
+      "excludeTotalDataChartBreakdown": {
+        "type": "boolean",
+        "required": true
+      }
+    },
+    "pro_only": false
+  },
+  "/summary/dexs/{protocol}": {
+    "host": "https://api.llama.fi",
+    "pro_path": "/api/summary/dexs/{protocol}",
+    "fields": {
+      "excludeTotalDataChart": {
+        "type": "boolean",
+        "required": true
+      },
+      "excludeTotalDataChartBreakdown": {
+        "type": "boolean",
+        "required": true
+      }
+    },
+    "pro_only": false
+  },
+  "/overview/options": {
+    "host": "https://api.llama.fi",
+    "pro_path": "/api/overview/options",
+    "fields": {
+      "excludeTotalDataChart": {
+        "type": "boolean",
+        "required": true
+      },
+      "excludeTotalDataChartBreakdown": {
+        "type": "boolean",
+        "required": true
+      },
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": false
+  },
+  "/overview/options/{chain}": {
+    "host": "https://api.llama.fi",
+    "pro_path": "/api/overview/options/{chain}",
+    "fields": {
+      "excludeTotalDataChart": {
+        "type": "boolean",
+        "required": true
+      },
+      "excludeTotalDataChartBreakdown": {
+        "type": "boolean",
+        "required": true
+      },
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": false
+  },
+  "/summary/options/{protocol}": {
+    "host": "https://api.llama.fi",
+    "pro_path": "/api/summary/options/{protocol}",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": false
+  },
+  "/overview/open-interest": {
+    "host": "https://api.llama.fi",
+    "pro_path": "/api/overview/open-interest",
+    "fields": {
+      "excludeTotalDataChart": {
+        "type": "boolean",
+        "required": true
+      },
+      "excludeTotalDataChartBreakdown": {
+        "type": "boolean",
+        "required": true
+      }
+    },
+    "pro_only": false
+  },
+  "/overview/fees": {
+    "host": "https://api.llama.fi",
+    "pro_path": "/api/overview/fees",
+    "fields": {
+      "excludeTotalDataChart": {
+        "type": "boolean",
+        "required": true
+      },
+      "excludeTotalDataChartBreakdown": {
+        "type": "boolean",
+        "required": true
+      },
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": false
+  },
+  "/overview/fees/{chain}": {
+    "host": "https://api.llama.fi",
+    "pro_path": "/api/overview/fees/{chain}",
+    "fields": {
+      "excludeTotalDataChart": {
+        "type": "boolean",
+        "required": true
+      },
+      "excludeTotalDataChartBreakdown": {
+        "type": "boolean",
+        "required": true
+      },
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": false
+  },
+  "/summary/fees/{protocol}": {
+    "host": "https://api.llama.fi",
+    "pro_path": "/api/summary/fees/{protocol}",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": false
+  },
+  "/api/tokenProtocols/{symbol}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/tokenProtocols/{symbol}",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/inflows/{protocol}/{timestamp}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/inflows/{protocol}/{timestamp}",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/chainAssets": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/chainAssets",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/v2/metrics/tvl/protocol/{protocol}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/metrics/tvl/protocol/{protocol}",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/v2/chart/tvl/protocol/{protocol}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/tvl/protocol/{protocol}",
+    "fields": {
+      "key": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/tvl/protocol/{protocol}/chain-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/tvl/protocol/{protocol}/chain-breakdown",
+    "fields": {
+      "key": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/tvl/protocol/{protocol}/token-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/tvl/protocol/{protocol}/token-breakdown",
+    "fields": {
+      "key": {
+        "type": "string",
+        "required": false
+      },
+      "currency": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/stablecoins/stablecoindominance/{chain}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/stablecoins/stablecoindominance/{chain}",
+    "fields": {
+      "stablecoin": {
+        "type": "integer",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/yields/v1/poolsBorrow": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/yields/v1/poolsBorrow",
+    "fields": {},
+    "pro_only": true
+  },
+  "/yields/v1/chartLendBorrow/{pool}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/yields/v1/chartLendBorrow/{pool}",
+    "fields": {},
+    "pro_only": true
+  },
+  "/yields/v2/earn": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/yields/v2/earn",
+    "fields": {},
+    "pro_only": true
+  },
+  "/yields/v2/earn/query": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/yields/v2/earn/query",
+    "fields": {
+      "chain": {
+        "type": "string",
+        "required": false
+      },
+      "protocol": {
+        "type": "string",
+        "required": false
+      },
+      "stablecoin": {
+        "type": "boolean",
+        "required": false
+      },
+      "single_asset_exposure": {
+        "type": "boolean",
+        "required": false
+      },
+      "impermanent_loss_risk": {
+        "type": "boolean",
+        "required": false
+      },
+      "min_tvl": {
+        "type": "number",
+        "required": false
+      },
+      "page": {
+        "type": "integer",
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/yields/v2/earn/{id}/history": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/yields/v2/earn/{id}/history",
+    "fields": {
+      "range": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/yields/v2/earn/verified": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/yields/v2/earn/verified",
+    "fields": {},
+    "pro_only": true
+  },
+  "/yields/v2/earn/verified/{id}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/yields/v2/earn/verified/{id}",
+    "fields": {},
+    "pro_only": true
+  },
+  "/yields/v2/earn/verified/{id}/history": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/yields/v2/earn/verified/{id}/history",
+    "fields": {
+      "range": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/yields/v2/borrow/markets": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/yields/v2/borrow/markets",
+    "fields": {},
+    "pro_only": true
+  },
+  "/yields/v2/borrow/markets/{id}/history": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/yields/v2/borrow/markets/{id}/history",
+    "fields": {
+      "range": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/yields/v2/borrow/routes": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/yields/v2/borrow/routes",
+    "fields": {},
+    "pro_only": true
+  },
+  "/yields/v2/loops": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/yields/v2/loops",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/perpFundingRates": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/perpFundingRates",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/lstRates": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/lstRates",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/overview/derivatives": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/overview/derivatives",
+    "fields": {
+      "excludeTotalDataChart": {
+        "type": "boolean",
+        "required": true
+      },
+      "excludeTotalDataChartBreakdown": {
+        "type": "boolean",
+        "required": true
+      }
+    },
+    "pro_only": true
+  },
+  "/api/summary/derivatives/{protocol}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/summary/derivatives/{protocol}",
+    "fields": {
+      "excludeTotalDataChart": {
+        "type": "boolean",
+        "required": true
+      },
+      "excludeTotalDataChartBreakdown": {
+        "type": "boolean",
+        "required": true
+      }
+    },
+    "pro_only": true
+  },
+  "/api/emissions": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/emissions",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/emission/{protocol}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/emission/{protocol}",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/categories": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/categories",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/forks": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/forks",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/oracles": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/oracles",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/hacks": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/hacks",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/raises": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/raises",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/treasuries": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/treasuries",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/entities": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/entities",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/historicalLiquidity/{token}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/historicalLiquidity/{token}",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/v2/metrics/treasury/protocol/{protocol}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/metrics/treasury/protocol/{protocol}",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/v2/chart/treasury/protocol/{protocol}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/treasury/protocol/{protocol}",
+    "fields": {
+      "key": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/treasury/protocol/{protocol}/chain-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/treasury/protocol/{protocol}/chain-breakdown",
+    "fields": {
+      "key": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/treasury/protocol/{protocol}/token-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/treasury/protocol/{protocol}/token-breakdown",
+    "fields": {
+      "key": {
+        "type": "string",
+        "required": false
+      },
+      "currency": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/metrics/oracle": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/metrics/oracle",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/v2/chart/oracle": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/oracle",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/v2/chart/oracle/chain-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/oracle/chain-breakdown",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/v2/chart/oracle/protocol-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/oracle/protocol-breakdown",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/v2/chart/oracle/protocol/{protocol}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/oracle/protocol/{protocol}",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/v2/chart/oracle/protocol/{protocol}/chain-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/oracle/protocol/{protocol}/chain-breakdown",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/v2/chart/oracle/chain/{chain}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/oracle/chain/{chain}",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/v2/chart/oracle/chain/{chain}/protocol-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/oracle/chain/{chain}/protocol-breakdown",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/v2/metrics/fork": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/metrics/fork",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/v2/chart/fork/protocol-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/fork/protocol-breakdown",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/v2/chart/fork/protocol/{protocol}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/fork/protocol/{protocol}",
+    "fields": {},
+    "pro_only": true
+  },
+  "/api/v2/metrics/{metric}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/metrics/{metric}",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/{metric}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/{metric}",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/{metric}/chain-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/{metric}/chain-breakdown",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/{metric}/protocol-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/{metric}/protocol-breakdown",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/metrics/{metric}/chain/{chain}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/metrics/{metric}/chain/{chain}",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/{metric}/chain/{chain}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/{metric}/chain/{chain}",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/{metric}/chain/{chain}/protocol-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/{metric}/chain/{chain}/protocol-breakdown",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/metrics/{metric}/protocol/{protocol}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/metrics/{metric}/protocol/{protocol}",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/{metric}/protocol/{protocol}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/{metric}/protocol/{protocol}",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/{metric}/protocol/{protocol}/chain-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/{metric}/protocol/{protocol}/chain-breakdown",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/{metric}/protocol/{protocol}/version-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/{metric}/protocol/{protocol}/version-breakdown",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/{metric}/protocol/{protocol}/label-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/{metric}/protocol/{protocol}/label-breakdown",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/metrics/{metric}/categories": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/metrics/{metric}/categories",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/metrics/{metric}/category/{category}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/metrics/{metric}/category/{category}",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/{metric}/category/{category}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/{metric}/category/{category}",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/{metric}/category/{category}/chain-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/{metric}/category/{category}/chain-breakdown",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/{metric}/category/{category}/protocol-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/{metric}/category/{category}/protocol-breakdown",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/metrics/{metric}/category/{category}/chain/{chain}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/metrics/{metric}/category/{category}/chain/{chain}",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/{metric}/category/{category}/chain/{chain}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/{metric}/category/{category}/chain/{chain}",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/chart/{metric}/category/{category}/chain/{chain}/protocol-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/chart/{metric}/category/{category}/chain/{chain}/protocol-breakdown",
+    "fields": {
+      "dataType": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  },
+  "/api/v2/metrics/financial-statement/protocol/{protocol}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/api/v2/metrics/financial-statement/protocol/{protocol}",
+    "fields": {},
+    "pro_only": true
+  },
+  "/etfs/snapshot": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/etfs/snapshot",
+    "fields": {},
+    "pro_only": true
+  },
+  "/etfs/flows": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/etfs/flows",
+    "fields": {},
+    "pro_only": true
+  },
+  "/fdv/performance/{period}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/fdv/performance/{period}",
+    "fields": {},
+    "pro_only": true
+  },
+  "/dat/institutions": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/dat/institutions",
+    "fields": {},
+    "pro_only": true
+  },
+  "/dat/institutions/{symbol}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/dat/institutions/{symbol}",
+    "fields": {},
+    "pro_only": true
+  },
+  "/rwa/current": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/rwa/current",
+    "fields": {},
+    "pro_only": true
+  },
+  "/rwa/stats": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/rwa/stats",
+    "fields": {},
+    "pro_only": true
+  },
+  "/rwa/list": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/rwa/list",
+    "fields": {},
+    "pro_only": true
+  },
+  "/rwa/chain/{chain}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/rwa/chain/{chain}",
+    "fields": {},
+    "pro_only": true
+  },
+  "/rwa/chart/chain/{chain}": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/rwa/chart/chain/{chain}",
+    "fields": {},
+    "pro_only": true
+  },
+  "/rwa/chart/chain-breakdown": {
+    "host": "https://pro-api.llama.fi",
+    "pro_path": "/rwa/chart/chain-breakdown",
+    "fields": {
+      "key": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "pro_only": true
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "data": {
+    "total": 10000,
+    "contractInfo": {},
+    "rangeTotal": 13575,
+    "token_transfers": [
+      {
+        "transaction_id": "16605730f9fc0d0e2f3a46fe663edcbdd8df670b757397556e01cd505df96cb1",
+        "status": 0,
+        "block_ts": 1796580657000,
+        "from_address": "TJTKCzQpsG19CSMYF9TPtxz6wSHPSyeKfa",
+        "to_address": "TKHuVq1oKVruCGLvqVexFs6dawKv6fQgFs",
+        "block": 88635382,
+        "contract_address": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+        "quant": "13000000000000",
+        "approval_amount": "0",
+        "event_type": "Transfer",
+        "confirmed": true,
+        "contractRet": "SUCCESS",
+        "finalResult": "SUCCESS",
+        "tokenType2": "trc20",
+        "tokenInfo": {
+          "tokenId": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+          "tokenAbbr": "USDT",
+          "tokenName": "Tether USD",
+          "tokenDecimal": 6,
+          "tokenCanShow": 1,
+          "tokenType": "trc20",
+          "tokenLogo": "https://static.tronscan.org/production/logo/usdtlogo.png",
+          "tokenLevel": "2",
+          "issuerAddr": "THPvaUhoh2Qn2y9THCZML3H815hhFhn5YC",
+          "vip": true
+        },
+        "fromAddressIsContract": false,
+        "from_address_tag": {
+          "from_address_tag": "Binance-Hot 12",
+          "from_address_tag_logo": ""
+        },
+        "toAddressIsContract": false,
+        "to_address_tag": {
+          "to_address_tag_logo": "",
+          "to_address_tag": "Tether Treasury"
+        },
+        "trigger_info": {
+          "method": "transfer(address _to,uint256 _value)",
+          "data": "a9059cbb00000000000000000000004166426c7ac3d98b29191063833345b6bc540d727800000000000000000000000000000000000000000000000000000bd2cc61d000",
+          "parameter": {
+            "_value": "13000000000000",
+            "_to": "TKHuVq1oKVruCGLvqVexFs6dawKv6fQgFs"
+          },
+          "methodName": "transfer",
+          "contract_address": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+          "call_value": 0
+        },
+        "revert": false,
+        "contract_type": "trc20",
+        "riskTransaction": false
+      },
+      {
+        "transaction_id": "dd0555a0441c83e7a35b75b08d144c3246edc145a34251e833b70ecdec04abab",
+        "status": 0,
+        "block_ts": 1796546448000,
+        "from_address": "TDB1RpAHPQdGqfb1qi8J2jLY2oGe2jSy8A",
+        "to_address": "TKHuVq1oKVruCGLvqVexFs6dawKv6fQgFs",
+        "block": 88623983,
+        "contract_address": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+        "quant": "5000000",
+        "approval_amount": "0",
+        "event_type": "Transfer",
+        "confirmed": true,
+        "contractRet": "SUCCESS",
+        "finalResult": "SUCCESS",
+        "tokenType2": "trc20",
+        "tokenInfo": {
+          "tokenId": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+          "tokenAbbr": "USDT",
+          "tokenName": "Tether USD",
+          "tokenDecimal": 6,
+          "tokenCanShow": 1,
+          "tokenType": "trc20",
+          "tokenLogo": "https://static.tronscan.org/production/logo/usdtlogo.png",
+          "tokenLevel": "2",
+          "issuerAddr": "THPvaUhoh2Qn2y9THCZML3H815hhFhn5YC",
+          "vip": true
+        },
+        "fromAddressIsContract": false,
+        "from_address_tag": {
+          "from_address_tag": "Binance-Hot 19",
+          "from_address_tag_logo": ""
+        },
+        "toAddressIsContract": false,
+        "to_address_tag": {
+          "to_address_tag_logo": "",
+          "to_address_tag": "Tether Treasury"
+        },
+        "trigger_info": {
+          "method": "transfer(address _to,uint256 _value)",
+          "data": "a9059cbb00000000000000000000004166426c7ac3d98b29191063833345b6bc540d727800000000000000000000000000000000000000000000000000000000004c4b40",
+          "parameter": {
+            "_value": "5000000",
+            "_to": "TKHuVq1oKVruCGLvqVexFs6dawKv6fQgFs"
+          },
+          "methodName": "transfer",
+          "contract_address": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+          "call_value": 0
+        },
+        "revert": false,
+        "contract_type": "trc20",
+        "riskTransaction": false
+      },
+      {
+        "transaction_id": "e3d0ccdd415a22e79c1855053b8b983cb028fbdfd7e49de9275109cd8cf4a2fa",
+        "status": 0,
+        "block_ts": 1796535933000,
+        "from_address": "TJTKCzQpsG19CSMYF9TPtxz6wSHPSyeKfa",
+        "to_address": "TKHuVq1oKVruCGLvqVexFs6dawKv6fQgFs",
+        "block": 88620480,
+        "contract_address": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+        "quant": "5700000000000",
+        "approval_amount": "0",
+        "event_type": "Transfer",
+        "confirmed": true,
+        "contractRet": "SUCCESS",
+        "finalResult": "SUCCESS",
+        "tokenType2": "trc20",
+        "tokenInfo": {
+          "tokenId": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+          "tokenAbbr": "USDT",
+          "tokenName": "Tether USD",
+          "tokenDecimal": 6,
+          "tokenCanShow": 1,
+          "tokenType": "trc20",
+          "tokenLogo": "https://static.tronscan.org/production/logo/usdtlogo.png",
+          "tokenLevel": "2",
+          "issuerAddr": "THPvaUhoh2Qn2y9THCZML3H815hhFhn5YC",
+          "vip": true
+        },
+        "fromAddressIsContract": false,
+        "from_address_tag": {
+          "from_address_tag": "Binance-Hot 12",
+          "from_address_tag_logo": ""
+        },
+        "toAddressIsContract": false,
+        "to_address_tag": {
+          "to_address_tag_logo": "",
+          "to_address_tag": "Tether Treasury"
+        },
+        "trigger_info": {
+          "method": "transfer(address _to,uint256 _value)",
+          "data": "a9059cbb00000000000000000000004166426c7ac3d98b29191063833345b6bc540d72780000000000000000000000000000000000000000000000000000052f2279a800",
+          "parameter": {
+            "_value": "5700000000000",
+            "_to": "TKHuVq1oKVruCGLvqVexFs6dawKv6fQgFs"
+          },
+          "methodName": "transfer",
+          "contract_address": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+          "call_value": 0
+        },
+        "revert": false,
+        "contract_type": "trc20",
+        "riskTransaction": false
+      }
+    ],
+    "normalAddressInfo": {
+      "TDB1RpAHPQdGqfb1qi8J2jLY2oGe2jSy8A": {
+        "risk": false
+      },
+      "TJTKCzQpsG19CSMYF9TPtxz6wSHPSyeKfa": {
+        "risk": false
+      },
+      "TKHuVq1oKVruCGLvqVexFs6dawKv6fQgFs": {
+        "risk": false
+      }
+    }
+  },
+  "request": {
+    "operation": "trc20",
+    "address": "TKHuVq1oKVruCGLvqVexFs6dawKv6fQgFs",
+    "limit": 3
+  },
+  "provenance": {
+    "provider": "tronscan",
+    "endpoint": "GET /token_trc20/transfers",
+    "fetched_at": "2026-12-06T23:49:06.620250Z",
+    "explorer_url": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "request": {
+    "method": "getBlockTime",
+    "address": null,
+    "slot": 478275460
+  },
+  "provenance": {
+    "provider": "solana_rpc",
+    "endpoint": "getBlockTime",
+    "fetched_at": "2026-12-06T18:02:30.732631Z",
+    "explorer_url": null
+  },
+  "data": 1796580149
+}

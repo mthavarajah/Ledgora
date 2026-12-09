@@ -1,0 +1,24 @@
+{
+  "request": {
+    "method": "getTokenSupply",
+    "address": "So11111111111111111111111111111111111111112"
+  },
+  "provenance": {
+    "provider": "solana_rpc",
+    "endpoint": "getTokenSupply",
+    "fetched_at": "2026-12-06T18:02:29.228132Z",
+    "explorer_url": null
+  },
+  "data": {
+    "context": {
+      "apiVersion": "4.5.0-rc.1",
+      "slot": 478275455
+    },
+    "value": {
+      "amount": "0",
+      "decimals": 9,
+      "uiAmount": 0.0,
+      "uiAmountString": "0"
+    }
+  }
+}

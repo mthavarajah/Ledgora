@@ -1,0 +1,23 @@
+{
+  "data": {
+    "coins": {
+      "coingecko:ethereum": {
+        "symbol": "ETH",
+        "price": "1658.3836288000002",
+        "timestamp": 1796000894,
+        "confidence": "0.999"
+      }
+    }
+  },
+  "provenance": {
+    "provider": "defillama",
+    "endpoint": "GET /prices/historical/1796000902/coingecko:ethereum",
+    "fetched_at": "2026-12-07T01:08:30.374350Z",
+    "explorer_url": null
+  },
+  "request": {
+    "path": "/prices/historical/1796000902/coingecko:ethereum",
+    "params": {}
+  },
+  "capture_note": "Excerpt of actual response; lists trimmed for offline normalization; never an HTTP simulation."
+}

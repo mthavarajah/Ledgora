@@ -1,0 +1,2205 @@
+{
+  "data": {
+    "totalDataChart": [],
+    "breakdown24h": null,
+    "breakdown30d": null,
+    "chain": null,
+    "allChains": [
+      "Derive V3",
+      "Ethereum",
+      "Paradex",
+      "Hyperliquid L1",
+      "Base",
+      "Deri Chain",
+      "Solana",
+      "Robinhood Chain",
+      "Arbitrum",
+      "Fantom",
+      "OP Mainnet",
+      "Sui",
+      "Sonic",
+      "Mantle",
+      "Berachain",
+      "Bitlayer",
+      "BSC",
+      "Polygon",
+      "TON",
+      "Avalanche",
+      "Derive Chain"
+    ],
+    "total24h": "11730236.54",
+    "total48hto24h": 12415938,
+    "totalLastFullDay": "11730236.54",
+    "total7d": "53630202.08",
+    "total14dto7d": "28306605.38",
+    "total30d": "203830482.3",
+    "total60dto30d": "81719096.94999999",
+    "total1y": "773642379.2200001",
+    "total7DaysAgo": "3584702.22",
+    "total30DaysAgo": 5079149,
+    "totalAllTime": "1253202065.4100003",
+    "change_1d": "-5.52",
+    "change_7d": "227.23",
+    "change_1m": "130.95",
+    "change_7dover7d": "89.46",
+    "change_30dover30d": "149.43",
+    "protocols": [
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 62543,
+        "total60dto30d": "56057.55",
+        "total1y": "948398.9799999999",
+        "annualized1y": "1088571.1562893079",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": "11460866.980000004",
+        "average1y": "2982.386729559748",
+        "monthlyAverage1y": "90783.85204779873",
+        "change_30dover30d": "11.57",
+        "breakdown24h": {
+          "arbitrum": {
+            "Hegic": 0
+          }
+        },
+        "breakdown30d": {
+          "arbitrum": {
+            "Hegic": 62543
+          }
+        },
+        "defillamaId": "128",
+        "name": "Hegic",
+        "displayName": "Hegic",
+        "module": "hegic",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/hegic",
+        "chains": [
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/hegic",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "Underlying amount of each option/strategy bought that day multiplied by the spot price recorded at purchase. Inverse (option-selling) strategies are excluded as their on-chain data does not map to a notional.",
+          "PremiumVolume": "Premiums paid by users to buy options and strategies that day. For inverse (option-selling) strategies the premium is the option's fair value, not the net collateral transferred."
+        },
+        "slug": "hegic",
+        "breakdownMethodology": {
+          "NotionalVolume": {
+            "Options notional": "Underlying amount times spot price at purchase for standard (option-buying) strategies."
+          },
+          "PremiumVolume": {
+            "Options premiums": "Option premiums paid by users across all strategies."
+          }
+        },
+        "id": "128"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": 0,
+        "annualized1y": 0,
+        "totalAllTime": 6675567,
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "381",
+        "name": "Premia V2",
+        "displayName": "Premia V2",
+        "module": "premia-v2",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/premia-v2",
+        "chains": [
+          "Ethereum",
+          "Arbitrum",
+          "Fantom",
+          "OP Mainnet"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/907a33a21a905e24de53272e391f73b262898e8b/options/premia-v2.ts",
+        "methodology": {
+          "UserFees": "Traders pay taker fees on each trade up to 3% of the option premium.",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "The protocol collects 20% of the taker fees.",
+          "HoldersRevenue": "vxPREMIA holders collect 80% of the taker fees.",
+          "SupplySideRevenue": "Liquidity providers earn revenue from market-making options."
+        },
+        "parentProtocol": "parent#premia",
+        "slug": "premia-v2",
+        "linkedProtocols": [
+          "Kyan",
+          "Premia V2",
+          "Premia V3",
+          "Kyan Blue Options"
+        ],
+        "id": "381"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "annualized1y": "15779428.723140495",
+        "totalAllTime": 52309887,
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "503",
+        "name": "Derive V1",
+        "displayName": "Derive V1",
+        "module": "lyra",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/derive",
+        "chains": [
+          "OP Mainnet",
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/1e8620166b5772c02e5e68e9dcd2cbb818724d69/dead/options/lyra",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#lyra",
+        "slug": "derive-v1",
+        "linkedProtocols": [
+          "Derive",
+          "Derive V1",
+          "Derive Options",
+          "Derive V3 Options"
+        ],
+        "id": "503"
+      },
+      {
+        "total24h": 264,
+        "total48hto24h": 266,
+        "totalLastFullDay": 264,
+        "total7d": 1548,
+        "total14dto7d": 1555,
+        "total30d": 7793,
+        "total60dto30d": 10233,
+        "total1y": "146679.81",
+        "annualized1y": "146679.81",
+        "total7DaysAgo": 208,
+        "total30DaysAgo": 278,
+        "totalAllTime": "404789.3599999999",
+        "average1y": "401.86249315068494",
+        "monthlyAverage1y": "12232.69429150685",
+        "change_1d": "-0.75",
+        "change_7d": "26.92",
+        "change_1m": "-5.04",
+        "change_7dover7d": "-0.45",
+        "change_30dover30d": "-23.84",
+        "breakdown24h": {
+          "robinhood": {
+            "Thetanuts Finance": 0
+          },
+          "base": {
+            "Thetanuts Finance": 264
+          },
+          "ethereum": {
+            "Thetanuts Finance": 0
+          }
+        },
+        "breakdown30d": {
+          "ethereum": {
+            "Thetanuts Finance": 0
+          },
+          "robinhood": {
+            "Thetanuts Finance": "0.71"
+          },
+          "base": {
+            "Thetanuts Finance": 7792
+          }
+        },
+        "defillamaId": "1085",
+        "name": "Thetanuts Finance",
+        "displayName": "Thetanuts Finance",
+        "module": "thetanuts",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/thetanuts-finance",
+        "chains": [
+          "Base",
+          "Ethereum",
+          "Robinhood Chain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/thetanuts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "Underlying value of options traded on Thetanuts through the OptionBook and through settled OptionFactory RFQs, including loan and collar RFQs, counted as contracts times strike for single-strike options and as collateral for spreads, butterflies and condors.",
+          "PremiumVolume": "Premium paid by option buyers on OptionBook fills and on settled OptionFactory RFQs, including the protocol fee."
+        },
+        "slug": "thetanuts-finance",
+        "id": "1085"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": 0,
+        "annualized1y": 0,
+        "totalAllTime": 3455360,
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "2605",
+        "name": "Rysk V1",
+        "displayName": "Rysk V1",
+        "module": "rysk-finance",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/rysk-v1",
+        "chains": [
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/907a33a21a905e24de53272e391f73b262898e8b/options/rysk-finance",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#rysk-finance",
+        "slug": "rysk-v1",
+        "linkedProtocols": [
+          "Rysk Finance",
+          "Rysk V1",
+          "Rysk V12",
+          "Rysk Premium"
+        ],
+        "id": "2605"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 0,
+        "total60dto30d": 12,
+        "total1y": "62377.12000000001",
+        "annualized1y": "62377.12000000001",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": "3765323.12",
+        "average1y": "170.89621917808222",
+        "monthlyAverage1y": "5202.080911780823",
+        "change_30dover30d": -100,
+        "breakdown24h": {
+          "sui": {
+            "Typus DOV": 0
+          }
+        },
+        "breakdown30d": {
+          "sui": {
+            "Typus DOV": 0
+          }
+        },
+        "defillamaId": "2946",
+        "name": "Typus DOV",
+        "displayName": "Typus DOV",
+        "module": "typus",
+        "category": "Options Vault",
+        "logo": "https://icons.llamao.fi/icons/protocols/typus-finance",
+        "chains": [
+          "Sui"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/typus",
+        "methodology": {},
+        "parentProtocol": "parent#typus-finance",
+        "slug": "typus-dov",
+        "linkedProtocols": [
+          "Typus Finance",
+          "Typus DOV"
+        ],
+        "id": "2946"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": 0,
+        "annualized1y": 0,
+        "totalAllTime": 3943507,
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "3497",
+        "name": "Premia V3",
+        "displayName": "Premia V3",
+        "module": "premia-v3",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/premia-v3",
+        "chains": [
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/907a33a21a905e24de53272e391f73b262898e8b/options/premia-v3.ts",
+        "methodology": {
+          "UserFees": "Traders pay taker fees on each trade up to 3% of the option premium.",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "The protocol collects 10% of the taker fees.",
+          "HoldersRevenue": "vxPREMIA holders collect 40% of the taker fees.",
+          "SupplySideRevenue": "Liquidity providers collect 50% of the taker fees and earn revenue from market-making options."
+        },
+        "parentProtocol": "parent#premia",
+        "slug": "premia-v3",
+        "linkedProtocols": [
+          "Kyan",
+          "Premia V2",
+          "Premia V3",
+          "Kyan Blue Options"
+        ],
+        "id": "3497"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 0,
+        "total60dto30d": 0,
+        "total1y": 0,
+        "annualized1y": 0,
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": 1322595,
+        "breakdown24h": {
+          "robinhood": {
+            "Stryke CLAMM": 0
+          },
+          "sonic": {
+            "Stryke CLAMM": 0
+          }
+        },
+        "breakdown30d": {
+          "robinhood": {
+            "Stryke CLAMM": 0
+          },
+          "sonic": {
+            "Stryke CLAMM": 0
+          },
+          "arbitrum": {
+            "Stryke CLAMM": 0
+          }
+        },
+        "defillamaId": "3817",
+        "name": "Stryke CLAMM",
+        "displayName": "Stryke CLAMM",
+        "module": "dopex",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/stryke-clamm",
+        "chains": [
+          "Arbitrum",
+          "Sonic",
+          "Base",
+          "Blast",
+          "Mantle",
+          "Robinhood Chain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/dopex",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Protocol fees charged on top of the premium (a fixed percentage of premiumAmount set in the CLAMM FeeStrategy) and sent to the feeTo address. Premiums to LPs are not included.",
+          "Revenue": "All protocol fees go to the Stryke feeTo address.",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "Call assets (calls) or put assets (puts) borrowed from concentrated-liquidity ticks to back purchased options, valued in USD; recorded as totalAssetWithdrawn on legacy markets and size on Robinhood.",
+          "PremiumVolume": "Sum of premiumAmount from LogMintOption: the premium option buyers pay, which is donated back to the LP positions whose liquidity backed the option."
+        },
+        "parentProtocol": "parent#dopex",
+        "slug": "stryke-clamm",
+        "linkedProtocols": [
+          "Stryke",
+          "Stryke CLAMM",
+          "Stryke RFQ"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Option Purchase Fees": "Protocol fee charged on top of the option premium at purchase (fixed % of premium per market, set in the CLAMM FeeStrategy)."
+          },
+          "Revenue": {
+            "Option Purchase Fees To Protocol": "The full protocol fee is transferred to the Stryke feeTo address."
+          }
+        },
+        "id": "3817"
+      },
+      {
+        "total24h": 1329,
+        "total48hto24h": 3859,
+        "totalLastFullDay": 1329,
+        "total7d": 17232,
+        "total14dto7d": 8297,
+        "total30d": "53868.00000000001",
+        "total60dto30d": 33424,
+        "total1y": 479757,
+        "annualized1y": "758057.5974025974",
+        "total7DaysAgo": 611,
+        "total30DaysAgo": 1625,
+        "totalAllTime": 479757,
+        "average1y": "2076.87012987013",
+        "monthlyAverage1y": "63219.92675324676",
+        "change_1d": "-65.56",
+        "change_7d": "117.51",
+        "change_1m": "-18.22",
+        "change_7dover7d": "107.69",
+        "change_30dover30d": "61.17",
+        "breakdown24h": {
+          "deri_chain": {
+            "Deri V4": 1329
+          }
+        },
+        "breakdown30d": {
+          "deri_chain": {
+            "Deri V4": "53868.00000000001"
+          }
+        },
+        "defillamaId": "3857",
+        "name": "Deri V4",
+        "displayName": "Deri V4",
+        "module": "deri",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/deri-v4",
+        "chains": [
+          "Deri Chain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/deri",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#deri",
+        "slug": "deri-v4",
+        "linkedProtocols": [
+          "Deri",
+          "Deri V4"
+        ],
+        "id": "3857"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "annualized1y": "665609.2391304348",
+        "totalAllTime": 335540,
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "4350",
+        "name": "Smilee Finance Arbitrum",
+        "displayName": "Smilee Finance Arbitrum",
+        "module": "smilee-finance",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/smilee-finance-arbitrum",
+        "chains": [
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/1e8620166b5772c02e5e68e9dcd2cbb818724d69/dead/options/smilee-finance",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#smilee-finance",
+        "slug": "smilee-finance-arbitrum",
+        "linkedProtocols": [
+          "Smilee Finance",
+          "Smilee Finance Arbitrum"
+        ],
+        "id": "4350"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 2399,
+        "total60dto30d": "6506.58",
+        "total1y": "9275785.58",
+        "annualized1y": "9275785.58",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": "49823747.58",
+        "average1y": "25413.111178082192",
+        "monthlyAverage1y": "773575.104260822",
+        "change_30dover30d": "-63.13",
+        "breakdown24h": {
+          "arbitrum": {
+            "Ithaca Protocol": 0
+          }
+        },
+        "breakdown30d": {
+          "arbitrum": {
+            "Ithaca Protocol": 2399
+          }
+        },
+        "defillamaId": "4418",
+        "name": "Ithaca Protocol",
+        "displayName": "Ithaca Protocol",
+        "module": "ithaca",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/ithaca-protocol",
+        "chains": [
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/ithaca",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "slug": "ithaca-protocol",
+        "id": "4418"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "annualized1y": "13749225.928308824",
+        "totalAllTime": 20491997,
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "4452",
+        "name": "Moby",
+        "displayName": "Moby",
+        "module": "moby",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/moby",
+        "chains": [
+          "Arbitrum",
+          "Berachain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/907a33a21a905e24de53272e391f73b262898e8b/options/moby",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "slug": "moby",
+        "id": "4452"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 0,
+        "total60dto30d": 0,
+        "total1y": 12660,
+        "annualized1y": 12660,
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": 4077250,
+        "average1y": "34.68493150684932",
+        "monthlyAverage1y": "1055.8093150684933",
+        "breakdown24h": {
+          "btr": {
+            "Jasper Vault": 0
+          },
+          "base": {
+            "Jasper Vault": 0
+          },
+          "arbitrum": {
+            "Jasper Vault": 0
+          }
+        },
+        "breakdown30d": {
+          "base": {
+            "Jasper Vault": 0
+          },
+          "arbitrum": {
+            "Jasper Vault": 0
+          },
+          "btr": {
+            "Jasper Vault": 0
+          }
+        },
+        "defillamaId": "4630",
+        "name": "Jasper Vault",
+        "displayName": "Jasper Vault",
+        "module": "jaspervault",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/jasper-vault",
+        "chains": [
+          "Arbitrum",
+          "Base",
+          "Bitlayer"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/jaspervault",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "slug": "jasper-vault",
+        "id": "4630"
+      },
+      {
+        "total24h": "10.54",
+        "total48hto24h": 0,
+        "totalLastFullDay": "10.54",
+        "total7d": "12.799999999999999",
+        "total14dto7d": 0,
+        "total30d": "12.799999999999999",
+        "total60dto30d": 199651,
+        "total1y": "5588116.8",
+        "annualized1y": "5588116.8",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": "19597471.8",
+        "average1y": "15309.90904109589",
+        "monthlyAverage1y": "466033.63121095893",
+        "change_30dover30d": "-99.99",
+        "breakdown24h": {
+          "polygon": {
+            "SOFA.org": 0
+          },
+          "bsc": {
+            "SOFA.org": 0
+          },
+          "arbitrum": {
+            "SOFA.org": 0
+          },
+          "ethereum": {
+            "SOFA.org": "10.54"
+          }
+        },
+        "breakdown30d": {
+          "polygon": {
+            "SOFA.org": 0
+          },
+          "bsc": {
+            "SOFA.org": 0
+          },
+          "arbitrum": {
+            "SOFA.org": "0.05"
+          },
+          "ethereum": {
+            "SOFA.org": "12.75"
+          }
+        },
+        "defillamaId": "4779",
+        "name": "SOFA.org",
+        "displayName": "SOFA.org",
+        "module": "sofa-org",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/sofa.org",
+        "chains": [
+          "Ethereum",
+          "Arbitrum",
+          "BSC",
+          "Polygon",
+          "Sei"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/sofa-org",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "slug": "sofa.org",
+        "id": "4779"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total60dto30d": 0,
+        "total1y": "258.8",
+        "annualized1y": "295.19375",
+        "totalAllTime": "43372.799999999996",
+        "average1y": "0.8087500000000001",
+        "monthlyAverage1y": "24.618350000000003",
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "4950",
+        "name": "TON Hedge",
+        "displayName": "TON Hedge",
+        "module": "ton-hedge",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/ton-hedge",
+        "chains": [
+          "TON"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/3421bf3209146a1a889651437915efb3a48a787d/options/ton-hedge.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "Volume": "Total costs + payouts"
+        },
+        "slug": "ton-hedge",
+        "id": "4950"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": 4837,
+        "annualized1y": "7265.45267489712",
+        "totalAllTime": 37136,
+        "average1y": "19.905349794238685",
+        "monthlyAverage1y": "605.9188477366256",
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "4957",
+        "name": "Arrow Markets",
+        "displayName": "Arrow Markets",
+        "module": "arrow-markets",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/arrow-markets",
+        "chains": [
+          "Avalanche"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/79df3bd74a7bab0e7f6358ec4b7d9c6991da159b/options/arrow-markets",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "slug": "arrow-markets",
+        "id": "4957"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "annualized1y": "73642.12962962964",
+        "totalAllTime": 76265,
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "4963",
+        "name": "Umoja Synths",
+        "displayName": "Umoja Synths",
+        "module": "umoja",
+        "category": "Synthetics",
+        "logo": "https://icons.llamao.fi/icons/protocols/umoja-synths",
+        "chains": [
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/1e8620166b5772c02e5e68e9dcd2cbb818724d69/dead/options/umoja",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Fees paid by users",
+          "ProtocolRevenue": "Percentage of fees going to treasury",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#umoja-protocol",
+        "slug": "umoja-synths",
+        "linkedProtocols": [
+          "Umoja Protocol",
+          "Umoja Synths"
+        ],
+        "id": "4963"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 0,
+        "total60dto30d": 0,
+        "total1y": 0,
+        "annualized1y": 0,
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": 1252472,
+        "breakdown24h": {
+          "arbitrum": {
+            "PancakeSwap Options": 0
+          }
+        },
+        "breakdown30d": {
+          "arbitrum": {
+            "PancakeSwap Options": 0
+          }
+        },
+        "defillamaId": "4967",
+        "name": "PancakeSwap Options",
+        "displayName": "PancakeSwap Options",
+        "module": "pancakeswap-options",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/pancakeswap-options",
+        "chains": [
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/pancakeswap-options",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#pancakeswap",
+        "slug": "pancakeswap-options",
+        "linkedProtocols": [
+          "PancakeSwap",
+          "PancakeSwap Options"
+        ],
+        "id": "4967"
+      },
+      {
+        "total24h": 687422,
+        "total48hto24h": 14772,
+        "totalLastFullDay": 687422,
+        "total7d": 821413,
+        "total14dto7d": 563316,
+        "total30d": 3357611,
+        "total60dto30d": 2921753,
+        "total1y": 17674154,
+        "annualized1y": 17674154,
+        "total7DaysAgo": 519171,
+        "total30DaysAgo": 1986,
+        "totalAllTime": 126599767,
+        "average1y": "48422.3397260274",
+        "monthlyAverage1y": "1473976.021260274",
+        "change_1d": "4553.55",
+        "change_7d": "32.41",
+        "change_1m": "34513.39",
+        "change_7dover7d": "45.82",
+        "change_30dover30d": "14.92",
+        "breakdown24h": {
+          "ethereum": {
+            "Aevo Options": 687422
+          }
+        },
+        "breakdown30d": {
+          "ethereum": {
+            "Aevo Options": 3357611
+          }
+        },
+        "defillamaId": "5059",
+        "name": "Aevo Options",
+        "displayName": "Aevo Options",
+        "module": "aevo",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/aevo-options",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/aevo",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#aevo",
+        "slug": "aevo-options",
+        "linkedProtocols": [
+          "Aevo",
+          "Aevo Options"
+        ],
+        "id": "5059"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": 424449575,
+        "annualized1y": "509618733.14144737",
+        "totalAllTime": 625324237,
+        "average1y": "1396215.707236842",
+        "monthlyAverage1y": "42500806.128289476",
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "5060",
+        "name": "Derive Options",
+        "displayName": "Derive Options",
+        "module": "lyra-v2",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/derive",
+        "chains": [
+          "Derive Chain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/c6dbda42d2466dd673b7432a4ff16dc38d1132e1/options/lyra-v2",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#lyra",
+        "slug": "derive-options",
+        "linkedProtocols": [
+          "Derive",
+          "Derive V1",
+          "Derive Options",
+          "Derive V3 Options"
+        ],
+        "id": "5060"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 0,
+        "total60dto30d": 0,
+        "total1y": 0,
+        "annualized1y": 0,
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": 1060700,
+        "breakdown24h": {
+          "hyperliquid": {
+            "Racks": 0
+          }
+        },
+        "breakdown30d": {
+          "hyperliquid": {
+            "Racks": 0
+          }
+        },
+        "defillamaId": "6337",
+        "name": "Racks",
+        "displayName": "Racks",
+        "module": "optfun",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/racks",
+        "chains": [
+          "Hyperliquid L1"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/optfun",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "V1 (Before Sept 25, 2025): On-chain execution - Notional volume calculated as size * btcPrice / 100 from LimitOrderFilled events. V2 (After Sept 25, 2025): Off-chain execution - Notional volume summed from CycleSettled events in USDC.",
+          "PremiumVolume": "V1 (Before Sept 25, 2025): Premium volume calculated as limitPrice * size from LimitOrderFilled events. V2 (After Sept 25, 2025): Premium volume summed from CycleSettled events in USDC."
+        },
+        "slug": "racks",
+        "id": "6337"
+      },
+      {
+        "total24h": 22726,
+        "total48hto24h": 63364,
+        "totalLastFullDay": 22726,
+        "total7d": 336272,
+        "total14dto7d": 205106,
+        "total30d": 875463,
+        "total60dto30d": 1075109,
+        "total1y": 19692735,
+        "annualized1y": 19692735,
+        "total7DaysAgo": 27968,
+        "total30DaysAgo": 63132,
+        "totalAllTime": 22571933,
+        "average1y": "53952.69863013698",
+        "monthlyAverage1y": "1642320.1463013699",
+        "change_1d": "-64.13",
+        "change_7d": "-18.74",
+        "change_1m": -64,
+        "change_7dover7d": "63.95",
+        "change_30dover30d": "-18.57",
+        "breakdown24h": {
+          "hyperliquid": {
+            "Rysk V12": 22726
+          }
+        },
+        "breakdown30d": {
+          "hyperliquid": {
+            "Rysk V12": 875463
+          }
+        },
+        "defillamaId": "6415",
+        "name": "Rysk V12",
+        "displayName": "Rysk V12",
+        "module": "rysk-v12",
+        "category": "Options Vault",
+        "logo": "https://icons.llamao.fi/icons/protocols/rysk-v12",
+        "chains": [
+          "Hyperliquid L1"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/rysk-v12",
+        "methodology": {},
+        "parentProtocol": "parent#rysk-finance",
+        "slug": "rysk-v12",
+        "linkedProtocols": [
+          "Rysk Finance",
+          "Rysk V1",
+          "Rysk V12",
+          "Rysk Premium"
+        ],
+        "id": "6415"
+      },
+      {
+        "total24h": 1950,
+        "total48hto24h": 269,
+        "totalLastFullDay": 1950,
+        "total7d": "9678.91",
+        "total14dto7d": "1908.81",
+        "total30d": "75523.29000000001",
+        "total60dto30d": "33463.41",
+        "total1y": "1982554.0899999999",
+        "annualized1y": "2026981.0724089635",
+        "total7DaysAgo": 219,
+        "total30DaysAgo": 6203,
+        "totalAllTime": "2017382.0899999999",
+        "average1y": "5553.372801120448",
+        "monthlyAverage1y": "169044.66806610642",
+        "change_1d": "624.91",
+        "change_7d": "790.41",
+        "change_1m": "-68.56",
+        "change_7dover7d": "407.07",
+        "change_30dover30d": "125.69",
+        "breakdown24h": {
+          "hyperliquid": {
+            "Hypersurface": 1950
+          },
+          "base": {
+            "Hypersurface": 0
+          }
+        },
+        "breakdown30d": {
+          "base": {
+            "Hypersurface": 0
+          },
+          "hyperliquid": {
+            "Hypersurface": "75523.29000000001"
+          }
+        },
+        "defillamaId": "7189",
+        "name": "Hypersurface",
+        "displayName": "Hypersurface",
+        "module": "hypersurface",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/hypersurface",
+        "chains": [
+          "Hyperliquid L1",
+          "Base"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/hypersurface",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "Sum of the notional value (in USD) of all options traded on the protocol during the period, across every collateral pool on the chain. Calculated as sum of |leg.amount| x oracle_price_at_trade_time for each trade leg.",
+          "PremiumVolume": "Sum of all premiums paid for options traded on the protocol during the period, across every collateral pool on the chain."
+        },
+        "slug": "hypersurface",
+        "id": "7189"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 0,
+        "total60dto30d": 0,
+        "total1y": "205091.19",
+        "annualized1y": "253756.89610169493",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": "205091.19",
+        "average1y": "695.224372881356",
+        "monthlyAverage1y": "21162.629910508476",
+        "breakdown24h": {
+          "hyperliquid": {
+            "Rysk Premium": 0
+          },
+          "ethereum": {
+            "Rysk Premium": 0
+          }
+        },
+        "breakdown30d": {
+          "hyperliquid": {
+            "Rysk Premium": 0
+          },
+          "ethereum": {
+            "Rysk Premium": 0
+          }
+        },
+        "defillamaId": "7550",
+        "name": "Rysk Premium",
+        "displayName": "Rysk Premium",
+        "module": "rysk-premium",
+        "category": "Yield",
+        "logo": "https://icons.llamao.fi/icons/protocols/rysk-premium",
+        "chains": [
+          "Hyperliquid L1",
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/rysk-premium",
+        "methodology": {
+          "UserFees": "Pays management + performance fees",
+          "Fees": "Yield",
+          "Revenue": "Management + performance fees",
+          "ProtocolRevenue": "Gets management + performance fees",
+          "SupplySideRevenue": "Generated yield excluding protocol fees"
+        },
+        "parentProtocol": "parent#rysk-finance",
+        "slug": "rysk-premium",
+        "linkedProtocols": [
+          "Rysk Finance",
+          "Rysk V1",
+          "Rysk V12",
+          "Rysk Premium"
+        ],
+        "id": "7550"
+      },
+      {
+        "total24h": 6266,
+        "total48hto24h": 4486,
+        "totalLastFullDay": 6266,
+        "total7d": 204572,
+        "total14dto7d": 72188,
+        "total30d": "324194.57",
+        "total60dto30d": "322600.97",
+        "total1y": "2264694.5900000003",
+        "annualized1y": "2666495.2430645167",
+        "total7DaysAgo": 21481,
+        "total30DaysAgo": 6568,
+        "totalAllTime": "2264694.5900000003",
+        "average1y": "7305.46641935484",
+        "monthlyAverage1y": "222378.39780516134",
+        "change_1d": "39.68",
+        "change_7d": "-70.83",
+        "change_1m": "-4.6",
+        "change_7dover7d": "183.39",
+        "change_30dover30d": "0.49",
+        "breakdown24h": {
+          "robinhood": {
+            "CallPut": "0.99"
+          },
+          "base": {
+            "CallPut": 6265
+          }
+        },
+        "breakdown30d": {
+          "base": {
+            "CallPut": 321944
+          },
+          "robinhood": {
+            "CallPut": "2249.48"
+          }
+        },
+        "defillamaId": "7562",
+        "name": "CallPut",
+        "displayName": "CallPut",
+        "module": "callput",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/callput",
+        "chains": [
+          "Base",
+          "Robinhood Chain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/callput",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "Sum of IncreaseAccumulatedNotionalVolume events emitted by the CallPut Controller on each trade (size * spot price), denominated in USD.",
+          "PremiumVolume": "Sum of IncreaseAccumulatedExecutionPrice events emitted by the CallPut Controller on each trade (size * execution price) \u2014 the option premium paid \u2014 denominated in USD."
+        },
+        "slug": "callput",
+        "id": "7562"
+      },
+      {
+        "total24h": 230717,
+        "total48hto24h": 667410,
+        "totalLastFullDay": 230717,
+        "total7d": 1784331,
+        "total14dto7d": 1539210,
+        "total30d": 12589092,
+        "total60dto30d": 5684019,
+        "total1y": "24319173.75",
+        "annualized1y": "34538904.35311284",
+        "total7DaysAgo": 508676,
+        "total30DaysAgo": 3030580,
+        "totalAllTime": "24319173.75",
+        "average1y": "94627.13521400778",
+        "monthlyAverage1y": "2880449.995914397",
+        "change_1d": "-65.43",
+        "change_7d": "-54.64",
+        "change_1m": "-92.39",
+        "change_7dover7d": "15.93",
+        "change_30dover30d": "121.48",
+        "breakdown24h": {
+          "paradex": {
+            "Paradex Options": 230717
+          }
+        },
+        "breakdown30d": {
+          "paradex": {
+            "Paradex Options": 12589092
+          }
+        },
+        "defillamaId": "7652",
+        "name": "Paradex Options",
+        "displayName": "Paradex Options",
+        "module": "paradex",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/paradex-options",
+        "chains": [
+          "Paradex"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/paradex",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "Notional value of options traded on Paradex: contracts traded times the underlying price. From 2026-10-31 it is computed from the public Paradex trades API and minute underlying prices; earlier days come from the Paradex stats dashboard.",
+          "PremiumVolume": "Option premiums paid on Paradex, excluding expiry settlements. From 2026-10-31 it is summed from the public Paradex trades API; earlier days come from the Paradex stats dashboard."
+        },
+        "parentProtocol": "parent#paradex",
+        "slug": "paradex-options",
+        "linkedProtocols": [
+          "Paradex",
+          "Paradex Options"
+        ],
+        "id": "7652"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 4163,
+        "total60dto30d": "5223.04",
+        "total1y": "4258822.350000001",
+        "annualized1y": "4258822.350000001",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 385,
+        "totalAllTime": "6999277.350000001",
+        "average1y": "11668.006438356166",
+        "monthlyAverage1y": "355174.1159835617",
+        "change_1m": -100,
+        "change_30dover30d": "-20.3",
+        "breakdown24h": {
+          "arbitrum": {
+            "Toros Options": 0
+          }
+        },
+        "breakdown30d": {
+          "arbitrum": {
+            "Toros Options": 4163
+          }
+        },
+        "defillamaId": "7654",
+        "name": "Toros Options",
+        "displayName": "Toros Options",
+        "module": "toros",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/toros-options",
+        "chains": [
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/toros",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "Underlying WBTC size of every perpetual option position opened, adjusted (absolute size change) or closed on the Toros Perpetual Options market, multiplied by the oracle price recorded in the on-chain LeverageOpen/LeverageAdjust/LeverageClose event.",
+          "PremiumVolume": "Trade fees paid in WBTC by option buyers on each open, adjust and close, as recorded in the same events. Ongoing funding paid by open positions is not included."
+        },
+        "parentProtocol": "parent#dhedge",
+        "slug": "toros-options",
+        "linkedProtocols": [
+          "Chamber",
+          "Toros Options"
+        ],
+        "breakdownMethodology": {
+          "NotionalVolume": {
+            "Options notional": "Absolute WBTC size traded times the execution oracle price."
+          },
+          "PremiumVolume": {
+            "Options premiums": "Trade fee charged on each position open, adjust and close."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "7654"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total60dto30d": 0,
+        "total1y": 270075,
+        "annualized1y": "553805.4775280899",
+        "totalAllTime": 270075,
+        "average1y": "1517.2752808988764",
+        "monthlyAverage1y": "46185.8595505618",
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "7756",
+        "name": "Kyan Blue Options",
+        "displayName": "Kyan Blue Options",
+        "module": "kyan",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/kyan-blue-options",
+        "chains": [
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/3421bf3209146a1a889651437915efb3a48a787d/options/kyan.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#premia",
+        "slug": "kyan-blue-options",
+        "linkedProtocols": [
+          "Kyan",
+          "Premia V2",
+          "Premia V3",
+          "Kyan Blue Options"
+        ],
+        "id": "7756"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": "2465.2399999999993",
+        "annualized1y": "3272.045818181817",
+        "totalAllTime": "5305.489999999998",
+        "average1y": "8.964509090909088",
+        "monthlyAverage1y": "272.8796567272727",
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "7944",
+        "name": "Prodigy.Fi V1",
+        "displayName": "Prodigy.Fi V1",
+        "module": "prodigy-fi",
+        "category": "Options Vault",
+        "logo": "https://icons.llamao.fi/icons/protocols/prodigy.fi-v1",
+        "chains": [
+          "Berachain",
+          "Base",
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/79df3bd74a7bab0e7f6358ec4b7d9c6991da159b/options/prodigy-fi",
+        "methodology": {
+          "NotionalVolume": "Notional volume is the principal deposited into Prodigy.Fi DCI vaults, counted in each vault's investment token when the on-chain Deposit event is emitted.",
+          "PremiumVolume": "Premium volume is computed from each on-chain Deposit event as deposited principal multiplied by the vault yieldValue, denominated in the same investment token."
+        },
+        "parentProtocol": "parent#prodigy-fi",
+        "slug": "prodigy.fi-v1",
+        "linkedProtocols": [
+          "Prodigy.Fi",
+          "Prodigy.Fi V1",
+          "Prodigy.Fi V2"
+        ],
+        "id": "7944"
+      },
+      {
+        "total24h": 600,
+        "total48hto24h": 959,
+        "totalLastFullDay": 600,
+        "total7d": 8946,
+        "total14dto7d": 2689,
+        "total30d": "16113.07",
+        "total60dto30d": "17361.08",
+        "total1y": "78944.8",
+        "annualized1y": "122096.8305084746",
+        "total7DaysAgo": 381,
+        "total30DaysAgo": 473,
+        "totalAllTime": "78944.8",
+        "average1y": "334.5118644067797",
+        "monthlyAverage1y": "10182.541152542375",
+        "change_1d": "-37.43",
+        "change_7d": "57.48",
+        "change_1m": "26.85",
+        "change_7dover7d": "232.69",
+        "change_30dover30d": "-7.19",
+        "breakdown24h": {
+          "robinhood": {
+            "Panoptic V2": "7.24"
+          },
+          "ethereum": {
+            "Panoptic V2": 593
+          }
+        },
+        "breakdown30d": {
+          "robinhood": {
+            "Panoptic V2": "220.47"
+          },
+          "ethereum": {
+            "Panoptic V2": 15893
+          }
+        },
+        "defillamaId": "8039",
+        "name": "Panoptic V2",
+        "displayName": "Panoptic V2",
+        "module": "panoptic-v2",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/panoptic-v2",
+        "chains": [
+          "Ethereum",
+          "Robinhood Chain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/panoptic-v2",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "All protocol and builder commissions charged by Panoptic V2 during the UTC day.",
+          "Revenue": "All Panoptic V2 protocol and builder commissions. Builder commissions currently belong to the Panoptic protocol, so revenue equals fees.",
+          "ProtocolRevenue": "All Panoptic V2 protocol and builder commissions currently controlled by the Panoptic protocol treasury.",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "Gross underlying exposure of every Panoptic V2 option leg minted or burned. The raw token amounts use the same position-size and geometric-mean tick-range calculation as Panoptic's /info analytics and are valued by DefiLlama.",
+          "PremiumVolume": "Gross streaming premium accrued during the UTC day, including premium accrued by positions that remain open. Panoptic calculates this from Uniswap fee-growth deltas and Panoptic's utilization spread at historical blocks."
+        },
+        "parentProtocol": "parent#panoptic",
+        "slug": "panoptic-v2",
+        "linkedProtocols": [
+          "Panoptic protocol",
+          "Panoptic V2"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Protocol Option Commissions": "Option commission recorded on-chain as commissionPaidProtocol.",
+            "Builder Option Commissions": "Option commission recorded on-chain as commissionPaidBuilder."
+          },
+          "Revenue": {
+            "Protocol Option Commissions To Treasury": "Protocol option commission paid to the Panoptic-controlled treasury.",
+            "Builder Option Commissions To Protocol": "Builder option commission currently owned by the Panoptic protocol."
+          },
+          "ProtocolRevenue": {
+            "Protocol Option Commissions To Treasury": "Protocol option commission paid to the Panoptic-controlled treasury.",
+            "Builder Option Commissions To Protocol": "Builder option commission currently owned by the Panoptic protocol."
+          }
+        },
+        "id": "8039"
+      },
+      {
+        "total24h": 4633,
+        "total48hto24h": 23996,
+        "totalLastFullDay": 4633,
+        "total7d": 94226,
+        "total14dto7d": 115065,
+        "total30d": 333155,
+        "total60dto30d": 208825,
+        "total1y": "1630626.74",
+        "annualized1y": "3149093.968783069",
+        "total7DaysAgo": 2669,
+        "total30DaysAgo": 32381,
+        "totalAllTime": "1630626.74",
+        "average1y": "8627.654708994709",
+        "monthlyAverage1y": "262625.80934179894",
+        "change_1d": "-80.69",
+        "change_7d": "73.59",
+        "change_1m": "-85.69",
+        "change_7dover7d": "-18.11",
+        "change_30dover30d": "59.54",
+        "breakdown24h": {
+          "off_chain": {
+            "Hypercall": 4633
+          }
+        },
+        "breakdown30d": {
+          "off_chain": {
+            "Hypercall": 333155
+          }
+        },
+        "defillamaId": "8128",
+        "name": "Hypercall",
+        "displayName": "Hypercall",
+        "module": "hypercall",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/hypercall",
+        "chains": [
+          "Off Chain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/hypercall.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "Contracts traded on Hypercall times the underlying price, taken as the open of the Hyperliquid 1h candle (BTC/ETH perps, trade.xyz perps for equities and indices) containing the trade, or of the 1d candle once hourly candles are no longer served. Each fill is counted once.",
+          "PremiumVolume": "Contracts traded on Hypercall times the option premium paid. Each fill is counted once."
+        },
+        "parentProtocol": "parent#synapse",
+        "slug": "hypercall",
+        "linkedProtocols": [
+          "Synapse",
+          "Hypercall"
+        ],
+        "id": "8128"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": 5369,
+        "annualized1y": 391937,
+        "totalAllTime": 5369,
+        "average1y": "1073.8",
+        "breakdown24h": null,
+        "breakdown30d": null,
+        "defillamaId": "8547",
+        "name": "Rocket Options",
+        "displayName": "Rocket Options",
+        "module": "rocket",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/rocket-options",
+        "chains": [
+          "Off Chain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/3421bf3209146a1a889651437915efb3a48a787d/options/rocket",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "Rolling 24h notional volume (contracts traded x underlying value) across all listed option underlyings on Rocket, currently BTC and ETH, as reported by Rocket's indexer (GET /indexer/options-volume-24h).",
+          "PremiumVolume": "Rolling 24h USDC premium traded, summed over all listed option instruments (quoteVolume24h from GET /instruments, all pages)."
+        },
+        "parentProtocol": "parent#rocket",
+        "slug": "rocket-options",
+        "linkedProtocols": [
+          "Rocket",
+          "Rocket Options"
+        ],
+        "breakdownMethodology": {
+          "NotionalVolume": {
+            "Options notional": "Underlying value of option contracts traded in the last 24h, per Rocket's indexer aggregate."
+          },
+          "PremiumVolume": {
+            "Options premiums": "USDC premium paid by option buyers in the last 24h."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "8547"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": "0.37",
+        "total14dto7d": "26.35",
+        "total30d": "28.070000000000004",
+        "total60dto30d": "328.8",
+        "total1y": "457.4500000000001",
+        "annualized1y": "1795.3682795698928",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": "457.4500000000001",
+        "average1y": "4.918817204301076",
+        "monthlyAverage1y": "149.72879569892476",
+        "change_7dover7d": "-98.6",
+        "change_30dover30d": "-91.46",
+        "breakdown24h": {
+          "berachain": {
+            "Prodigy.Fi V2": 0
+          },
+          "base": {
+            "Prodigy.Fi V2": 0
+          },
+          "hyperliquid": {
+            "Prodigy.Fi V2": 0
+          },
+          "ethereum": {
+            "Prodigy.Fi V2": 0
+          }
+        },
+        "breakdown30d": {
+          "berachain": {
+            "Prodigy.Fi V2": 0
+          },
+          "base": {
+            "Prodigy.Fi V2": "26.580000000000002"
+          },
+          "ethereum": {
+            "Prodigy.Fi V2": "0.36"
+          },
+          "hyperliquid": {
+            "Prodigy.Fi V2": "1.1300000000000001"
+          }
+        },
+        "defillamaId": "8574",
+        "name": "Prodigy.Fi V2",
+        "displayName": "Prodigy.Fi V2",
+        "module": "prodigy-fi-v2",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/prodigy.fi-v2",
+        "chains": [
+          "Hyperliquid L1",
+          "Berachain",
+          "Ethereum",
+          "Base"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/prodigy-fi-v2",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "Principal deposited by users into Prodigy.Fi DCI vaults, counted in each vault's investment token. Vault capacity listed by Prodigy but not filled by users is excluded.",
+          "PremiumVolume": "Yield earned by depositors on that principal, computed as the deposited amount multiplied by the vault's yield at deposit time."
+        },
+        "parentProtocol": "parent#prodigy-fi",
+        "slug": "prodigy.fi-v2",
+        "linkedProtocols": [
+          "Prodigy.Fi",
+          "Prodigy.Fi V1",
+          "Prodigy.Fi V2"
+        ],
+        "id": "8574"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 0,
+        "total60dto30d": "4.109999999999999",
+        "total1y": "267.5",
+        "annualized1y": "1148.6764705882354",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": "267.5",
+        "average1y": "3.1470588235294117",
+        "monthlyAverage1y": "95.7964705882353",
+        "change_30dover30d": -100,
+        "breakdown24h": {
+          "base": {
+            "Stochastic Finance": 0
+          }
+        },
+        "breakdown30d": {
+          "base": {
+            "Stochastic Finance": 0
+          }
+        },
+        "defillamaId": "8650",
+        "name": "Stochastic Finance",
+        "displayName": "Stochastic Finance",
+        "module": "stochastic-finance",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/stochastic-finance",
+        "chains": [
+          "Base"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/stochastic-finance",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Sum of `fee` fields from `OptionExercised` (settlement fee on each exercised leg) and `PositionClosed` (matched-pair close fee). Both are charged at `1 / sf_fee_divisor` of the exercised/closed collateral and paid in USDC.",
+          "Revenue": "Equal to Fees (sum of `OptionExercised` and `PositionClosed` fees): the protocol has no governance token, and every fee is transferred to the on-chain `feeCollector_address` (which the owner can rotate via `setFeeCollector` / `FeeCollectorChanged`).",
+          "ProtocolRevenue": "Equal to Fees (sum of `OptionExercised` and `PositionClosed` fees): the protocol has no governance token, and every fee is transferred to the on-chain `feeCollector_address` (which the owner can rotate via `setFeeCollector` / `FeeCollectorChanged`).",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "Sum of `amount` from each `optionIssued` event on StochasticOptions: USDC collateral committed by writers when minting a paired (long + short) position. Following the Prodigy/Dopex/Rysk convention of counting raw token amount (no oracle multiplication), this is the unit count of options minted \u2014 `1 USDC = 1 option unit` per protocol design.",
+          "PremiumVolume": "Sum of USDC paid by option buyers on SFSwapV0Pair AMM pools, direction USDC\u2192tradeToken only (the `amount0In` field of each `Swap` event). The reverse direction (tradeToken\u2192USDC) is a writer unwinding their previously-sold leg and does not count as new premium inflow. Pair addresses are discovered from `PairCreated` events on the factory (one-time event per (token, tokenId) tuple)."
+        },
+        "slug": "stochastic-finance",
+        "breakdownMethodology": {
+          "Fees": {
+            "Option Exercise Fee": "Settlement fee on each leg exercised via `OptionExercised`. Computed as `1 / sf_fee_divisor` of the collateral burned and transferred to `feeCollector_address`.",
+            "Option Close Fee": "Matched-pair close fee on each leg unwound via `PositionClosed`. Same rate as the exercise fee (so this is not a cheaper substitute for `exercise`) and transferred to `feeCollector_address`."
+          },
+          "Revenue": {
+            "Option Exercise Fee": "Exercise settlement fees routed to the on-chain `feeCollector_address`.",
+            "Option Close Fee": "Matched-pair close fees routed to the on-chain `feeCollector_address`."
+          },
+          "ProtocolRevenue": {
+            "Option Exercise Fee": "Exercise settlement fees routed to the on-chain `feeCollector_address`.",
+            "Option Close Fee": "Matched-pair close fees routed to the on-chain `feeCollector_address`."
+          }
+        },
+        "id": "8650"
+      },
+      {
+        "total24h": 264,
+        "total48hto24h": 266,
+        "totalLastFullDay": 264,
+        "total7d": 1547,
+        "total14dto7d": 1555,
+        "total30d": 7790,
+        "total60dto30d": 10216,
+        "total1y": "141882.69",
+        "annualized1y": "141882.69",
+        "total7DaysAgo": 208,
+        "total30DaysAgo": 278,
+        "totalAllTime": "149239.08000000002",
+        "average1y": "388.719698630137",
+        "monthlyAverage1y": "11832.62762630137",
+        "change_1d": "-0.75",
+        "change_7d": "26.92",
+        "change_1m": "-5.04",
+        "change_7dover7d": "-0.51",
+        "change_30dover30d": "-23.75",
+        "breakdown24h": {
+          "base": {
+            "Odette": 264
+          }
+        },
+        "breakdown30d": {
+          "base": {
+            "Odette": 7790
+          }
+        },
+        "defillamaId": "8843",
+        "name": "Odette",
+        "displayName": "Odette",
+        "module": "odette",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/odette",
+        "chains": [
+          "Base"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/odette",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "Underlying value of options bought and sold through Odette on Base, identified by the Odette referrer address on the OptionBook contracts, counted as contracts times strike, using the mean strike for spreads, butterflies and condors, counted once per fill, not per leg.",
+          "PremiumVolume": "Premium paid by option buyers on OptionBook fills referred by Odette."
+        },
+        "slug": "odette",
+        "id": "8843"
+      },
+      {
+        "total24h": 10770412,
+        "total48hto24h": 11629676,
+        "totalLastFullDay": 10770412,
+        "total7d": 50313736,
+        "total14dto7d": 25768719,
+        "total30d": 185993483,
+        "total60dto30d": 71006612,
+        "total1y": 259650131,
+        "annualized1y": "1553644226.4754097",
+        "total7DaysAgo": 2501408,
+        "total30DaysAgo": 1931925,
+        "totalAllTime": 259650131,
+        "average1y": "4256559.5245901635",
+        "monthlyAverage1y": "129569671.92852458",
+        "change_1d": "-7.39",
+        "change_7d": "330.57",
+        "change_1m": "457.5",
+        "change_7dover7d": "95.25",
+        "change_30dover30d": "161.94",
+        "breakdown24h": {
+          "derive_v3": {
+            "Derive V3 Options": 10770412
+          }
+        },
+        "breakdown30d": {
+          "derive_v3": {
+            "Derive V3 Options": 185993483
+          }
+        },
+        "defillamaId": "8931",
+        "name": "Derive V3 Options",
+        "displayName": "Derive V3 Options",
+        "module": "derive-v3",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/derive",
+        "chains": [
+          "Derive V3"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/derive-v3.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "Notional value of options traded on Derive.",
+          "PremiumVolume": "Premium paid on options traded on Derive."
+        },
+        "parentProtocol": "parent#lyra",
+        "slug": "derive-v3-options",
+        "linkedProtocols": [
+          "Derive",
+          "Derive V1",
+          "Derive Options",
+          "Derive V3 Options"
+        ],
+        "id": "8931"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 1226,
+        "total14dto7d": 1457,
+        "total30d": "4249.74",
+        "total60dto30d": "451.93000000000006",
+        "total1y": "4701.67",
+        "annualized1y": "30644.81339285714",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": "4701.67",
+        "average1y": "83.95839285714285",
+        "monthlyAverage1y": "2555.6934785714284",
+        "change_7dover7d": "-15.85",
+        "change_30dover30d": "840.35",
+        "breakdown24h": {
+          "robinhood": {
+            "HedgeHood Stock Yield": 0
+          },
+          "bsc": {
+            "HedgeHood Stock Yield": 0
+          }
+        },
+        "breakdown30d": {
+          "robinhood": {
+            "HedgeHood Stock Yield": "4249.74"
+          },
+          "bsc": {
+            "HedgeHood Stock Yield": 0
+          }
+        },
+        "defillamaId": "9100",
+        "name": "HedgeHood Stock Yield",
+        "displayName": "HedgeHood Stock Yield",
+        "module": "hedgehood-stock-yield",
+        "category": "Options Vault",
+        "logo": "https://icons.llamao.fi/icons/protocols/hedgehood-stock-yield",
+        "chains": [
+          "Robinhood Chain",
+          "BSC"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/hedgehood-stock-yield",
+        "methodology": {
+          "NotionalVolume": "The stock covered by each option when it is sold, valued at the stock token price: EpochLocked.coveredStock for the v1 vault, PositionOpened.size on every option book of the v2 and v2.1 funds.",
+          "PremiumVolume": "The premium the option buyer pays for each option the vaults sell, counted when it is sold: QuotedLocked.premium (USDG) for the v1 vault's quoted desk, PositionOpened.premium for the v2 and v2.1 funds (USDG on Robinhood Chain, USDT on BNB Chain). A trade voided within its first hour still counts here; 90% of its premium is refunded."
+        },
+        "parentProtocol": "parent#hedgehood",
+        "slug": "hedgehood-stock-yield",
+        "linkedProtocols": [
+          "HedgeHood",
+          "HedgeHood Stock Yield",
+          "HedgeHood Options"
+        ],
+        "id": "9100"
+      },
+      {
+        "total24h": 792,
+        "total48hto24h": 425,
+        "totalLastFullDay": 792,
+        "total7d": 1456,
+        "total14dto7d": "2970.22",
+        "total30d": "6251.59",
+        "total60dto30d": "4052.7599999999998",
+        "total1y": "10705.349999999999",
+        "annualized1y": "67369.875",
+        "total7DaysAgo": "5.22",
+        "total30DaysAgo": 0,
+        "totalAllTime": "10705.349999999999",
+        "average1y": "184.575",
+        "monthlyAverage1y": "5618.463",
+        "change_1d": "86.35",
+        "change_7d": "15072.41",
+        "change_7dover7d": "-50.98",
+        "change_30dover30d": "54.26",
+        "breakdown24h": {
+          "solana": {
+            "Olive Exchange Options": 792
+          }
+        },
+        "breakdown30d": {
+          "solana": {
+            "Olive Exchange Options": "6251.59"
+          }
+        },
+        "defillamaId": "9276",
+        "name": "Olive Exchange Options",
+        "displayName": "Olive Exchange Options",
+        "module": "olive-exchange-options",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/olive-exchange-options",
+        "chains": [
+          "Solana"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/olive-exchange-options",
+        "methodology": {
+          "UserFees": "All option and chooser trading fees, paid by Olive's option traders.",
+          "Fees": "Fees option and chooser traders pay Olive on opening and closing positions (market and limit orders, sell-backs and take-profit and stop-loss sells). Liquidity deposit and withdrawal fees on the pools Olive's options and perps share are counted in Olive's perps listing.",
+          "Revenue": "Olive's share of option and chooser trading fees: 25% of each fee since launch, set per pool on chain.",
+          "ProtocolRevenue": "Olive's share of option and chooser trading fees, collected into each pool's protocol fee account.",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "The liquidity providers' share of option and chooser trading fees (75% since launch), kept by the pools.",
+          "NotionalVolume": "Notional of every option and chooser trade (market and limit buys, sell-backs, and take-profit and stop-loss sells) at the execution spot price, with puts valued at their strike. Exercises, expiry settlements and chooser conversions are not trades and are not counted.",
+          "PremiumVolume": "Premiums of option and chooser trades before fees: what buyers paid (market and limit buys) and what the pool paid for contracts sold back (sell-backs and take-profit and stop-loss sells)."
+        },
+        "parentProtocol": "parent#olive-exchange",
+        "slug": "olive-exchange-options",
+        "linkedProtocols": [
+          "Olive Exchange",
+          "Olive Exchange Options"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Options Trading Fees": "Fees on opening and closing options and chooser options (market and limit orders, sell-backs and TP/SL sells)."
+          },
+          "UserFees": {
+            "Options Trading Fees": "Paid by option and chooser traders."
+          },
+          "Revenue": {
+            "Options Trading Fees To Olive": "Olive's share of option and chooser fees."
+          },
+          "ProtocolRevenue": {
+            "Options Trading Fees To Olive": "Olive's share of option and chooser fees."
+          },
+          "SupplySideRevenue": {
+            "Options Trading Fees To LPs": "The pool's share of option and chooser fees."
+          }
+        },
+        "id": "9276"
+      },
+      {
+        "total24h": 49,
+        "total48hto24h": 1835,
+        "totalLastFullDay": 49,
+        "total7d": 3095,
+        "total14dto7d": 687,
+        "total30d": "9436.17",
+        "total60dto30d": "5903.22",
+        "total1y": "15774.97",
+        "annualized1y": "89966.62578125",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 183,
+        "totalAllTime": "15774.97",
+        "average1y": "246.48390625",
+        "monthlyAverage1y": "7502.97010625",
+        "change_1d": "-97.33",
+        "change_1m": "-73.22",
+        "change_7dover7d": "350.51",
+        "change_30dover30d": "59.85",
+        "breakdown24h": {
+          "robinhood": {
+            "Stryke RFQ": 21
+          },
+          "arbitrum": {
+            "Stryke RFQ": 28
+          }
+        },
+        "breakdown30d": {
+          "arbitrum": {
+            "Stryke RFQ": "489.71000000000004"
+          },
+          "robinhood": {
+            "Stryke RFQ": "8946.17"
+          }
+        },
+        "defillamaId": "9320",
+        "name": "Stryke RFQ",
+        "displayName": "Stryke RFQ",
+        "module": "stryke-rfq",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/stryke-rfq",
+        "chains": [
+          "Robinhood Chain",
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/stryke-rfq",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Actual trading fees recorded on confirmed Stryke RFQ fills; excludes settlement charges, external venue fees and sunsetted products.",
+          "Revenue": "All trading fees recorded on confirmed RFQ fills, before subsequent token-holder allocation. Uses answer.fee for later deployments and paired FillPriced.fee for the October 4 deployment. No fee-recipient allowlist is enforced; legacy confirmation events do not expose a recipient. Excludes maker premiums, settlement deductions and external venue fees.",
+          "ProtocolRevenue": "20% of recorded RFQ trading fees from October 30, 2026, following the published protocol allocation. Earlier allocation is unknown and omitted. The 80% token-holder allocation is not counted until rewards are paid on-chain.",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "Underlying notional recorded for each confirmed Stryke RFQ option purchase or sale, counted once on the chain where the fill is confirmed.",
+          "PremiumVolume": "Actual premium or sale proceeds recorded for confirmed Stryke RFQ options fills, excluding protocol fees and refunded requests."
+        },
+        "parentProtocol": "parent#dopex",
+        "slug": "stryke-rfq",
+        "linkedProtocols": [
+          "Stryke",
+          "Stryke CLAMM",
+          "Stryke RFQ"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Options Trading Fees": "The actual fee in each FillConfirmed answer; no fixed fee-rate estimate is used."
+          },
+          "Revenue": {
+            "RFQ Collected Trading Fees": "All recorded fill fees: answer.fee on later deployments, or paired FillPriced.fee on the October 4 deployment. This is not a recipient-filtered treasury-transfer measure."
+          },
+          "ProtocolRevenue": {
+            "Options Trading Fees To Protocol": "20% retained protocol allocation of recorded RFQ trading fees from October 30, 2026; excludes the 80% holder allocation."
+          }
+        },
+        "id": "9320"
+      },
+      {
+        "total24h": 2802,
+        "total48hto24h": 4355,
+        "totalLastFullDay": 2802,
+        "total7d": 30910,
+        "total14dto7d": 21856,
+        "total30d": 107313,
+        "total60dto30d": 117271,
+        "total1y": "465288.25",
+        "annualized1y": "1029274.0075757576",
+        "total7DaysAgo": 1697,
+        "total30DaysAgo": 3152,
+        "totalAllTime": "465288.25",
+        "average1y": "2819.9287878787877",
+        "monthlyAverage1y": "85838.6323030303",
+        "change_1d": "-35.66",
+        "change_7d": "65.11",
+        "change_1m": "-11.1",
+        "change_7dover7d": "41.43",
+        "change_30dover30d": "-8.49",
+        "breakdown24h": {
+          "off_chain": {
+            "Pacifica Options": 2802
+          }
+        },
+        "breakdown30d": {
+          "off_chain": {
+            "Pacifica Options": 107313
+          }
+        },
+        "defillamaId": "9369",
+        "name": "Pacifica Options",
+        "displayName": "Pacifica Options",
+        "module": "pacifica",
+        "category": "Options",
+        "logo": "https://icons.llamao.fi/icons/protocols/pacifica-options",
+        "chains": [
+          "Off Chain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/pacifica.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "PremiumVolume": "Premium paid on options traded on Pacifica.",
+          "NotionalVolume": "Notional value of options traded on Pacifica, excluding trades with unavailable quantity."
+        },
+        "parentProtocol": "parent#pacifica",
+        "slug": "pacifica-options",
+        "linkedProtocols": [
+          "Pacifica",
+          "Pacifica Options"
+        ],
+        "breakdownMethodology": {
+          "PremiumVolume": {
+            "Pacifica Options": "Premium paid on options traded on Pacifica."
+          },
+          "NotionalVolume": {
+            "Pacifica Options": "Notional value of options traded on Pacifica, excluding trades with unavailable quantity."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "9369"
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "defillama",
+    "endpoint": "GET /overview/options",
+    "fetched_at": "2026-12-07T01:08:47.407226Z",
+    "explorer_url": null
+  },
+  "request": {
+    "path": "/overview/options",
+    "params": {}
+  },
+  "capture_note": "Excerpt of actual response; lists trimmed for offline normalization; never an HTTP simulation."
+}

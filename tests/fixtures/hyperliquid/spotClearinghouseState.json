@@ -1,0 +1,16 @@
+{
+  "data": {
+    "balances": []
+  },
+  "provenance": {
+    "provider": "hyperliquid_info",
+    "endpoint": "POST /info type=spotClearinghouseState",
+    "fetched_at": "2026-12-06T17:29:34.385933Z",
+    "explorer_url": null
+  },
+  "request": {
+    "user": "0x010461c14e146ac35fe42271bdc1134ee31c703a"
+  },
+  "original_count": null,
+  "sampled": false
+}

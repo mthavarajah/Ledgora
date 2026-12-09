@@ -1,0 +1,98 @@
+{
+  "request": {
+    "operation": "receipts",
+    "address": "wrap.near",
+    "limit": 3
+  },
+  "provenance": {
+    "provider": "nearblocks",
+    "endpoint": "GET /v3/accounts/wrap.near/receipts",
+    "fetched_at": "2026-12-06T23:11:43.705170Z",
+    "explorer_url": null
+  },
+  "data": {
+    "data": [
+      {
+        "actions": [
+          {
+            "action": "TRANSFER",
+            "method": null
+          }
+        ],
+        "actions_agg": {
+          "deposit": "3448275862179308109825"
+        },
+        "block": {
+          "block_hash": "BdpWrrP2BNs4YfBJkLN6KnECe7T3GnVMDbfNbVyCtego",
+          "block_height": "227880817",
+          "block_timestamp": "1796598698840284598"
+        },
+        "included_in_block_timestamp": "1796598698840284598",
+        "index_in_chunk": 3,
+        "outcome": {
+          "status": true
+        },
+        "predecessor_account_id": "wrap.near",
+        "receipt_id": "DvKJGzaR14G3aKe1GfSMg2QEtpeBEG65SUi3FCwM3S1E",
+        "receiver_account_id": "intents.near",
+        "shard_id": 7,
+        "transaction_hash": "e5AK4rw4c9ZnEAZy3zro6SnpZqz47k4nKpfAdctNEXG"
+      },
+      {
+        "actions": [
+          {
+            "action": "FUNCTION_CALL",
+            "method": "near_withdraw"
+          }
+        ],
+        "actions_agg": {
+          "deposit": "1"
+        },
+        "block": {
+          "block_hash": "5L1utqBTi8cGisGQVekukhEcts8iaEBZ27dsSdxPWsEQ",
+          "block_height": "227880816",
+          "block_timestamp": "1796598698362057354"
+        },
+        "included_in_block_timestamp": "1796598698362057354",
+        "index_in_chunk": 0,
+        "outcome": {
+          "status": true
+        },
+        "predecessor_account_id": "intents.near",
+        "receipt_id": "BEQF3tMboT1MJaRJY2gHEnr8uSRfdADsBwUEeUNcDFQk",
+        "receiver_account_id": "wrap.near",
+        "shard_id": 13,
+        "transaction_hash": "e5AK4rw4c9ZnEAZy3zro6SnpZqz47k4nKpfAdctNEXG"
+      },
+      {
+        "actions": [
+          {
+            "action": "TRANSFER",
+            "method": null
+          }
+        ],
+        "actions_agg": {
+          "deposit": "3448275862251757371393"
+        },
+        "block": {
+          "block_hash": "8Lf4jLCHywd4iLXr4TpVRZMmQE1RugDoY3si2sBizZX5",
+          "block_height": "227880807",
+          "block_timestamp": "1796598693181213983"
+        },
+        "included_in_block_timestamp": "1796598693181213983",
+        "index_in_chunk": 2,
+        "outcome": {
+          "status": true
+        },
+        "predecessor_account_id": "wrap.near",
+        "receipt_id": "E3omkXzUbjYEoUjxw6gj3QPhQkbM7J3WdqDdnrh4aQQf",
+        "receiver_account_id": "intents.near",
+        "shard_id": 7,
+        "transaction_hash": "EJDMohRHEa7YJrueHiY4o7HtpE4pJoLckxXZwkfVR4CY"
+      }
+    ],
+    "meta": {
+      "next_page": "eyJpbmRleCI6Miwic2hhcmQiOjcsInRpbWVzdGFtcCI6IjE3OTY1OTg2OTMxODEyMTM5ODMifQ=="
+    }
+  }
+}

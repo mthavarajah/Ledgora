@@ -1,0 +1,32 @@
+{
+  "request": {
+    "operation": "holders",
+    "address": "wrap.near",
+    "limit": 3
+  },
+  "provenance": {
+    "provider": "nearblocks",
+    "endpoint": "GET /v3/fts/wrap.near/holders",
+    "fetched_at": "2026-12-06T23:12:33.880404Z",
+    "explorer_url": null
+  },
+  "data": {
+    "data": [
+      {
+        "account": "intents.near",
+        "amount": "17448336174515420394627792546971"
+      },
+      {
+        "account": "omni.bridge.near",
+        "amount": "13399719098685995297121826678271"
+      },
+      {
+        "account": "v2.ref-finance.near",
+        "amount": "2424114817233897591349841295392"
+      }
+    ],
+    "meta": {
+      "next_page": "eyJhY2NvdW50IjoidjIucmVmLWZpbmFuY2UubmVhciIsImFtb3VudCI6IjI0MjQxMTQ4MTcyMzM4OTc1OTEzNDk4NDEyOTUzOTIifQ=="
+    }
+  }
+}

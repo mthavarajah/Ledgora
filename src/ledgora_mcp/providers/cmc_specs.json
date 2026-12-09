@@ -1,0 +1,2541 @@
+{
+  "/v1/cryptocurrency/map": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "listing_status": {
+        "type": "string",
+        "required": false
+      },
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5000,
+        "required": false
+      },
+      "sort": {
+        "type": "string",
+        "enum": [
+          "cmc_rank",
+          "id"
+        ],
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v3/cryptocurrency/listings/latest": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "start": {
+        "type": "string",
+        "required": false
+      },
+      "limit": {
+        "type": "string",
+        "required": false
+      },
+      "price_min": {
+        "type": "string",
+        "required": false
+      },
+      "price_max": {
+        "type": "string",
+        "required": false
+      },
+      "market_cap_min": {
+        "type": "string",
+        "required": false
+      },
+      "market_cap_max": {
+        "type": "string",
+        "required": false
+      },
+      "volume_24h_min": {
+        "type": "string",
+        "required": false
+      },
+      "volume_24h_max": {
+        "type": "string",
+        "required": false
+      },
+      "circulating_supply_min": {
+        "type": "string",
+        "required": false
+      },
+      "circulating_supply_max": {
+        "type": "string",
+        "required": false
+      },
+      "percent_change_24h_min": {
+        "type": "string",
+        "required": false
+      },
+      "percent_change_24h_max": {
+        "type": "string",
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "sort": {
+        "type": "string",
+        "required": false
+      },
+      "sort_dir": {
+        "type": "string",
+        "required": false
+      },
+      "cryptocurrency_type": {
+        "type": "string",
+        "required": false
+      },
+      "tag": {
+        "type": "string",
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/cryptocurrency/listings/new": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5000,
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "sort_dir": {
+        "type": "string",
+        "enum": [
+          "asc",
+          "desc"
+        ],
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v3/cryptocurrency/quotes/latest": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v3/cryptocurrency/quotes/historical": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "time_start": {
+        "type": "string",
+        "required": false
+      },
+      "time_end": {
+        "type": "string",
+        "required": false
+      },
+      "count": {
+        "type": "number",
+        "minimum": 1,
+        "maximum": 10000,
+        "required": false
+      },
+      "interval": {
+        "type": "string",
+        "enum": [
+          "yearly",
+          "monthly",
+          "weekly",
+          "daily",
+          "hourly",
+          "5m",
+          "10m",
+          "15m",
+          "30m",
+          "45m",
+          "1h",
+          "2h",
+          "3h",
+          "4h",
+          "6h",
+          "12h",
+          "24h",
+          "1d",
+          "2d",
+          "3d",
+          "7d",
+          "14d",
+          "15d",
+          "30d",
+          "60d",
+          "90d",
+          "365d"
+        ],
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "boolean",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v2/cryptocurrency/ohlcv/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "boolean",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v5/cryptocurrency/ohlcv/historical": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "interval": {
+        "type": "string",
+        "enum": [
+          "15m",
+          "1h",
+          "4h",
+          "1d",
+          "1w",
+          "1M"
+        ],
+        "required": true
+      },
+      "time_start": {
+        "type": "string",
+        "required": false
+      },
+      "time_end": {
+        "type": "string",
+        "required": false
+      },
+      "count": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 10000,
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v2/cryptocurrency/market-pairs/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5000,
+        "required": false
+      },
+      "sort_dir": {
+        "type": "string",
+        "enum": [
+          "asc",
+          "desc"
+        ],
+        "required": false
+      },
+      "sort": {
+        "type": "string",
+        "enum": [
+          "volume_24h_strict",
+          "cmc_rank",
+          "cmc_rank_advanced",
+          "effective_liquidity",
+          "market_score",
+          "market_reputation"
+        ],
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      },
+      "matched_id": {
+        "type": "string",
+        "required": false
+      },
+      "matched_symbol": {
+        "type": "string",
+        "required": false
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "all",
+          "spot",
+          "derivatives",
+          "otc",
+          "perpetual"
+        ],
+        "required": false
+      },
+      "fee_type": {
+        "type": "string",
+        "enum": [
+          "all",
+          "percentage",
+          "no-fees",
+          "transactional-mining",
+          "unknown"
+        ],
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v2/cryptocurrency/price-performance-stats/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "time_period": {
+        "type": "string",
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "boolean",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v2/cryptocurrency/info": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "address": {
+        "type": "string",
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "boolean",
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/cryptocurrency/trending/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 1000,
+        "required": false
+      },
+      "time_period": {
+        "type": "string",
+        "enum": [
+          "24h",
+          "30d",
+          "7d"
+        ],
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/cryptocurrency/trending/gainers-losers": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 1000,
+        "required": false
+      },
+      "time_period": {
+        "type": "string",
+        "enum": [
+          "1h",
+          "24h",
+          "30d",
+          "7d"
+        ],
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "sort": {
+        "type": "string",
+        "enum": [
+          "percent_change_24h"
+        ],
+        "required": false
+      },
+      "sort_dir": {
+        "type": "string",
+        "enum": [
+          "asc",
+          "desc"
+        ],
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/cryptocurrency/trending/most-visited": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 1000,
+        "required": false
+      },
+      "time_period": {
+        "type": "string",
+        "enum": [
+          "24h",
+          "30d",
+          "7d"
+        ],
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v2/simple/price": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "include_market_cap": {
+        "type": "boolean",
+        "required": false
+      },
+      "include_24h_volume": {
+        "type": "boolean",
+        "required": false
+      },
+      "include_24h_change": {
+        "type": "boolean",
+        "required": false
+      },
+      "include_last_updated": {
+        "type": "boolean",
+        "required": false
+      },
+      "include_all": {
+        "type": "boolean",
+        "required": false
+      },
+      "precision": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 18,
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "boolean",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/simple/price": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "ids": {
+        "type": "string",
+        "required": true
+      },
+      "include_market_cap": {
+        "type": "boolean",
+        "required": false
+      },
+      "include_volume_24h": {
+        "type": "boolean",
+        "required": false
+      },
+      "include_percent_change_24h": {
+        "type": "boolean",
+        "required": false
+      },
+      "include_last_updated": {
+        "type": "boolean",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/cryptocurrency/categories": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5000,
+        "required": false
+      },
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/cryptocurrency/category": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": true
+      },
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 1000,
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/cryptocurrency/multiplier": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "crypto_id": {
+        "type": "string",
+        "required": false
+      },
+      "crypto_slug": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "token_address": {
+        "type": "string",
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "boolean",
+        "required": false
+      },
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 2000,
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/cryptocurrency/info": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "address": {
+        "type": "string",
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "boolean",
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/exchange/map": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "listing_status": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5000,
+        "required": false
+      },
+      "sort": {
+        "type": "string",
+        "enum": [
+          "volume_24h",
+          "id"
+        ],
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      },
+      "crypto_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/exchange/listings/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5000,
+        "required": false
+      },
+      "sort": {
+        "type": "string",
+        "enum": [
+          "name",
+          "volume_24h",
+          "volume_24h_adjusted",
+          "exchange_score"
+        ],
+        "required": false
+      },
+      "sort_dir": {
+        "type": "string",
+        "enum": [
+          "asc",
+          "desc"
+        ],
+        "required": false
+      },
+      "market_type": {
+        "type": "string",
+        "enum": [
+          "fees",
+          "no_fees",
+          "all"
+        ],
+        "required": false
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "all",
+          "spot",
+          "derivatives",
+          "dex",
+          "lending"
+        ],
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/exchange/quotes/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/exchange/market-pairs/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5000,
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      },
+      "matched_id": {
+        "type": "string",
+        "required": false
+      },
+      "matched_symbol": {
+        "type": "string",
+        "required": false
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "all",
+          "spot",
+          "derivatives",
+          "otc",
+          "futures",
+          "perpetual"
+        ],
+        "required": false
+      },
+      "fee_type": {
+        "type": "string",
+        "enum": [
+          "all",
+          "percentage",
+          "no-fees",
+          "transactional-mining",
+          "unknown"
+        ],
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/exchange/info": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/fiat/map": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5000,
+        "required": false
+      },
+      "sort": {
+        "type": "string",
+        "enum": [
+          "name",
+          "id"
+        ],
+        "required": false
+      },
+      "include_metals": {
+        "type": "boolean",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/key/info": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {},
+    "body": null
+  },
+  "/v1/tools/price-conversion": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "amount": {
+        "type": "number",
+        "minimum": 1e-08,
+        "maximum": 1000000000000,
+        "required": true
+      },
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "time": {
+        "type": "string",
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v2/tools/price-conversion": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "amount": {
+        "type": "number",
+        "minimum": 1e-08,
+        "maximum": 1000000000000,
+        "required": true
+      },
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "time": {
+        "type": "string",
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v3/fear-and-greed/historical": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 500,
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v3/fear-and-greed/latest": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {},
+    "body": null
+  },
+  "/v1/cryptocurrency/listings/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5000,
+        "required": false
+      },
+      "price_min": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100000000000000000,
+        "required": false
+      },
+      "price_max": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100000000000000000,
+        "required": false
+      },
+      "market_cap_min": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100000000000000000,
+        "required": false
+      },
+      "market_cap_max": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100000000000000000,
+        "required": false
+      },
+      "volume_24h_min": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100000000000000000,
+        "required": false
+      },
+      "volume_24h_max": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100000000000000000,
+        "required": false
+      },
+      "circulating_supply_min": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100000000000000000,
+        "required": false
+      },
+      "circulating_supply_max": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100000000000000000,
+        "required": false
+      },
+      "percent_change_24h_min": {
+        "type": "number",
+        "minimum": -100,
+        "required": false
+      },
+      "percent_change_24h_max": {
+        "type": "number",
+        "minimum": -100,
+        "required": false
+      },
+      "self_reported_circulating_supply_min": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "maximum": 100000000000000000,
+        "required": false
+      },
+      "self_reported_circulating_supply_max": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "maximum": 100000000000000000,
+        "required": false
+      },
+      "self_reported_market_cap_min": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100000000000000000,
+        "required": false
+      },
+      "self_reported_market_cap_max": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100000000000000000,
+        "required": false
+      },
+      "unlocked_market_cap_min": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100000000000000000,
+        "required": false
+      },
+      "unlocked_market_cap_max": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100000000000000000,
+        "required": false
+      },
+      "unlocked_circulating_supply_min": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100000000000000000,
+        "required": false
+      },
+      "unlocked_circulating_supply_max": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100000000000000000,
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "sort": {
+        "type": "string",
+        "enum": [
+          "name",
+          "symbol",
+          "date_added",
+          "market_cap",
+          "market_cap_strict",
+          "price",
+          "circulating_supply",
+          "total_supply",
+          "max_supply",
+          "num_market_pairs",
+          "volume_24h",
+          "percent_change_1h",
+          "percent_change_24h",
+          "percent_change_7d",
+          "market_cap_by_total_supply_strict",
+          "volume_7d",
+          "volume_30d"
+        ],
+        "required": false
+      },
+      "sort_dir": {
+        "type": "string",
+        "enum": [
+          "asc",
+          "desc"
+        ],
+        "required": false
+      },
+      "cryptocurrency_type": {
+        "type": "string",
+        "enum": [
+          "all",
+          "coins",
+          "tokens"
+        ],
+        "required": false
+      },
+      "tag": {
+        "type": "string",
+        "enum": [
+          "all",
+          "defi",
+          "filesharing"
+        ],
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/cryptocurrency/market-pairs/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5000,
+        "required": false
+      },
+      "sort_dir": {
+        "type": "string",
+        "enum": [
+          "asc",
+          "desc"
+        ],
+        "required": false
+      },
+      "sort": {
+        "type": "string",
+        "enum": [
+          "volume_24h_strict",
+          "cmc_rank",
+          "cmc_rank_advanced",
+          "effective_liquidity",
+          "market_score",
+          "market_reputation"
+        ],
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      },
+      "matched_id": {
+        "type": "string",
+        "required": false
+      },
+      "matched_symbol": {
+        "type": "string",
+        "required": false
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "all",
+          "spot",
+          "derivatives",
+          "otc",
+          "perpetual"
+        ],
+        "required": false
+      },
+      "fee_type": {
+        "type": "string",
+        "enum": [
+          "all",
+          "percentage",
+          "no-fees",
+          "transactional-mining",
+          "unknown"
+        ],
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/cryptocurrency/ohlcv/historical": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "time_period": {
+        "type": "string",
+        "enum": [
+          "daily",
+          "hourly"
+        ],
+        "required": false
+      },
+      "time_start": {
+        "type": "string",
+        "required": false
+      },
+      "time_end": {
+        "type": "string",
+        "required": false
+      },
+      "count": {
+        "type": "number",
+        "minimum": 1,
+        "maximum": 10000,
+        "required": false
+      },
+      "interval": {
+        "type": "string",
+        "enum": [
+          "hourly",
+          "daily",
+          "weekly",
+          "monthly",
+          "yearly",
+          "1h",
+          "2h",
+          "3h",
+          "4h",
+          "6h",
+          "12h",
+          "1d",
+          "2d",
+          "3d",
+          "7d",
+          "14d",
+          "15d",
+          "30d",
+          "60d",
+          "90d",
+          "365d"
+        ],
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "boolean",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v2/cryptocurrency/ohlcv/historical": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "time_period": {
+        "type": "string",
+        "enum": [
+          "daily",
+          "hourly"
+        ],
+        "required": false
+      },
+      "time_start": {
+        "type": "string",
+        "required": false
+      },
+      "time_end": {
+        "type": "string",
+        "required": false
+      },
+      "count": {
+        "type": "number",
+        "minimum": 1,
+        "maximum": 10000,
+        "required": false
+      },
+      "interval": {
+        "type": "string",
+        "enum": [
+          "hourly",
+          "daily",
+          "weekly",
+          "monthly",
+          "yearly",
+          "1h",
+          "2h",
+          "3h",
+          "4h",
+          "6h",
+          "12h",
+          "1d",
+          "2d",
+          "3d",
+          "7d",
+          "14d",
+          "15d",
+          "30d",
+          "60d",
+          "90d",
+          "365d"
+        ],
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "boolean",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/cryptocurrency/ohlcv/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "boolean",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/cryptocurrency/price-performance-stats/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "time_period": {
+        "type": "string",
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "boolean",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/cryptocurrency/quotes/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "boolean",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v5/exchange/derivatives/list": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5000,
+        "required": false
+      },
+      "sort": {
+        "type": "string",
+        "enum": [
+          "name",
+          "volume_24h",
+          "volume_24h_adjusted",
+          "exchange_score"
+        ],
+        "required": false
+      },
+      "sort_dir": {
+        "type": "string",
+        "enum": [
+          "asc",
+          "desc"
+        ],
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v5/exchange/derivatives/market-pairs/list/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "exchange_id": {
+        "type": "integer",
+        "required": false
+      },
+      "exchange_slug": {
+        "type": "string",
+        "required": false
+      },
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5000,
+        "required": false
+      },
+      "sort": {
+        "type": "string",
+        "enum": [
+          "volume_24h_strict",
+          "cmc_rank",
+          "cmc_rank_advanced",
+          "effective_liquidity"
+        ],
+        "required": false
+      },
+      "sort_dir": {
+        "type": "string",
+        "enum": [
+          "asc",
+          "desc"
+        ],
+        "required": false
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "all",
+          "perpetual",
+          "futures"
+        ],
+        "required": false
+      },
+      "fee_type": {
+        "type": "string",
+        "enum": [
+          "all",
+          "percentage",
+          "no-fees",
+          "transactional-mining",
+          "unknown"
+        ],
+        "required": false
+      },
+      "matched_id": {
+        "type": "string",
+        "required": false
+      },
+      "matched_symbol": {
+        "type": "string",
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v5/cryptocurrency/derivatives/market-pairs/list/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "crypto_id": {
+        "type": "integer",
+        "required": false
+      },
+      "crypto_slug": {
+        "type": "string",
+        "required": false
+      },
+      "crypto_symbol": {
+        "type": "string",
+        "required": false
+      },
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5000,
+        "required": false
+      },
+      "sort_dir": {
+        "type": "string",
+        "enum": [
+          "asc",
+          "desc"
+        ],
+        "required": false
+      },
+      "sort": {
+        "type": "string",
+        "enum": [
+          "volume_24h_strict",
+          "cmc_rank",
+          "cmc_rank_advanced",
+          "effective_liquidity"
+        ],
+        "required": false
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "all",
+          "perpetual",
+          "futures"
+        ],
+        "required": false
+      },
+      "fee_type": {
+        "type": "string",
+        "enum": [
+          "all",
+          "percentage",
+          "no-fees",
+          "transactional-mining",
+          "unknown"
+        ],
+        "required": false
+      },
+      "matched_id": {
+        "type": "string",
+        "required": false
+      },
+      "matched_symbol": {
+        "type": "string",
+        "required": false
+      },
+      "center_type": {
+        "type": "string",
+        "enum": [
+          "all",
+          "cex",
+          "dex"
+        ],
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v5/derivatives/liquidations/quotes/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v5/derivatives/liquidations/exchange/list/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "exchange_id": {
+        "type": "string",
+        "required": false
+      },
+      "exchange_slug": {
+        "type": "string",
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "boolean",
+        "required": false
+      },
+      "sort": {
+        "type": "string",
+        "enum": [
+          "total_liquidations_1h",
+          "total_liquidations_4h",
+          "total_liquidations_24h"
+        ],
+        "required": false
+      },
+      "sort_dir": {
+        "type": "string",
+        "enum": [
+          "asc",
+          "desc"
+        ],
+        "required": false
+      },
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 250,
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v5/derivatives/liquidations/cryptocurrency/list/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "crypto_id": {
+        "type": "string",
+        "required": false
+      },
+      "crypto_slug": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "boolean",
+        "required": false
+      },
+      "sort": {
+        "type": "string",
+        "enum": [
+          "total_liquidations_1h",
+          "total_liquidations_4h",
+          "total_liquidations_24h"
+        ],
+        "required": false
+      },
+      "sort_dir": {
+        "type": "string",
+        "enum": [
+          "asc",
+          "desc"
+        ],
+        "required": false
+      },
+      "start": {
+        "type": "integer",
+        "minimum": 1,
+        "required": false
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 250,
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/global-metrics/quotes/historical": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "time_start": {
+        "type": "string",
+        "required": false
+      },
+      "time_end": {
+        "type": "string",
+        "required": false
+      },
+      "count": {
+        "type": "number",
+        "minimum": 1,
+        "maximum": 10000,
+        "required": false
+      },
+      "interval": {
+        "type": "string",
+        "enum": [
+          "yearly",
+          "monthly",
+          "weekly",
+          "daily",
+          "hourly",
+          "5m",
+          "10m",
+          "15m",
+          "30m",
+          "45m",
+          "1h",
+          "2h",
+          "3h",
+          "4h",
+          "6h",
+          "12h",
+          "24h",
+          "1d",
+          "2d",
+          "3d",
+          "7d",
+          "14d",
+          "15d",
+          "30d",
+          "60d",
+          "90d",
+          "365d"
+        ],
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/global-metrics/quotes/latest": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v2/cryptocurrency/quotes/latest": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "id": {
+        "type": "string",
+        "required": false
+      },
+      "slug": {
+        "type": "string",
+        "required": false
+      },
+      "symbol": {
+        "type": "string",
+        "required": false
+      },
+      "convert": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "boolean",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v3/index/cmc100-historical": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "time_start": {
+        "type": "string",
+        "required": false
+      },
+      "time_end": {
+        "type": "string",
+        "required": false
+      },
+      "count": {
+        "type": "string",
+        "required": false
+      },
+      "interval": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v3/index/cmc100-latest": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {},
+    "body": null
+  },
+  "/v3/index/cmc20-historical": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "time_start": {
+        "type": "string",
+        "required": false
+      },
+      "time_end": {
+        "type": "string",
+        "required": false
+      },
+      "count": {
+        "type": "string",
+        "required": false
+      },
+      "interval": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v3/index/cmc20-latest": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {},
+    "body": null
+  },
+  "/v1/dex/token/price/batch": {
+    "method": "POST",
+    "keyless": false,
+    "fields": {},
+    "body": {
+      "type": "object",
+      "properties": {
+        "tokens": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "platform": {
+                "type": "string"
+              },
+              "address": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "/v4/dex/spot-pairs/latest": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "network_id": {
+        "type": "string",
+        "required": false
+      },
+      "network_slug": {
+        "type": "string",
+        "required": false
+      },
+      "dex_id": {
+        "type": "string",
+        "required": false
+      },
+      "dex_slug": {
+        "type": "string",
+        "required": false
+      },
+      "base_asset_id": {
+        "type": "string",
+        "required": false
+      },
+      "base_asset_symbol": {
+        "type": "string",
+        "required": false
+      },
+      "base_asset_contract_address": {
+        "type": "string",
+        "required": false
+      },
+      "base_asset_ucid": {
+        "type": "string",
+        "required": false
+      },
+      "quote_asset_id": {
+        "type": "string",
+        "required": false
+      },
+      "quote_asset_symbol": {
+        "type": "string",
+        "required": false
+      },
+      "quote_asset_contract_address": {
+        "type": "string",
+        "required": false
+      },
+      "quote_asset_ucid": {
+        "type": "string",
+        "required": false
+      },
+      "scroll_id": {
+        "type": "string",
+        "required": false
+      },
+      "limit": {
+        "type": "string",
+        "required": false
+      },
+      "liquidity_min": {
+        "type": "string",
+        "required": false
+      },
+      "liquidity_max": {
+        "type": "string",
+        "required": false
+      },
+      "volume_24h_min": {
+        "type": "string",
+        "required": false
+      },
+      "volume_24h_max": {
+        "type": "string",
+        "required": false
+      },
+      "no_of_transactions_24h_min": {
+        "type": "string",
+        "required": false
+      },
+      "no_of_transactions_24h_max": {
+        "type": "string",
+        "required": false
+      },
+      "percent_change_24h_min": {
+        "type": "string",
+        "required": false
+      },
+      "percent_change_24h_max": {
+        "type": "string",
+        "required": false
+      },
+      "sort": {
+        "type": "string",
+        "required": false
+      },
+      "sort_dir": {
+        "type": "string",
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      },
+      "reverse_order": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v4/dex/pairs/quotes/latest": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "contract_address": {
+        "type": "string",
+        "required": false
+      },
+      "network_id": {
+        "type": "string",
+        "required": false
+      },
+      "network_slug": {
+        "type": "string",
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      },
+      "convert_id": {
+        "type": "string",
+        "required": false
+      },
+      "skip_invalid": {
+        "type": "string",
+        "required": false
+      },
+      "reverse_order": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v4/dex/networks/list": {
+    "method": "GET",
+    "keyless": false,
+    "fields": {
+      "start": {
+        "type": "string",
+        "required": false
+      },
+      "limit": {
+        "type": "string",
+        "required": false
+      },
+      "sort": {
+        "type": "string",
+        "required": false
+      },
+      "sort_dir": {
+        "type": "string",
+        "required": false
+      },
+      "aux": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/dex/token": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "platform": {
+        "type": "string",
+        "required": false
+      },
+      "address": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/dex/token/price": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "platform": {
+        "type": "string",
+        "required": false
+      },
+      "address": {
+        "type": "string",
+        "required": false
+      }
+    },
+    "body": null
+  },
+  "/v1/dex/platform/list": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {},
+    "body": null
+  },
+  "/v1/dex/holders/detail": {
+    "method": "POST",
+    "keyless": true,
+    "fields": {},
+    "body": {
+      "type": "object",
+      "properties": {
+        "tokenAddress": {
+          "type": "string"
+        },
+        "walletAddress": {
+          "type": "string"
+        },
+        "platform": {
+          "type": "string"
+        },
+        "tag": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "/v1/dex/holders/count": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "platform": {
+        "type": "string",
+        "required": true
+      },
+      "tokenAddress": {
+        "type": "string",
+        "required": true
+      }
+    },
+    "body": null
+  },
+  "/v1/altcoin-season-index/latest": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {},
+    "body": null
+  },
+  "/v1/altcoin-season-index/historical": {
+    "method": "GET",
+    "keyless": true,
+    "fields": {
+      "timeframe": {
+        "type": "string",
+        "enum": [
+          "7d",
+          "30d",
+          "90d"
+        ],
+        "required": false
+      }
+    },
+    "body": null
+  }
+}

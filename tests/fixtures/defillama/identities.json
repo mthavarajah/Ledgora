@@ -1,0 +1,157 @@
+{
+  "data": {
+    "coins": {
+      "coingecko:ethereum": {
+        "price": "1430.3754879",
+        "symbol": "ETH",
+        "timestamp": 1796606525,
+        "confidence": "0.999"
+      },
+      "coingecko:binancecoin": {
+        "price": "457.5382589999999",
+        "symbol": "BNB",
+        "timestamp": 1796606525,
+        "confidence": "0.999"
+      },
+      "coingecko:polygon-ecosystem-token": {
+        "price": "0.06204594495",
+        "symbol": "POL",
+        "timestamp": 1796606525,
+        "confidence": "0.999"
+      },
+      "coingecko:avalanche-2": {
+        "price": "5.670516749999999",
+        "symbol": "AVAX",
+        "timestamp": 1796606525,
+        "confidence": "0.999"
+      },
+      "coingecko:solana": {
+        "price": "60.691",
+        "symbol": "SOL",
+        "timestamp": 1796606525,
+        "confidence": "0.999"
+      },
+      "coingecko:tron": {
+        "price": "0.2633244096",
+        "symbol": "TRX",
+        "timestamp": 1796606525,
+        "confidence": "0.999"
+      },
+      "coingecko:ripple": {
+        "price": "0.7685123951999999",
+        "symbol": "XRP",
+        "timestamp": 1796606525,
+        "confidence": "0.999"
+      },
+      "coingecko:near": {
+        "price": "2.8369",
+        "symbol": "NEAR",
+        "timestamp": 1796606525,
+        "confidence": "0.999"
+      },
+      "coingecko:usd-coin": {
+        "price": "0.9999294312",
+        "symbol": "USDC",
+        "timestamp": 1796606525,
+        "confidence": "0.999"
+      },
+      "ethereum:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": {
+        "decimals": 6,
+        "symbol": "USDC",
+        "price": "0.9999294312",
+        "timestamp": 1796606525,
+        "confidence": "0.999"
+      },
+      "base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": {
+        "decimals": 6,
+        "symbol": "USDC",
+        "price": "0.9999294312",
+        "timestamp": 1796606525,
+        "confidence": "0.999"
+      },
+      "arbitrum:0xaf88d065e77c8cc2239327c5edb3a432268e5831": {
+        "decimals": 6,
+        "symbol": "USDC",
+        "price": "0.9999294312",
+        "timestamp": 1796606525,
+        "confidence": "0.999"
+      },
+      "bsc:0x55d398326f99059ff775485246999027b3197955": {
+        "decimals": 18,
+        "symbol": "USDT",
+        "price": "0.9993812179692135",
+        "timestamp": 1796606519,
+        "confidence": "0.99"
+      },
+      "polygon:0x3c499c542cef5e3811e1192ce70d8cc03d5c3359": {
+        "decimals": 6,
+        "symbol": "USDC",
+        "price": "0.9999294312",
+        "timestamp": 1796606525,
+        "confidence": "0.999"
+      },
+      "avax:0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e": {
+        "decimals": 6,
+        "symbol": "AvalancheUSDC",
+        "price": "0.9999294312",
+        "timestamp": 1796606525,
+        "confidence": "0.999"
+      },
+      "optimism:0x0b2c639c533813f4aa9d7837caf62653d097ff85": {
+        "decimals": 6,
+        "symbol": "USDC",
+        "price": "0.9999294312",
+        "timestamp": 1796606525,
+        "confidence": "0.999"
+      },
+      "solana:So11111111111111111111111111111111111111112": {
+        "decimals": 9,
+        "symbol": "SOL",
+        "price": "60.8235422166653",
+        "timestamp": 1796606519,
+        "confidence": "0.99"
+      },
+      "tron:TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t": {
+        "decimals": 6,
+        "symbol": "USDT",
+        "price": "0.9991850805",
+        "timestamp": 1796606524,
+        "confidence": "0.999"
+      },
+      "near:wrap.near": {
+        "decimals": 24,
+        "symbol": "wNEAR",
+        "price": "2.82",
+        "timestamp": 1796606422,
+        "confidence": "0.7"
+      }
+    }
+  },
+  "provenance": {
+    "provider": "defillama",
+    "endpoint": "GET /prices/current/coingecko:ethereum,coingecko:binancecoin,coingecko:polygon-ecosystem-token,coingecko:avalanche-2,coingecko:solana,coingecko:tron,coingecko:ripple,coingecko:near,coingecko:usd-coin,ethereum:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48,base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913,arbitrum:0xaf88d065e77c8cc2239327c5edb3a432268e5831,bsc:0x55d398326f99059ff775485246999027b3197955,polygon:0x3c499c542cef5e3811e1192ce70d8cc03d5c3359,avax:0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e,optimism:0x0b2c639c533813f4aa9d7837caf62653d097ff85,solana:So11111111111111111111111111111111111111112,tron:TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t,near:wrap.near",
+    "fetched_at": "2026-12-07T01:22:08.268669Z",
+    "explorer_url": null
+  },
+  "requested_keys": [
+    "coingecko:ethereum",
+    "coingecko:binancecoin",
+    "coingecko:polygon-ecosystem-token",
+    "coingecko:avalanche-2",
+    "coingecko:solana",
+    "coingecko:tron",
+    "coingecko:ripple",
+    "coingecko:near",
+    "coingecko:usd-coin",
+    "ethereum:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "arbitrum:0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+    "bsc:0x55d398326f99059ff775485246999027b3197955",
+    "polygon:0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
+    "avax:0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
+    "optimism:0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+    "solana:So11111111111111111111111111111111111111112",
+    "tron:TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+    "near:wrap.near"
+  ]
+}

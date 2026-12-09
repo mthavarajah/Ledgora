@@ -1,0 +1,2640 @@
+{
+  "data": {
+    "totalDataChart": [
+      [
+        1793145600,
+        "10146055.549999993"
+      ],
+      [
+        1793232000,
+        "44568898.59999998"
+      ],
+      [
+        1793318400,
+        "34774460.94999999"
+      ],
+      [
+        1793404800,
+        "12349427.160000002"
+      ],
+      [
+        1793491200,
+        "8618492.449999996"
+      ],
+      [
+        1793577600,
+        "10312862.269999996"
+      ],
+      [
+        1793664000,
+        "9630620.80999999"
+      ],
+      [
+        1793750400,
+        "12347543.86"
+      ],
+      [
+        1793836800,
+        "18082542.48"
+      ],
+      [
+        1793923200,
+        "9197512.309999999"
+      ],
+      [
+        1794009600,
+        "8178564.2"
+      ],
+      [
+        1794096000,
+        "9491858.6"
+      ],
+      [
+        1794182400,
+        "10759591.860000001"
+      ],
+      [
+        1794268800,
+        "9997916.419999998"
+      ],
+      [
+        1794355200,
+        "9342183.890000002"
+      ],
+      [
+        1794441600,
+        "15495509.639999995"
+      ],
+      [
+        1794528000,
+        "12475562.000000006"
+      ],
+      [
+        1794614400,
+        "11110343.419999998"
+      ],
+      [
+        1794700800,
+        "9984600.539999992"
+      ],
+      [
+        1794787200,
+        "9528938.309999997"
+      ],
+      [
+        1794873600,
+        "8610551.269999998"
+      ],
+      [
+        1794960000,
+        "9872584.289999992"
+      ],
+      [
+        1795046400,
+        "15145562.620000001"
+      ],
+      [
+        1795132800,
+        "11735512.200000003"
+      ],
+      [
+        1795219200,
+        "10485536.969999999"
+      ],
+      [
+        1795305600,
+        "7312229.159999997"
+      ],
+      [
+        1795392000,
+        "12036948.569999998"
+      ],
+      [
+        1795478400,
+        "8531473.839999994"
+      ],
+      [
+        1795564800,
+        "9450106.299999997"
+      ],
+      [
+        1795651200,
+        "13678775.77999999"
+      ],
+      [
+        1795737600,
+        "10546309.189999996"
+      ],
+      [
+        1795824000,
+        "6941476.58"
+      ],
+      [
+        1795910400,
+        "6668005.22"
+      ],
+      [
+        1795996800,
+        "9237824.929999996"
+      ],
+      [
+        1796083200,
+        "8294286.939999995"
+      ],
+      [
+        1796169600,
+        "11078766.900000006"
+      ],
+      [
+        1796256000,
+        "27692936.820000004"
+      ],
+      [
+        1796342400,
+        "34583024.919999994"
+      ],
+      [
+        1796428800,
+        "43329604.62999998"
+      ],
+      [
+        1796515200,
+        "9997757.569999997"
+      ]
+    ],
+    "breakdown24h": null,
+    "breakdown30d": null,
+    "chain": "Ethereum",
+    "allChains": [
+      "Ethereum",
+      "Hyperliquid L1",
+      "Solana",
+      "Base",
+      "Polygon",
+      "BSC",
+      "Near",
+      "TON",
+      "Tron",
+      "Robinhood Chain",
+      "zkLighter",
+      "Arbitrum",
+      "edgeX L1",
+      "Elysium",
+      "Ink",
+      "Bitcoin",
+      "OP Mainnet",
+      "Avalanche",
+      "Monad",
+      "Morph Tachyon",
+      "ValueChain",
+      "Sui",
+      "Aster",
+      "Stellar",
+      "Starknet",
+      "Plasma",
+      "Unichain",
+      "Mantle",
+      "Arc",
+      "ZKsync Era",
+      "Derive V3",
+      "TxFlow",
+      "Sei",
+      "RISE",
+      "X Layer",
+      "BULK",
+      "Flare",
+      "SX Rollup",
+      "Cardano",
+      "THORChain"
+    ],
+    "total24h": "13771577.639999995",
+    "total48hto24h": "43329604.62999998",
+    "totalLastFullDay": "9997757.569999997",
+    "total7d": "144214202.70999983",
+    "total14dto7d": "67853095.47999994",
+    "total30d": "381594343.57999927",
+    "total60dto30d": "383178516.7999978",
+    "total1y": "4148114360.050182",
+    "total7DaysAgo": "6668005.22",
+    "total30DaysAgo": "9197512.309999999",
+    "totalAllTime": "47433287923.59",
+    "change_1d": "-68.22",
+    "change_7d": "106.53",
+    "change_1m": "49.73",
+    "change_7dover7d": "112.54",
+    "change_30dover30d": "-0.41",
+    "protocols": [
+      {
+        "total24h": 0,
+        "total48hto24h": 13638,
+        "totalLastFullDay": 0,
+        "total7d": 27779,
+        "total14dto7d": 96806,
+        "total30d": "124594.94",
+        "total60dto30d": "0.12",
+        "total1y": "1225067.5",
+        "annualized1y": "1225067.5",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": "17854243.5",
+        "average1y": "3356.349315068493",
+        "monthlyAverage1y": "102167.27315068494",
+        "change_1d": -100,
+        "change_7dover7d": "-71.3",
+        "change_30dover30d": "103829016.67",
+        "defillamaId": "2",
+        "name": "WBTC",
+        "displayName": "WBTC",
+        "module": "wbtc",
+        "category": "Bridge",
+        "logo": "https://icons.llamao.fi/icons/protocols/wbtc",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/wbtc",
+        "methodology": {
+          "Fees": "Minting and buring fees paid by users.",
+          "Revenue": "All fees are revenue.",
+          "ProtocolRevenue": "All revenue collected by protocol."
+        },
+        "slug": "wbtc",
+        "id": "2"
+      },
+      {
+        "total24h": 116323,
+        "total48hto24h": 705501,
+        "totalLastFullDay": 116323,
+        "total7d": 2795371,
+        "total14dto7d": 928124,
+        "total30d": 5921373,
+        "total60dto30d": 4326287,
+        "total1y": 48409610,
+        "annualized1y": 48409610,
+        "total7DaysAgo": 68662,
+        "total30DaysAgo": 52264,
+        "totalAllTime": 618975221,
+        "average1y": "132629.0684931507",
+        "monthlyAverage1y": "4037228.8449315075",
+        "change_1d": "-83.51",
+        "change_7d": "69.41",
+        "change_1m": "122.57",
+        "change_7dover7d": "201.19",
+        "change_30dover30d": "36.87",
+        "defillamaId": "3",
+        "name": "Curve DEX",
+        "displayName": "Curve DEX",
+        "module": "curve",
+        "category": "Dexs",
+        "logo": "https://icons.llamao.fi/icons/protocols/curve",
+        "chains": [
+          "Ethereum",
+          "Polygon",
+          "OP Mainnet",
+          "Gnosis",
+          "Fantom",
+          "Arbitrum",
+          "Avalanche",
+          "Base",
+          "Celo",
+          "Mantle",
+          "BSC",
+          "Fraxtal",
+          "Sonic",
+          "Ink",
+          "Hyperliquid L1",
+          "Plasma",
+          "Unichain",
+          "Monad",
+          "Stable",
+          "Robinhood Chain",
+          "Etherlink"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/curve.ts",
+        "methodology": {
+          "UserFees": "Swap and liquidity fees paid by traders. Excludes bribes, which are paid by third parties bidding for gauge votes, not by users.",
+          "Fees": "Swap and liquidity fees charged by Curve pools, plus bribes paid to veCRV voters. Fee rates are set per pool - around 0.01%-0.04% on stable pools and up to a few percent on volatile pools.",
+          "Revenue": "The share of pool fees kept by the protocol rather than paid to liquidity providers - usually half of the fee - plus bribes.",
+          "ProtocolRevenue": "The protocol's share of pool fees sent to the Curve DAO treasury: on chains in Curve's API (from 2024-01-01) the amount Curve reports; elsewhere 10% since 2025-06-27 and nothing before.",
+          "HoldersRevenue": "The protocol's share of pool fees distributed to veCRV holders: on chains in Curve's API (from 2024-01-01) the amount Curve reports; elsewhere 90% since 2025-06-27 and all of it before, plus all bribes.",
+          "SupplySideRevenue": "The share of pool fees paid to liquidity providers - usually half of the fee."
+        },
+        "parentProtocol": "parent#curve-finance",
+        "slug": "curve-dex",
+        "linkedProtocols": [
+          "Curve Finance",
+          "Curve DEX",
+          "crvUSD",
+          "Curve LlamaLend",
+          "Curve LlamaLend V2",
+          "Curve Stellar"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "CurveDEX Swap Fees": "Swap and liquidity fees charged by Curve pools",
+            "CurveDEX Bribes Rewards": "All bribes rewards collected"
+          },
+          "Revenue": {
+            "CurveDEX Admin Fees": "Fees distributed to veCRV holders and protocol treasury",
+            "CurveDEX Bribes Revenue": "All bribes revenue to holders"
+          },
+          "ProtocolRevenue": {
+            "CurveDEX Admin Fees To Treasury": "Fees allocated to the protocol treasury"
+          },
+          "HoldersRevenue": {
+            "CurveDEX Fees To veCRV Holders": "Fees distributed to veCRV governance token holders",
+            "CurveDEX Bribes Revenue": "All bribes revenue to holders"
+          },
+          "SupplySideRevenue": {
+            "CurveDEX Fees To LPs": "Fees distributed to liquidity providers"
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "3"
+      },
+      {
+        "total24h": 1615,
+        "total48hto24h": 1934,
+        "totalLastFullDay": 1615,
+        "total7d": 14935,
+        "total14dto7d": 18468,
+        "total30d": 75790,
+        "total60dto30d": "96658.89",
+        "total1y": "1064600.8900000001",
+        "annualized1y": "1064600.8900000001",
+        "total7DaysAgo": 2228,
+        "total30DaysAgo": 1619,
+        "totalAllTime": "437312119.89",
+        "average1y": "2916.714767123288",
+        "monthlyAverage1y": "88784.79751123289",
+        "change_1d": "-16.49",
+        "change_7d": "-27.51",
+        "change_1m": "-0.25",
+        "change_7dover7d": "-19.13",
+        "change_30dover30d": "-21.59",
+        "defillamaId": "111",
+        "name": "Aave V2",
+        "displayName": "Aave V2",
+        "module": "aave-v2",
+        "category": "Lending",
+        "logo": "https://icons.llamao.fi/icons/protocols/aave-v2",
+        "chains": [
+          "Ethereum",
+          "Polygon",
+          "Avalanche"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/aave.ts",
+        "methodology": {
+          "UserFees": "Interest paid by borrowers",
+          "Fees": "Include borrow interest, flashloan fee, liquidation fee and penalty paid by borrowers.",
+          "Revenue": "Amount of fees go to Aave treasury.",
+          "ProtocolRevenue": "Amount of fees go to Aave treasury.",
+          "SupplySideRevenue": "Amount of fees distributed to suppliers."
+        },
+        "parentProtocol": "parent#aave",
+        "slug": "aave-v2",
+        "linkedProtocols": [
+          "Aave",
+          "Aave V2",
+          "Aave V3",
+          "Aave Arc",
+          "Aave V4"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Borrow Interest": "All interest paid by borrowers from all markets (excluding GHO).",
+            "Borrow Interest GHO": "All interest paid by borrowers from GHO only.",
+            "Liquidation Fees": "Fees from liquidation penalty and bonuses.",
+            "Flashloan Fees": "Flashloan fees paid by flashloan borrowers and executors."
+          },
+          "Revenue": {
+            "Borrow Interest": "A portion of interest paid by borrowers from all markets (excluding GHO).",
+            "Borrow Interest GHO": "All 100% interest paid by GHO borrowers.",
+            "Liquidation Fees": "A portion of fees from liquidation penalty and bonuses.",
+            "Flashloan Fees": "A portion of fees paid by flashloan borrowers and executors."
+          },
+          "SupplySideRevenue": {
+            "Borrow Interest": "Amount of interest distributed to lenders from all markets (excluding GHO).",
+            "Borrow Interest GHO": "No supply side revenue for lenders on GHO market.",
+            "Liquidation Fees": "Fees from liquidation penalty and bonuses are distributed to lenders.",
+            "Flashloan Fees": "Flashloan fees paid by flashloan borrowers and executors are distributed to lenders."
+          },
+          "ProtocolRevenue": {
+            "Borrow Interest": "Amount of interest distributed to lenders from all markets (excluding GHO) are collected by Aave treasury.",
+            "Borrow Interest GHO": "All interest paid on GHO market are collected by Aave treasury.",
+            "Liquidation Fees": "A portion of fees from liquidation penalty and bonuses are colected by Aave treasury.",
+            "Flashloan Fees": "A portion of fees paid by flashloan borrowers and executors are collected by Aave treasury."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "111"
+      },
+      {
+        "total24h": 26602,
+        "total48hto24h": 30248,
+        "totalLastFullDay": 26602,
+        "total7d": 168939,
+        "total14dto7d": 292442,
+        "total30d": 808828,
+        "total60dto30d": 576512,
+        "total1y": 7389858,
+        "annualized1y": 7389858,
+        "total7DaysAgo": 25328,
+        "total30DaysAgo": 20610,
+        "totalAllTime": 148124740,
+        "average1y": "20246.186301369864",
+        "monthlyAverage1y": "616293.9110136987",
+        "change_1d": "-12.05",
+        "change_7d": "5.03",
+        "change_1m": "29.07",
+        "change_7dover7d": "-42.23",
+        "change_30dover30d": "40.3",
+        "defillamaId": "113",
+        "name": "Yearn Finance",
+        "displayName": "Yearn Finance",
+        "module": "yearn-finance",
+        "category": "Yield Aggregator",
+        "logo": "https://icons.llamao.fi/icons/protocols/yearn-finance",
+        "chains": [
+          "Ethereum",
+          "Base",
+          "Polygon",
+          "OP Mainnet",
+          "Arbitrum",
+          "Katana"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/yearn-finance.ts",
+        "methodology": {
+          "Fees": "Total yields from deposited assets across all vaults",
+          "SupplySideRevenue": "Total yields are distributed to depositors",
+          "Revenue": "Performance and management fees to Yearn treasury",
+          "ProtocolRevenue": "10% of the performance and management fees go to Yearn treasury",
+          "HoldersRevenue": "90% of the protocol revenue goes to stYFI stakers since 2026-02-05"
+        },
+        "parentProtocol": "parent#yearn",
+        "slug": "yearn-finance",
+        "linkedProtocols": [
+          "Yearn",
+          "Yearn Finance",
+          "Yearn Ether",
+          "Yearn Curating"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Assets Yields": "Total yields from deposited assets across all vaults"
+          },
+          "SupplySideRevenue": {
+            "Assets Yields": "Total yields are distributed to depositors"
+          },
+          "Revenue": {
+            "Assets Yields": "Performance fees to Yearn treasury",
+            "Management Fees": "Management fees to Yearn treasury"
+          },
+          "ProtocolRevenue": {
+            "Assets Yields": "10% of the Performance fees go to Yearn treasury",
+            "Management Fees": "10% of the Management fees go to Yearn treasury"
+          },
+          "HoldersRevenue": {
+            "Assets Yields": "90% of the Performance fees go to stYFI stakers",
+            "Management Fees": "90% of the Management fees go to stYFI stakers"
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "113"
+      },
+      {
+        "total24h": 1022,
+        "total48hto24h": 1022,
+        "total7d": 7714,
+        "total14dto7d": 29700,
+        "total30d": 113488,
+        "total60dto30d": 130517,
+        "total1y": 2142378,
+        "annualized1y": "2148263.6538461535",
+        "total7DaysAgo": 2650,
+        "total30DaysAgo": 4791,
+        "totalAllTime": 522570048,
+        "average1y": "5885.653846153846",
+        "monthlyAverage1y": "179159.30307692307",
+        "change_1d": 0,
+        "change_7d": "-61.43",
+        "change_1m": "-78.67",
+        "change_7dover7d": "-74.03",
+        "change_30dover30d": "-13.05",
+        "defillamaId": "114",
+        "name": "Compound V2",
+        "displayName": "Compound V2",
+        "module": "compound",
+        "category": "Lending",
+        "logo": "https://icons.llamao.fi/icons/protocols/compound",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/compound.ts",
+        "methodology": {
+          "UserFees": "Total borrow interest paid by borrowers.",
+          "Fees": "Total borrow interest paid by borrowers.",
+          "Revenue": "Share of borrow interest to Compound treasury.",
+          "ProtocolRevenue": "Share of borrow interest to Compound treasury.",
+          "SupplySideRevenue": "Total borrow interest paid to lenders.",
+          "HoldersRevenue": "No revenue share for COMP token holders."
+        },
+        "parentProtocol": "parent#compound-finance",
+        "slug": "compound-v2",
+        "linkedProtocols": [
+          "Compound Finance",
+          "Compound V2",
+          "Compound V3"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Borrow Interest": "Total borrow interest paid by borrowers across all lending markets."
+          },
+          "UserFees": {
+            "Borrow Interest": "Total borrow interest paid by borrowers across all lending markets."
+          },
+          "Revenue": {
+            "Borrow Interest": "Protocol reserve factor portion of borrow interest retained by Compound treasury."
+          },
+          "ProtocolRevenue": {
+            "Borrow Interest": "Protocol reserve factor portion of borrow interest retained by Compound treasury."
+          },
+          "SupplySideRevenue": {
+            "Borrow Interest": "Lender portion of borrow interest distributed to cToken holders who supply liquidity."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "114"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 0,
+        "total60dto30d": 0,
+        "total1y": 6135,
+        "annualized1y": 6135,
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": 27115472,
+        "average1y": "16.80821917808219",
+        "monthlyAverage1y": "511.64219178082186",
+        "defillamaId": "115",
+        "name": "Synthetix v1+v2",
+        "displayName": "Synthetix v1+v2",
+        "module": "synthetix",
+        "category": "Synthetics",
+        "logo": "https://icons.llamao.fi/icons/protocols/synthetix",
+        "chains": [
+          "OP Mainnet",
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/synthetix.ts",
+        "methodology": {
+          "UserFees": "Users pay between 10-100 bps (0.1%-1%), usually 30 bps, whenever they exchange a synthetic asset (Synth)",
+          "Fees": "Fees generated on each synthetic asset exchange, between 0.1% and 1% (usually 0.3%)",
+          "Revenue": "Fees paid by users and awarded to SNX stakers",
+          "ProtocolRevenue": "Percentage of fees going to treasury",
+          "SupplySideRevenue": "LPs revenue",
+          "HoldersRevenue": "Fees are granted proportionally to SNX stakers by automatically burning outstanding debt (note: rewards not included here can also be claimed by SNX stakers)"
+        },
+        "parentProtocol": "parent#synthetix",
+        "slug": "synthetix-v1+v2",
+        "linkedProtocols": [
+          "Synthetix",
+          "Synthetix v1+v2",
+          "Synthetix V3",
+          "Synthetix V4"
+        ],
+        "id": "115"
+      },
+      {
+        "total24h": 246,
+        "total48hto24h": 293,
+        "totalLastFullDay": 246,
+        "total7d": "1513.75",
+        "total14dto7d": "891.11",
+        "total30d": "4316.35",
+        "total60dto30d": "7605.89",
+        "total1y": "211996.91999999998",
+        "annualized1y": "211996.91999999998",
+        "total7DaysAgo": 114,
+        "total30DaysAgo": "92.18",
+        "totalAllTime": "167428367.92000002",
+        "average1y": "580.8134794520547",
+        "monthlyAverage1y": "17679.962314520548",
+        "change_1d": "-16.04",
+        "change_7d": "115.79",
+        "change_1m": "166.87",
+        "change_7dover7d": "69.87",
+        "change_30dover30d": "-43.25",
+        "defillamaId": "116",
+        "name": "Balancer V1",
+        "displayName": "Balancer V1",
+        "module": "balancer-v1",
+        "category": "Dexs",
+        "logo": "https://icons.llamao.fi/icons/protocols/balancer-v1",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/dexs/balancer-v1.ts",
+        "methodology": {
+          "UserFees": "Trading fees paid by users, set per pool by the pool creator (0.0001% to 10%)",
+          "Fees": "Swap fees paid by traders on the counted swaps, at each pool's own swap fee",
+          "Revenue": "Balancer V1 takes no protocol fee, so protocol revenue is zero",
+          "ProtocolRevenue": "Balancer V1 takes no protocol fee, so protocol revenue is zero",
+          "HoldersRevenue": "Money going to governance token holders",
+          "SupplySideRevenue": "All swap fees are distributed to pool liquidity providers",
+          "Volume": "Value of swaps in Balancer V1 pools, counted on the side that is WETH, DAI, USDC, USDT, WBTC or BAL; swaps between two other tokens and wash trades are not counted"
+        },
+        "parentProtocol": "parent#balancer",
+        "slug": "balancer-v1",
+        "linkedProtocols": [
+          "Balancer",
+          "Balancer V1",
+          "Balancer V2",
+          "Balancer V3"
+        ],
+        "breakdownMethodology": {
+          "UserFees": {
+            "Token Swap Fees": "Swap fees paid by users on each trade"
+          },
+          "Fees": {
+            "Token Swap Fees": "Swap fees paid by traders on the counted swaps, at each pool's own swap fee"
+          },
+          "SupplySideRevenue": {
+            "Token Swap Fees To LPs": "100% of swap fees are distributed to pool liquidity providers"
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "116"
+      },
+      {
+        "total24h": 849449,
+        "total48hto24h": 849449,
+        "total7d": 5342099,
+        "total14dto7d": 6634504,
+        "total30d": 25892796,
+        "total60dto30d": 28222126,
+        "total1y": 373514206,
+        "annualized1y": "374540343.9285714",
+        "total7DaysAgo": 943227,
+        "total30DaysAgo": 828732,
+        "totalAllTime": 1318889722,
+        "average1y": "1026137.9285714285",
+        "monthlyAverage1y": "31235638.545714285",
+        "change_1d": 0,
+        "change_7d": "-9.94",
+        "change_1m": "2.5",
+        "change_7dover7d": "-19.48",
+        "change_30dover30d": "-8.25",
+        "defillamaId": "118",
+        "name": "Sky Lending",
+        "displayName": "Sky Lending",
+        "module": "makerdao",
+        "category": "CDP",
+        "logo": "https://icons.llamao.fi/icons/protocols/sky-lending",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/makerdao.ts",
+        "methodology": {
+          "UserFees": "Interest paid to borrow",
+          "Fees": "Stability fees charged on DAI/USDS loans, liquidation income from collateral auctions, and PSM (Peg Stability Module) fees from USDC/DAI conversions",
+          "Revenue": "Fees collected minus savings rate paid to DSR, sUSDS and stUSDS depositors",
+          "ProtocolRevenue": "Net protocol revenue after subtracting SKY token buybacks",
+          "HoldersRevenue": "SKY token buybacks + staking rewards for sky stakers",
+          "SupplySideRevenue": "DAI/USDS paid to DSR and sUSDS depositors, and USDS paid to stUSDS depositors"
+        },
+        "parentProtocol": "parent#maker",
+        "slug": "sky-lending",
+        "linkedProtocols": [
+          "Sky",
+          "Sky Lending",
+          "Sky Money"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Loans Stability Fees": "Stability fees charged on DAI/USDS loans",
+            "Peg Stability Module Fees": "Fees from PSM (Peg Stability Module)",
+            "Liquidation Fees": "Fees from liquidations income"
+          },
+          "Revenue": {
+            "Loans Stability Fees": "Stability fees charged on DAI/USDS loans minus savings rate paid to DSR, sUSDS and stUSDS depositors",
+            "Peg Stability Module Fees": "Fees from PSM (Peg Stability Module)",
+            "Liquidation Fees": "Fees from liquidations income"
+          },
+          "SupplySideRevenue": {
+            "Saving Module Cost (DSM)": "Savings rate paid to DSR and sUSDS depositors",
+            "stUSDS Savings Rate Cost": "stUSDS rate paid to stUSDS depositors, whose deposits fund Staking Engine loans"
+          },
+          "HoldersRevenue": {
+            "Token Buy Back": "SKY tokens buy back from revenue",
+            "USDS Staking Rewards": "USDS rewards paid to SKY stakers"
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "118"
+      },
+      {
+        "total24h": 1590,
+        "total48hto24h": 3789,
+        "totalLastFullDay": 1590,
+        "total7d": 10669,
+        "total14dto7d": 4280,
+        "total30d": 26260,
+        "total60dto30d": 68871,
+        "total1y": 746857,
+        "annualized1y": "778865.1571428571",
+        "total7DaysAgo": 361,
+        "total30DaysAgo": 531,
+        "totalAllTime": 576643308,
+        "average1y": "2133.8771428571426",
+        "monthlyAverage1y": "64955.22022857142",
+        "change_1d": "-58.04",
+        "change_7d": "340.44",
+        "change_1m": "199.44",
+        "change_7dover7d": "149.28",
+        "change_30dover30d": "-61.87",
+        "defillamaId": "119",
+        "name": "SushiSwap",
+        "displayName": "SushiSwap",
+        "module": "sushiswap-classic",
+        "category": "Dexs",
+        "logo": "https://icons.llamao.fi/icons/protocols/sushiswap",
+        "chains": [
+          "Ethereum",
+          "Fantom",
+          "BSC",
+          "Polygon",
+          "Gnosis",
+          "Arbitrum",
+          "Avalanche",
+          "Moonriver",
+          "Celo",
+          "Fuse",
+          "Base",
+          "Linea",
+          "Metis",
+          "OP Mainnet",
+          "CORE",
+          "Blast",
+          "Sonic",
+          "Katana",
+          "Arc"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/dexs/sushiswap-classic.ts",
+        "methodology": {
+          "UserFees": "Users pay a 0.3% fee on each trade.",
+          "Fees": "SushiSwap Classic charges a flat 0.3% fee.",
+          "Revenue": "A share of each trade fee goes to xSUSHI stakers.",
+          "ProtocolRevenue": "Treasury does not receive SushiSwap Classic swap fees.",
+          "HoldersRevenue": "A share of each trade fee goes to xSUSHI stakers.",
+          "SupplySideRevenue": "Liquidity providers receive 5/6 of swap fees from trades in their pools."
+        },
+        "parentProtocol": "parent#sushi",
+        "slug": "sushiswap",
+        "linkedProtocols": [
+          "Sushi",
+          "SushiSwap",
+          "Sushi Trident",
+          "SushiSwap V3",
+          "SushiSwap Agg",
+          "Sushi Perps",
+          "Sushi Stellar",
+          "Sushi Launchpad",
+          "Sushi Spot"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Token Swap Fees": "Swap fees paid by users on SushiSwap Classic pools."
+          },
+          "UserFees": {
+            "Token Swap Fees": "Swap fees paid by users on SushiSwap Classic pools."
+          },
+          "Revenue": {
+            "Swap Fees To xSUSHI Stakers": "The 1/6 protocol fee share from SushiSwap Classic swaps."
+          },
+          "HoldersRevenue": {
+            "Swap Fees To xSUSHI Stakers": "The 1/6 protocol fee share from SushiSwap Classic swaps."
+          },
+          "SupplySideRevenue": {
+            "Swap Fees To Liquidity Providers": "The 5/6 fee share retained by liquidity providers."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "119"
+      },
+      {
+        "total24h": 47,
+        "total48hto24h": 47,
+        "total7d": 11546,
+        "total14dto7d": "20006.15",
+        "total30d": "96745.15000000001",
+        "total60dto30d": 140616,
+        "total1y": "2914543.3300000005",
+        "annualized1y": "2922550.3171703303",
+        "total7DaysAgo": 9865,
+        "total30DaysAgo": 85,
+        "totalAllTime": "35596833.55",
+        "average1y": "8006.987170329672",
+        "monthlyAverage1y": "243732.68946483522",
+        "change_1d": 0,
+        "change_7d": "-99.52",
+        "change_1m": "-44.71",
+        "change_7dover7d": "-42.29",
+        "change_30dover30d": "-31.2",
+        "defillamaId": "122",
+        "name": "Nexus Mutual Insurance",
+        "displayName": "Nexus Mutual Insurance",
+        "module": "nexus-mutual",
+        "category": "Insurance",
+        "logo": "https://icons.llamao.fi/icons/protocols/nexus-mutual-insurance",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/nexus-mutual.ts",
+        "methodology": {
+          "Fees": "All premiums paid by members to buy cover insurance minus paid claims. could be negative on some days",
+          "Revenue": "50% of premiums retained in the capital pool",
+          "HoldersRevenue": "50% of premiums retained in the capital pool, benefiting all NXM Holders",
+          "SupplySideRevenue": "50% of premiums distributed as NXM rewards to specific pools stakers",
+          "ProtocolRevenue": "Protocol takes nothing from paid premiums"
+        },
+        "parentProtocol": "parent#nexus-mutual",
+        "slug": "nexus-mutual-insurance",
+        "linkedProtocols": [
+          "Nexus Mutual",
+          "Nexus Mutual Insurance"
+        ],
+        "id": "122"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "annualized1y": "81611.26172208013",
+        "totalAllTime": 262274,
+        "defillamaId": "127",
+        "name": "KyberSwap Classic",
+        "displayName": "KyberSwap Classic",
+        "module": "kyberswap-classic",
+        "category": "Dexs",
+        "logo": "https://icons.llamao.fi/icons/protocols/kyberswap-classic",
+        "chains": [
+          "Ethereum",
+          "Polygon",
+          "BSC",
+          "Avalanche",
+          "Fantom",
+          "Cronos",
+          "Arbitrum",
+          "Aurora",
+          "OP Mainnet",
+          "ZKsync Era",
+          "Linea",
+          "Polygon zkEVM",
+          "Bittorrent",
+          "Scroll"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/1e8620166b5772c02e5e68e9dcd2cbb818724d69/dead/fees/kyberswap-classic.ts",
+        "methodology": {
+          "UserFees": "Users pay a dynamic fee based on market conditions",
+          "Fees": "Kyberswap Classic collects a dynamic fee that increases with market volatility and decreases with stable market conditions",
+          "Revenue": "Currently 100% of the dao rewards (10% of the collected fees) goes to all voters (KNC stakers)",
+          "ProtocolRevenue": "Treasury have no revenue",
+          "HoldersRevenue": "Holders who stake and participate in the KyberDAO get their share of the fees designated for rewards, currently set at 10% of trading fees",
+          "SupplySideRevenue": "Liquidity providers earn 90% fees of trading routed through their pool and selected price range"
+        },
+        "parentProtocol": "parent#kyberswap",
+        "slug": "kyberswap-classic",
+        "linkedProtocols": [
+          "KyberSwap",
+          "KyberSwap Classic",
+          "KyberSwap Elastic",
+          "KyberSwap Aggregator"
+        ],
+        "id": "127"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "annualized1y": "36430780.13043478",
+        "totalAllTime": 34434573,
+        "defillamaId": "144",
+        "name": "dYdX V3",
+        "displayName": "dYdX V3",
+        "module": "dydx",
+        "category": "Derivatives",
+        "logo": "https://icons.llamao.fi/icons/protocols/dydx-v3",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/1e8620166b5772c02e5e68e9dcd2cbb818724d69/dead/fees/dydx.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "parentProtocol": "parent#dydx",
+        "slug": "dydx-v3",
+        "linkedProtocols": [
+          "dYdX",
+          "dYdX V3",
+          "dYdX V4"
+        ],
+        "id": "144"
+      },
+      {
+        "total24h": 1075,
+        "total48hto24h": 3318,
+        "totalLastFullDay": 1075,
+        "total7d": 14692,
+        "total14dto7d": 53330,
+        "total30d": 75685,
+        "total60dto30d": 0,
+        "total1y": 1029762,
+        "annualized1y": "1044064.2499999999",
+        "total7DaysAgo": 1766,
+        "total30DaysAgo": 0,
+        "totalAllTime": 18488995,
+        "average1y": "2860.45",
+        "monthlyAverage1y": "87072.098",
+        "change_1d": "-67.6",
+        "change_7d": "-39.13",
+        "change_7dover7d": "-72.45",
+        "defillamaId": "146",
+        "name": "DODO AMM",
+        "displayName": "DODO AMM",
+        "module": "dodo-fees",
+        "category": "Dexs",
+        "logo": "https://icons.llamao.fi/icons/protocols/dodo-amm",
+        "chains": [
+          "BSC",
+          "Ethereum",
+          "Aurora",
+          "Polygon",
+          "Arbitrum",
+          "Boba",
+          "Avalanche",
+          "OP Mainnet",
+          "Base",
+          "Linea",
+          "Scroll"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/dodo-fees.ts",
+        "methodology": {
+          "UserFees": "Swap fees paid by users",
+          "Fees": "Swap fees paid by traders on DODO V1 pairs and V2 pools, at each pool's own LP and maintainer fee rates. Excludes the separate route fee charged by the DODO aggregator router.",
+          "Revenue": "Maintainer share of swap fees, sent to each pool's maintainer address (DODO's fee receiver on factory pools).",
+          "ProtocolRevenue": "Maintainer share of swap fees, sent to each pool's maintainer address (DODO's fee receiver on factory pools).",
+          "HoldersRevenue": "Money going to governance token holders",
+          "SupplySideRevenue": "LP share of swap fees, kept in the pools for liquidity providers.",
+          "Volume": "Value of tokens swapped through DODO V1 pairs and V2 pools (DVM, DPP, DSP and GSP) created by DODO factories, counted on one side of each swap."
+        },
+        "parentProtocol": "parent#dodo",
+        "slug": "dodo-amm",
+        "linkedProtocols": [
+          "DODO",
+          "DODO AMM"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Token Swap Fees": "LP and maintainer fees charged on every swap, at the rates read from each pool."
+          },
+          "Revenue": {
+            "Protocol Fees": "Maintainer fee charged on every swap, sent to the pool's maintainer address (DODO's fee receiver on factory pools)."
+          },
+          "ProtocolRevenue": {
+            "Protocol Fees": "Maintainer fee charged on every swap, sent to the pool's maintainer address (DODO's fee receiver on factory pools)."
+          },
+          "SupplySideRevenue": {
+            "LP Fees": "LP fee charged on every swap, kept in the pool for liquidity providers."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "146"
+      },
+      {
+        "total24h": 61571,
+        "total48hto24h": 10999,
+        "totalLastFullDay": 61571,
+        "total7d": 113697,
+        "total14dto7d": 52301,
+        "total30d": 293410,
+        "total60dto30d": 473206,
+        "total1y": 4795341,
+        "annualized1y": 4795341,
+        "total7DaysAgo": 6579,
+        "total30DaysAgo": 3493,
+        "totalAllTime": 14849790,
+        "average1y": "13137.920547945205",
+        "monthlyAverage1y": "399918.30147945206",
+        "change_1d": "459.79",
+        "change_7d": "835.87",
+        "change_1m": "1662.7",
+        "change_7dover7d": "117.39",
+        "change_30dover30d": -38,
+        "defillamaId": "148",
+        "name": "Tornado Cash",
+        "displayName": "Tornado Cash",
+        "module": "tornado",
+        "category": "Privacy",
+        "logo": "https://icons.llamao.fi/icons/protocols/tornado-cash",
+        "chains": [
+          "Avalanche",
+          "Arbitrum",
+          "Gnosis",
+          "OP Mainnet",
+          "BSC",
+          "Polygon",
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/tornado",
+        "methodology": {
+          "Fees": "Fees users pay to relayers when withdrawing from Tornado Cash pools through a relayer.",
+          "Revenue": "TORN deducted from relayer stakes on each relayed Ethereum withdrawal, paid out of the relayer fee and distributed to TORN governance stakers. Other chains have no protocol fee.",
+          "HoldersRevenue": "TORN deducted from relayer stakes on each relayed Ethereum withdrawal and distributed to TORN locked in governance (no TORN is burned).",
+          "ProtocolRevenue": "No fees go to a protocol treasury.",
+          "SupplySideRevenue": "Relayer fees kept by relayers after the TORN deducted from their stake."
+        },
+        "slug": "tornado-cash",
+        "breakdownMethodology": {
+          "Fees": {
+            "Relayer Fees": "Fees users pay to relayers when withdrawing through a relayer, in the pool's token."
+          },
+          "Revenue": {
+            "Relayer TORN Stake Fees To Stakers": "TORN deducted from the relayer's stake on each relayed Ethereum withdrawal and credited to TORN locked in governance; no TORN is burned."
+          },
+          "HoldersRevenue": {
+            "Relayer TORN Stake Fees To Stakers": "TORN deducted from the relayer's stake on each relayed Ethereum withdrawal and credited to TORN locked in governance; no TORN is burned."
+          },
+          "SupplySideRevenue": {
+            "Relayer Fees To Relayers": "Relayer fees minus the TORN deducted from the relayer's stake for the same withdrawals."
+          }
+        },
+        "id": "148"
+      },
+      {
+        "total24h": "56.29",
+        "total48hto24h": "5.42",
+        "totalLastFullDay": "56.29",
+        "total7d": "95.31",
+        "total14dto7d": "237.63",
+        "total30d": "631.2",
+        "total60dto30d": "680.5",
+        "total1y": "469703.69999999966",
+        "annualized1y": "469703.69999999966",
+        "total7DaysAgo": "6.25",
+        "total30DaysAgo": "10.35",
+        "totalAllTime": "1728732.7000000004",
+        "average1y": "1286.8594520547936",
+        "monthlyAverage1y": "39172.001720547916",
+        "change_1d": "938.56",
+        "change_7d": "800.64",
+        "change_1m": "443.86",
+        "change_7dover7d": "-59.89",
+        "change_30dover30d": "-7.24",
+        "defillamaId": "150",
+        "name": "Idle",
+        "displayName": "Idle",
+        "module": "idle",
+        "category": "Yield Aggregator",
+        "logo": "https://icons.llamao.fi/icons/protocols/idle",
+        "chains": [
+          "OP Mainnet",
+          "Polygon",
+          "Polygon zkEVM",
+          "Ethereum",
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/idle",
+        "methodology": {
+          "Fees": "Includes Vault yields and performance fees",
+          "Revenue": "Includes performance fees paid on yields",
+          "SupplySideRevenue": "Vault yields recived by vault token holders",
+          "ProtocolRevenue": "All the revenue goes to protocol",
+          "HoldersRevenue": "50% of the performance fees shared to IDLE token stakers through buybacks before Jun 2023"
+        },
+        "parentProtocol": "parent#pareto",
+        "slug": "idle",
+        "linkedProtocols": [
+          "Pareto",
+          "Idle"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Assets Yields": "Increase in vault prices",
+            "Performance Fees": "10-15% performance fees charged based on vault performance"
+          },
+          "Revenue": {
+            "Performance Fees": "50% of the performance fees before Jun 2023 and 100% of the performance fees post"
+          },
+          "SupplySideRevenue": {
+            "Assets Yields": "Increase in vault prices"
+          },
+          "ProtocolRevenue": {
+            "Performance Fees": "50% of the performance fees before Jun 2023 and 100% of the performance fees post"
+          },
+          "HoldersRevenue": {
+            "Token Buy Back": "50% of the performance fees distributed through buyback to IDLE stakers before Jun 2023"
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "150"
+      },
+      {
+        "total24h": 539,
+        "total48hto24h": 1585,
+        "totalLastFullDay": 539,
+        "total7d": 5206,
+        "total14dto7d": 2298,
+        "total30d": 13264,
+        "total60dto30d": 13106,
+        "total1y": "156738.73",
+        "annualized1y": "167770.1948680352",
+        "total7DaysAgo": 293,
+        "total30DaysAgo": 129,
+        "totalAllTime": "60363544.72999999",
+        "average1y": "459.6443695014663",
+        "monthlyAverage1y": "13991.574607624636",
+        "change_1d": "-65.99",
+        "change_7d": "83.96",
+        "change_1m": "317.83",
+        "change_7dover7d": "126.54",
+        "change_30dover30d": "1.21",
+        "defillamaId": "162",
+        "name": "Bancor V2.1",
+        "displayName": "Bancor V2.1",
+        "module": "bancor-v2",
+        "category": "Dexs",
+        "logo": "https://icons.llamao.fi/icons/protocols/bancor",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/bancor-v2.ts",
+        "methodology": {
+          "UserFees": "Swap fees paid by users",
+          "Fees": "fees collected from each token swap on Bancor v2 liquidity pools, extracted from on-chain Conversion events.",
+          "Revenue": "Percentage of swap fees going to treasury and/or token holders",
+          "ProtocolRevenue": "Percentage of swap fees going to treasury",
+          "HoldersRevenue": "Money going to governance token holders",
+          "SupplySideRevenue": "Liquidity providers revenue"
+        },
+        "parentProtocol": "parent#bancor",
+        "slug": "bancor-v2.1",
+        "linkedProtocols": [
+          "Bancor",
+          "Bancor V2.1",
+          "Bancor V3"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Token Swap Fees": "fees collected from each token swap on Bancor v2 liquidity pools, extracted from on-chain Conversion events."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "162"
+      },
+      {
+        "total24h": 1215,
+        "total48hto24h": 1215,
+        "totalLastFullDay": 1215,
+        "total7d": 4830,
+        "total14dto7d": 4265,
+        "total30d": 19449,
+        "total60dto30d": 27139,
+        "total1y": 261430,
+        "annualized1y": 261430,
+        "total7DaysAgo": 409,
+        "total30DaysAgo": 1112,
+        "totalAllTime": 424965,
+        "average1y": "716.2465753424658",
+        "monthlyAverage1y": "21802.54575342466",
+        "change_1d": 0,
+        "change_7d": "197.07",
+        "change_1m": "9.26",
+        "change_7dover7d": "13.25",
+        "change_30dover30d": "-28.34",
+        "defillamaId": "172",
+        "name": "Index Coop",
+        "displayName": "Index Coop",
+        "module": "index-coop",
+        "category": "Indexes",
+        "logo": "https://icons.llamao.fi/icons/protocols/index-coop",
+        "chains": [
+          "Arbitrum",
+          "Base",
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/index-coop",
+        "methodology": {
+          "Fees": "Streaming fees and issuance/redemption fees paid by users.",
+          "Revenue": "Fees retained by the Index Coop protocol, including manager and protocol portions.",
+          "ProtocolRevenue": "Fees allocated to Protocol and approved managers."
+        },
+        "slug": "index-coop",
+        "breakdownMethodology": {
+          "Fees": {
+            "Protocol Fees": "Protocol fees generated from streaming fees, issuance, and redemption events.",
+            "Management Fees": "Manager fees generated from streaming fees, issuance, and redemption events."
+          },
+          "Revenue": {
+            "Protocol Fees": "Protocol fees collected and retained by Index Coop from streaming fees, issuance, and redemption events.",
+            "Management Fees": "Manager fees collected by Index Coop and allocated to approved managers"
+          },
+          "ProtocolRevenue": {
+            "Protocol Fees": "Protocol fees collected and retained by Index Coop from streaming fees, issuance, and redemption events.",
+            "Management Fees": "Manager fees collected by Index Coop and allocated to approved managers."
+          }
+        },
+        "id": "172"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 38,
+        "total60dto30d": 6623,
+        "total1y": "34045.229999999996",
+        "annualized1y": "34045.229999999996",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": "135815.23",
+        "average1y": "93.27460273972602",
+        "monthlyAverage1y": "2839.2789073972604",
+        "change_30dover30d": "-99.43",
+        "defillamaId": "173",
+        "name": "Badger DAO",
+        "displayName": "Badger DAO",
+        "module": "badger-dao",
+        "category": "Yield Aggregator",
+        "logo": "https://icons.llamao.fi/icons/protocols/badger-dao",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/badger-dao",
+        "methodology": {
+          "Fees": "Total yield generated by Badger DAO vault strategies (gross, before performance fees) and eBTC redemption/liquidation fees.",
+          "Revenue": "Performance fees on vault yield (governance + strategist share) and eBTC protocol fees.",
+          "ProtocolRevenue": "Performance fees sent to the DAO treasury (governance share only) and eBTC protocol fees. Excludes strategist share.",
+          "SupplySideRevenue": "Net yield earned by vault depositors after performance fees are deducted."
+        },
+        "slug": "badger-dao",
+        "breakdownMethodology": {
+          "Fees": {
+            "Assets Yields": "Gross yield generated by vault strategies before performance fees.",
+            "Mint/Redeem Fees": "Fees from eBTC redemptions and liquidations (stETH collateral)."
+          },
+          "Revenue": {
+            "Performance Fees": "Performance fees on vault yield (governance + strategist share).",
+            "Mint/Redeem Fees": "eBTC redemption/liquidation fees sent to protocol fee recipient."
+          },
+          "ProtocolRevenue": {
+            "Performance Fees": "Governance performance fees sent to DAO treasury.",
+            "Mint/Redeem Fees": "eBTC fees sent to protocol fee recipient."
+          },
+          "SupplySideRevenue": {
+            "Assets Yields": "Net yield earned by vault depositors after performance fees."
+          }
+        },
+        "id": "173"
+      },
+      {
+        "total24h": 134129,
+        "total48hto24h": 432503,
+        "totalLastFullDay": 134129,
+        "total7d": 924219,
+        "total14dto7d": 63194,
+        "total30d": 1542860,
+        "total60dto30d": 255401,
+        "total1y": "5745043.9399999995",
+        "annualized1y": "5745043.9399999995",
+        "total7DaysAgo": 26456,
+        "total30DaysAgo": 6605,
+        "totalAllTime": "22772979.94",
+        "average1y": "15739.846410958902",
+        "monthlyAverage1y": "479120.924749589",
+        "change_1d": "-68.99",
+        "change_7d": "406.99",
+        "change_1m": "1930.72",
+        "change_7dover7d": "1362.51",
+        "change_30dover30d": "504.09",
+        "defillamaId": "177",
+        "name": "Defi Saver Asset Management",
+        "displayName": "Defi Saver Asset Management",
+        "module": "defi-saver",
+        "category": "CDP Manager",
+        "logo": "https://icons.llamao.fi/icons/protocols/defi-saver-asset-management",
+        "chains": [
+          "Ethereum",
+          "Base",
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/defi-saver.ts",
+        "methodology": {
+          "Fees": "Total fees paid by users for using DefiSaver services, excluding tokens sent back to the fee wallet from DefiSaver's own treasury wallets.",
+          "Revenue": "Total fees paid are distributed to DefiSaver.",
+          "ProtocolRevenue": "Total fees paid are distributed to DefiSaver."
+        },
+        "parentProtocol": "parent#defi-saver",
+        "slug": "defi-saver-asset-management",
+        "linkedProtocols": [
+          "Defi Saver",
+          "Defi Saver Asset Management",
+          "Defi Saver Perps"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Service Fees": "Fees paid by users for using Defi Saver services."
+          },
+          "Revenue": {
+            "Service Fees": "Fees distributed to Defi Saver."
+          },
+          "ProtocolRevenue": {
+            "Service Fees": "Fees distributed to Defi Saver."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "177"
+      },
+      {
+        "total24h": 1690852,
+        "total48hto24h": 2098787,
+        "totalLastFullDay": 1690852,
+        "total7d": 10296814,
+        "total14dto7d": 7972263,
+        "total30d": 39393238,
+        "total60dto30d": 56810212,
+        "total1y": 563241098,
+        "annualized1y": 563241098,
+        "total7DaysAgo": 1105414,
+        "total30DaysAgo": 1788290,
+        "totalAllTime": 3473285129,
+        "average1y": "1543126.295890411",
+        "monthlyAverage1y": "46972764.44690411",
+        "change_1d": "-19.44",
+        "change_7d": "52.96",
+        "change_1m": "-5.45",
+        "change_7dover7d": "29.16",
+        "change_30dover30d": "-30.66",
+        "defillamaId": "182",
+        "name": "Lido Liquid Staking",
+        "displayName": "Lido Liquid Staking",
+        "module": "lido",
+        "category": "Liquid Staking",
+        "logo": "https://icons.llamao.fi/icons/protocols/lido-liquid-staking",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/lido.ts",
+        "methodology": {
+          "UserFees": "Lido takes no fees from users.",
+          "Fees": "Staking rewards earned by all ETH staked with Lido: consensus-layer validator rewards plus execution-layer rewards (priority fees and MEV), as booked by each daily oracle report.",
+          "Revenue": "Lido takes a 10% fee on staking rewards; Revenue is only the DAO-treasury portion of that fee (net of the node-operator share, which is a cost of production booked as SupplySideRevenue). From Lido V2 (first report 2023-05-16) the treasury/operator split is the validator-share-weighted aggregate read from the StakingRouter at the oracle report's block; before V2 the split was a fixed 5%/5%, so half the fee is treasury. Rewards Share payouts to partners and Curated Module tier rebates, which the DAO pays out of its share through the Rewards Share Easy Track, are deducted on the day they are paid. The part of the module fee that staking modules do not distribute to operators and send back to the DAO treasury (rebates) is added on the day it is received.",
+          "ProtocolRevenue": "DAO-treasury portion of the 10% fee, plus the module fee rebates it receives from staking modules, minus the Rewards Share payouts and Curated Module tier rebates paid from it and the LDO bought back under the LDO Accumulation Program; excludes the node-operator share net of those rebates.",
+          "SupplySideRevenue": "Staking rewards earned by stETH holders, the node-operator share of the 10% fee (paid to operators for running validators) minus the part staking modules send back to the DAO treasury, and the Rewards Share payouts and Curated Module tier rebates the DAO pays out of its share.",
+          "HoldersRevenue": "Tracks LIDO bought back by the DAO as part of the LDO Accumulation Program"
+        },
+        "parentProtocol": "parent#lido",
+        "slug": "lido-liquid-staking",
+        "linkedProtocols": [
+          "Lido",
+          "Lido Liquid Staking",
+          "Lido Lend"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Staking Rewards": "ETH rewards from running Beacon chain validators (consensus-layer balance change plus withdrawals, net of principal), as booked by each oracle report.",
+            "MEV Rewards": "Execution-layer rewards (priority fees and MEV tips paid by block builders) withdrawn from the Lido Execution Layer Rewards Vault at each oracle report."
+          },
+          "Revenue": {
+            "Staking Rewards": "DAO treasury share of staking rewards. From Lido V2 (first report 2023-05-16) the ratio is read from StakingRouter.getStakingFeeAggregateDistributionE4Precision() at the oracle report block \u2014 treasuryFee / (modulesFee + treasuryFee); before V2 it is the fixed 5%/5% split (treasury share 0.5). Net of the Rewards Share payouts and tier rebates paid that day (see SupplySideRevenue), so negative on some payout days.",
+            "MEV Rewards": "DAO treasury share of MEV rewards.",
+            "Module fee rebates to DAO treasury": "Part of the module fee not distributed to node operators: stETH the fee distributors of the Community Staking modules and Curated Module v2 send to the DAO treasury, on the day it is received."
+          },
+          "ProtocolRevenue": {
+            "DAO treasury share": "DAO treasury share of the 10% fee on staking and MEV rewards, plus the module fee rebates received from staking modules, minus Rewards Share payouts and tier rebates and minus LDO bought back under the LDO Accumulation Program (negative on some payout and buyback days)."
+          },
+          "SupplySideRevenue": {
+            "Staking rewards to ETH stakers": "Share of ETH rewards from running Beacon chain validators to stakers.",
+            "MEV rewards to ETH stakers": "Share of ETH rewards from MEV tips on ETH execution layer paid by block builders to stakers.",
+            "Staking rewards to node operators": "Share of ETH rewards from running Beacon chain validators to node operators, minus the module fee rebates (CL and EL) sent to the DAO treasury that day (see Revenue), so negative on some rebate days.",
+            "MEV rewards to node operators": "Share of ETH rewards from MEV tips on ETH execution layer paid by block builders to node operators.",
+            "Rewards Share payouts to partners": "stETH the DAO pays Rewards Share partners whose referral code or router brings stake (up to 50% of the DAO share of rewards on that stake, https://research.lido.fi/t/11107/2), on the day of each Easy Track top-up through the Rewards Share registry. May include stVaults Rewards Share, which the chain does not mark.",
+            "Tier rebates to Curated Module operators": "stETH the DAO pays Extra Effort, Decentralization and Public Good (client-team) Curated Module operators on top of the 3.5% module fee since the 2025-12-24 fee change, on the day it is paid."
+          },
+          "HoldersRevenue": {
+            "LDO Accumulation Program": "Tracks LIDO bought back by the DAO."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "182"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": "1.32",
+        "total14dto7d": "91.29",
+        "total30d": "226.60999999999999",
+        "total60dto30d": 146,
+        "total1y": "372.61",
+        "annualized1y": "3022.2811111111114",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": "372.61",
+        "average1y": "1.0208493150684932",
+        "monthlyAverage1y": "31.074653150684934",
+        "change_7dover7d": "-98.55",
+        "change_30dover30d": "55.21",
+        "defillamaId": "183",
+        "name": "Wing Finance",
+        "displayName": "Wing Finance",
+        "module": "wing-finance",
+        "category": "Lending",
+        "logo": "https://icons.llamao.fi/icons/protocols/wing-finance",
+        "chains": [
+          "Ethereum",
+          "BSC"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/factory/compoundV2.ts",
+        "methodology": {
+          "UserFees": "Interest paid by borrowers",
+          "Fees": "Total interest paid by borrowers",
+          "Revenue": "Protocol and holders share of interest",
+          "ProtocolRevenue": "Protocol's share of interest into treasury",
+          "SupplySideRevenue": "Interest paid to lenders in liquidity pools",
+          "HoldersRevenue": "Share of interest into protocol governance token holders."
+        },
+        "slug": "wing-finance",
+        "breakdownMethodology": {
+          "Fees": {
+            "Borrow Interest": "Total interest paid by borrowers"
+          },
+          "Revenue": {
+            "Borrow Interest": "Share of borrow interest to treasury"
+          },
+          "ProtocolRevenue": {
+            "Borrow Interest": "Share of borrow interest to protocol"
+          },
+          "HoldersRevenue": {
+            "Borrow Interest": "Share of borrow interest to token holders"
+          },
+          "SupplySideRevenue": {
+            "Borrow Interest": "Borrow interest distributed to suppliers, lenders"
+          }
+        },
+        "id": "183"
+      },
+      {
+        "total24h": "3.39",
+        "total48hto24h": "0.24",
+        "totalLastFullDay": "3.39",
+        "total7d": "4.13",
+        "total14dto7d": "3.01",
+        "total30d": "269.98999999999995",
+        "total60dto30d": "517.63",
+        "total1y": "6603.9300000000085",
+        "annualized1y": "6603.9300000000085",
+        "total7DaysAgo": "0.08",
+        "total30DaysAgo": "0.01",
+        "totalAllTime": "11902.630000000006",
+        "average1y": "18.09295890410961",
+        "monthlyAverage1y": "550.7496690410966",
+        "change_1d": "1312.5",
+        "change_7d": "4137.5",
+        "change_1m": 33800,
+        "change_7dover7d": "37.21",
+        "change_30dover30d": "-47.84",
+        "defillamaId": "190",
+        "name": "Chamber Vaults",
+        "displayName": "Chamber Vaults",
+        "module": "dhedge",
+        "category": "Indexes",
+        "logo": "https://icons.llamao.fi/icons/protocols/chamber-vaults",
+        "chains": [
+          "Polygon",
+          "OP Mainnet",
+          "Arbitrum",
+          "Base",
+          "Ethereum",
+          "Hyperliquid L1"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/dhedge",
+        "methodology": {
+          "Fees": "All fees generated from dHEDGE vaults: manager fees (performance and management) and deposit/withdraw fees from dHEDGE vaults, excluding Toros and mStable vaults which are tracked in their own adapters, plus the dHEDGE DAO fee collected from all vaults on the platform.",
+          "Revenue": "All revenue collected by the dHEDGE protocol from fees generated: the DAO fee (daoFee) collected from all vaults.",
+          "ProtocolRevenue": "Protocol revenue collected by the dHEDGE DAO (daoFee) from all vaults.",
+          "SupplySideRevenue": "Manager fees (performance and management) and deposit/withdraw fees paid to vault managers (external users who operate non-Toros/mStable vaults)."
+        },
+        "parentProtocol": "parent#dhedge",
+        "slug": "chamber-vaults",
+        "linkedProtocols": [
+          "Chamber",
+          "Chamber Vaults",
+          "Toros",
+          "mStable V2"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Management Fees": "Manager fee remainder (performance and management/streaming fees) after the DAO cut, paid to non-Toros/mStable vault managers",
+            "Protocol Fees": "DAO fee charged by dHEDGE protocol across all vaults on the platform, including Toros and mStable vaults",
+            "Deposit/Withdraw Fees": "Entry and exit fees charged when users deposit into or withdraw from non-Toros/mStable vaults"
+          },
+          "Revenue": {
+            "Protocol Fees": "DAO fee (daoFee) retained by the dHEDGE DAO from all vaults"
+          },
+          "SupplySideRevenue": {
+            "Management Fees": "Manager fees (performance and management/streaming) paid to non-Toros/mStable vault managers",
+            "Deposit/Withdraw Fees": "Entry and exit fees paid to non-Toros/mStable vault managers"
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "190"
+      },
+      {
+        "total24h": 551,
+        "total48hto24h": 551,
+        "total7d": 1489,
+        "total14dto7d": 2968,
+        "total30d": 8427,
+        "total60dto30d": 14126,
+        "total1y": "139702.7",
+        "annualized1y": "140860.45718232045",
+        "total7DaysAgo": 336,
+        "total30DaysAgo": 163,
+        "totalAllTime": "737946.7",
+        "average1y": "385.9190607734807",
+        "monthlyAverage1y": "11747.376209944752",
+        "change_1d": 0,
+        "change_7d": "63.99",
+        "change_1m": "238.04",
+        "change_7dover7d": "-49.83",
+        "change_30dover30d": "-40.34",
+        "defillamaId": "194",
+        "name": "PancakeSwap AMM",
+        "displayName": "PancakeSwap AMM",
+        "module": "pancakeswap-v2",
+        "category": "Dexs",
+        "logo": "https://icons.llamao.fi/icons/protocols/pancakeswap-amm",
+        "chains": [
+          "BSC",
+          "Ethereum",
+          "Polygon zkEVM",
+          "ZKsync Era",
+          "Arbitrum",
+          "Linea",
+          "Base",
+          "opBNB",
+          "Aptos",
+          "Monad",
+          "Robinhood Chain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/dexs/pancakeswap-v2.ts",
+        "methodology": {
+          "UserFees": "User pays 0.25% fees on each swap.",
+          "Fees": "All fees comes from the user.",
+          "Revenue": "All revenue generated comes from user fees.",
+          "ProtocolRevenue": "Treasury receives 0.0225% of each swap since 16 June 2022, 0.03% before.",
+          "HoldersRevenue": "0.0575% of each swap is used to buy back and burn CAKE since 16 June 2022, 0.05% before.",
+          "SupplySideRevenue": "LPs receive 0.17% of the fees."
+        },
+        "parentProtocol": "parent#pancakeswap",
+        "slug": "pancakeswap-amm",
+        "linkedProtocols": [
+          "PancakeSwap",
+          "PancakeSwap AMM",
+          "PancakeSwap StableSwap",
+          "PancakeSwap AMM V1",
+          "PancakeSwap AMM V3",
+          "PancakeSwap Infinity",
+          "PancakeSwap Prediction",
+          "PancakeSwap Lottery"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Token Swap Fees": "User pays 0.25% fees on each swap"
+          },
+          "Revenue": {
+            "Swap Fees To Protocol": "Treasury receives 0.0225% of each swap since 16 June 2022, 0.03% before.",
+            "Swap Fees To Holders": "0.0575% of each swap is used to buy back and burn CAKE since 16 June 2022, 0.05% before."
+          },
+          "ProtocolRevenue": {
+            "Swap Fees To Protocol": "Treasury receives 0.0225% of each swap since 16 June 2022, 0.03% before."
+          },
+          "SupplySideRevenue": {
+            "Swap Fees To Liquidity Providers": "LPs receive 0.17% of the fees."
+          },
+          "HoldersRevenue": {
+            "Buy Back And Burn CAKE": "0.0575% of each swap is used to buy back and burn CAKE since 16 June 2022, 0.05% before."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "194"
+      },
+      {
+        "total24h": "1.98",
+        "total48hto24h": "8.78",
+        "totalLastFullDay": "1.98",
+        "total7d": "92.08",
+        "total14dto7d": "75.38",
+        "total30d": "315.7099999999999",
+        "total60dto30d": "424.06999999999994",
+        "total1y": "22245.089999999997",
+        "annualized1y": "22245.089999999997",
+        "total7DaysAgo": "2.97",
+        "total30DaysAgo": "7.92",
+        "totalAllTime": "69353.09000000007",
+        "average1y": "60.94545205479451",
+        "monthlyAverage1y": "1855.179560547945",
+        "change_1d": "-77.45",
+        "change_7d": "-33.33",
+        "change_1m": -75,
+        "change_7dover7d": "22.15",
+        "change_30dover30d": "-25.55",
+        "defillamaId": "199",
+        "name": "Sablier Legacy",
+        "displayName": "Sablier Legacy",
+        "module": "sablier",
+        "category": "Payments",
+        "logo": "https://icons.llamao.fi/icons/protocols/sablier-finance",
+        "chains": [
+          "Ethereum",
+          "OP Mainnet",
+          "Base",
+          "Arbitrum",
+          "XDC",
+          "Unichain",
+          "Polygon",
+          "Monad",
+          "Sonic",
+          "ZKsync Era",
+          "Hyperliquid L1",
+          "Abstract",
+          "Robinhood Chain",
+          "Mode",
+          "Avalanche",
+          "Sophon",
+          "Linea",
+          "Berachain",
+          "Blast",
+          "Scroll",
+          "BSC",
+          "Chiliz",
+          "Superseed",
+          "LightLink"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/sablier.ts",
+        "methodology": {
+          "Fees": "The flat fee users pay when they claim tokens from a Sablier stream or airdrop. It is charged in the chain's native coin and targets a fixed dollar amount (around $1, waived to $0 on most chains since 22 April 2026, though the Sablier app still attaches it by default). Nothing is charged as a percentage of the tokens being streamed. Counted from 3 February 2025, the day Sablier began charging.",
+          "Revenue": "All of it. The fee is Sablier's only income and none of it is shared with liquidity providers, stream creators, or integrators.",
+          "ProtocolRevenue": "All of it goes to the Sablier treasury. There is no token buyback, burn, or staking distribution, so holders receive nothing."
+        },
+        "parentProtocol": "parent#sablier-finance",
+        "slug": "sablier-legacy",
+        "linkedProtocols": [
+          "Sablier",
+          "Sablier Legacy"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Deposit/Withdraw Fees": "Flat native-token fee charged when a recipient claims from a Lockup stream, a Flow stream, or an airdrop campaign"
+          },
+          "Revenue": {
+            "Claim Fees To Treasury": "The whole claim fee; none of it is shared with LPs, stream creators, or integrators"
+          },
+          "ProtocolRevenue": {
+            "Claim Fees To Treasury": "Swept to the Sablier treasury via the comptroller"
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "199"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 0,
+        "total60dto30d": 0,
+        "total1y": 0,
+        "annualized1y": null,
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": 0,
+        "defillamaId": "202",
+        "name": "Saddle Finance",
+        "displayName": "Saddle Finance",
+        "module": "saddle-finance",
+        "category": "Dexs",
+        "logo": "https://icons.llamao.fi/icons/protocols/saddle-finance",
+        "chains": [
+          "Ethereum",
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/dexs/saddle-finance",
+        "methodology": {
+          "UserFees": "Users pay fees per swap.",
+          "Fees": "Users pay fees per swap.",
+          "Revenue": "Amount of swap fees shared to admin.",
+          "ProtocolRevenue": "Protocol gets 100% revenue share from swap fees.",
+          "HoldersRevenue": "Money going to governance token holders",
+          "SupplySideRevenue": "Swap fees distributed to LPs."
+        },
+        "slug": "saddle-finance",
+        "id": "202"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 0,
+        "total60dto30d": 0,
+        "total1y": 285380,
+        "annualized1y": 285380,
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": 4969858,
+        "average1y": "781.8630136986301",
+        "monthlyAverage1y": "23799.910136986302",
+        "defillamaId": "204",
+        "name": "Alchemix V2",
+        "displayName": "Alchemix V2",
+        "module": "alchemix",
+        "category": "Synthetics",
+        "logo": "https://icons.llamao.fi/icons/protocols/alchemix-v2",
+        "chains": [
+          "OP Mainnet",
+          "Ethereum",
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/alchemix.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Alchemix generates revenue from various lending and yield optimization activities across its protocol.",
+          "Revenue": "Protocol fee share from gross yield harvested.",
+          "ProtocolRevenue": "Protocol fee share from gross yield harvested.",
+          "SupplySideRevenue": "Net yield distributed to users/borrowers for self-repaying loans after protocol fees.",
+          "HoldersRevenue": "No revenue share to ALCX token holders."
+        },
+        "parentProtocol": "parent#alchemix",
+        "slug": "alchemix-v2",
+        "linkedProtocols": [
+          "Alchemix",
+          "Alchemix V2",
+          "Alchemix V3"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Assets Yields": "Alchemix generates revenue from various lending and yield optimization activities across its protocol."
+          },
+          "Revenue": {
+            "Yields To Protocol": "Share of protocol fee on all yields."
+          },
+          "SupplySideRevenue": {
+            "Yields To Self-Repay Loans": "Share of all yields left to borrowers for self-repaying loans."
+          },
+          "ProtocolRevenue": {
+            "Yields To Protocol": "Share of protocol fee on all yields."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "204"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 3798,
+        "totalLastFullDay": 0,
+        "total7d": 7610,
+        "total14dto7d": "525.46",
+        "total30d": "10520.84",
+        "total60dto30d": "3157.75",
+        "total1y": "77725.42999999996",
+        "annualized1y": "77725.42999999996",
+        "total7DaysAgo": "92.34",
+        "total30DaysAgo": 0,
+        "totalAllTime": "244815.42999999996",
+        "average1y": "212.94638356164373",
+        "monthlyAverage1y": "6482.087915616436",
+        "change_1d": -100,
+        "change_7d": -100,
+        "change_7dover7d": "1348.25",
+        "change_30dover30d": "233.18",
+        "defillamaId": "212",
+        "name": "Venus Core Pool",
+        "displayName": "Venus Core Pool",
+        "module": "venus-finance",
+        "category": "Lending",
+        "logo": "https://icons.llamao.fi/icons/protocols/venus-core-pool",
+        "chains": [
+          "BSC",
+          "Ethereum",
+          "opBNB",
+          "Arbitrum",
+          "ZKsync Era",
+          "Base",
+          "OP Mainnet",
+          "Unichain"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/venus-finance.ts",
+        "methodology": {
+          "UserFees": "Interest paid by borrowers",
+          "Fees": "Total interest paid by borrowers and liquidation income received by ProtocolShareReserve.",
+          "Revenue": "Protocol and holders share of borrow interest, plus liquidation income received by ProtocolShareReserve.",
+          "ProtocolRevenue": "60% of borrow interest revenue, plus the Treasury and Risk Fund shares of ProtocolShareReserve liquidation income.",
+          "SupplySideRevenue": "Interest paid to lenders in liquidity pools.",
+          "HoldersRevenue": "40% of borrow interest revenue, plus the XVS Vault rewards share of ProtocolShareReserve liquidation income."
+        },
+        "parentProtocol": "parent#venus-finance",
+        "slug": "venus-core-pool",
+        "linkedProtocols": [
+          "Venus",
+          "Venus Core Pool",
+          "Venus Flux"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Borrow Interest": "Total interest paid by borrowers.",
+            "Liquidation Fees": "Liquidation income tracked from ProtocolShareReserve AssetsReservesUpdated events."
+          },
+          "Revenue": {
+            "Borrow Interest": "Share of borrow interest to Venus protocol and XVS holders.",
+            "Liquidation Fees": "Liquidation income tracked from ProtocolShareReserve AssetsReservesUpdated events."
+          },
+          "ProtocolRevenue": {
+            "Borrow Interest": "60% of borrow interest revenue.",
+            "Liquidation Fees": "80% Treasury and Risk Fund shares of ProtocolShareReserve liquidation income."
+          },
+          "HoldersRevenue": {
+            "Borrow Interest": "40% of borrow interest revenue.",
+            "Liquidation Fees": "20% XVS Vault rewards share of ProtocolShareReserve liquidation income."
+          },
+          "SupplySideRevenue": {
+            "Borrow Interest": "Borrow interest distributed to suppliers and lenders."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "212"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 274,
+        "totalLastFullDay": 0,
+        "total7d": "1546.26",
+        "total14dto7d": 307,
+        "total30d": "2512.28",
+        "total60dto30d": 7237,
+        "total1y": "228476.77",
+        "annualized1y": "228476.77",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": "404742.77",
+        "average1y": "625.9637534246575",
+        "monthlyAverage1y": "19054.336654246574",
+        "change_1d": -100,
+        "change_7dover7d": "403.67",
+        "change_30dover30d": "-65.29",
+        "defillamaId": "220",
+        "name": "Vesper V1",
+        "displayName": "Vesper V1",
+        "module": "vesper",
+        "category": "Yield Aggregator",
+        "logo": "https://icons.llamao.fi/icons/protocols/vesper-v1",
+        "chains": [
+          "Ethereum",
+          "Base",
+          "OP Mainnet"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/vesper",
+        "methodology": {
+          "Fees": "Tracks vaTokens minted to Vesper's Fee Recipient address.",
+          "Revenue": "vaTokens minted are protocol revenue.",
+          "HoldersRevenue": "Tracks VSP distributed to esVSP lockers."
+        },
+        "parentProtocol": "parent#vesper",
+        "slug": "vesper-v1",
+        "linkedProtocols": [
+          "Vesper",
+          "Vesper V1",
+          "Vesper V2"
+        ],
+        "id": "220"
+      },
+      {
+        "total24h": 198,
+        "total48hto24h": 624,
+        "totalLastFullDay": 198,
+        "total7d": "1934.01",
+        "total14dto7d": "2527.68",
+        "total30d": "8690.58",
+        "total60dto30d": 4853,
+        "total1y": "123049.58",
+        "annualized1y": "123049.58",
+        "total7DaysAgo": "85.39",
+        "total30DaysAgo": 123,
+        "totalAllTime": "18171261.580000002",
+        "average1y": "337.12213698630137",
+        "monthlyAverage1y": "10261.997849863013",
+        "change_1d": "-68.27",
+        "change_7d": "131.88",
+        "change_1m": "60.98",
+        "change_7dover7d": "-23.49",
+        "change_30dover30d": "79.08",
+        "defillamaId": "221",
+        "name": "Defi Swap",
+        "displayName": "Defi Swap",
+        "module": "defi-swap",
+        "category": "Dexs",
+        "logo": "https://icons.llamao.fi/icons/protocols/defi-swap",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/factory/uniV2.ts",
+        "methodology": {
+          "UserFees": "Swap fees paid by users",
+          "Fees": "Users pay a 0.3% fee on every swap.",
+          "Revenue": "Percentage of swap fees going to treasury and/or token holders",
+          "ProtocolRevenue": "Percentage of swap fees going to treasury",
+          "HoldersRevenue": "Money going to governance token holders",
+          "SupplySideRevenue": "Liquidity providers revenue",
+          "Volume": "Swap volume from Crypto.com DeFi Swap pairs deployed by the DeFi Swap factory on Ethereum, skipping pairs whose estimated pooled value at the window block is under $200."
+        },
+        "slug": "defi-swap",
+        "breakdownMethodology": {
+          "Fees": {
+            "Token Swap Fees": "Users pay a 0.3% fee on every swap."
+          }
+        },
+        "id": "221"
+      },
+      {
+        "total24h": 39,
+        "total48hto24h": 96,
+        "totalLastFullDay": 39,
+        "total7d": 1977,
+        "total14dto7d": "885.7",
+        "total30d": "8965.79",
+        "total60dto30d": "5299.85",
+        "total1y": "118485.00999999998",
+        "annualized1y": "128711.39479166665",
+        "total7DaysAgo": 392,
+        "total30DaysAgo": 0,
+        "totalAllTime": "118485.00999999998",
+        "average1y": "352.6339583333333",
+        "monthlyAverage1y": "10734.177691666666",
+        "change_1d": "-59.38",
+        "change_7d": "-90.05",
+        "change_7dover7d": "123.21",
+        "change_30dover30d": "69.17",
+        "defillamaId": "225",
+        "name": "Enzyme Finance",
+        "displayName": "Enzyme Finance",
+        "module": "enzyme",
+        "category": "Onchain Capital Allocator",
+        "logo": "https://icons.llamao.fi/icons/protocols/enzyme-finance",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/enzyme",
+        "methodology": {
+          "Fees": "Includes all the fees recieved by fee recipient for index management",
+          "Revenue": "All the fees are revenue",
+          "ProtocolRevenue": "All the fees go to protocol treasury"
+        },
+        "slug": "enzyme-finance",
+        "breakdownMethodology": {
+          "Fees": {
+            "Management Fees": "Fees charged by vault managers for managing user assets in Enzyme vaults"
+          }
+        },
+        "id": "225"
+      },
+      {
+        "total24h": 3416,
+        "total48hto24h": 0,
+        "totalLastFullDay": 3416,
+        "total7d": 15369,
+        "total14dto7d": 16643,
+        "total30d": 72705,
+        "total60dto30d": 93665,
+        "total1y": "1053930.65",
+        "annualized1y": "1053930.65",
+        "total7DaysAgo": 504,
+        "total30DaysAgo": 19242,
+        "totalAllTime": "3174779.6300000004",
+        "average1y": "2887.481232876712",
+        "monthlyAverage1y": "87894.92872876712",
+        "change_7d": "577.78",
+        "change_1m": "-82.25",
+        "change_7dover7d": "-7.65",
+        "change_30dover30d": "-22.38",
+        "defillamaId": "249",
+        "name": "Stake DAO Yield",
+        "displayName": "Stake DAO Yield",
+        "module": "stakedao",
+        "category": "Yield",
+        "logo": "https://icons.llamao.fi/icons/protocols/stake-dao-yield",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/stakedao",
+        "methodology": {
+          "UserFees": "Pays management + performance fees",
+          "Fees": "Staking rewards earned by StakeDAO, veSDT holders, and liquidity incentives distributed through vote incentives.",
+          "Revenue": "Staking rewards earned by StakeDAO and veSDT holders plus liquidity incentives distributed through vote incentives.",
+          "ProtocolRevenue": "Staking rewards earned by StakeDAO treasury.",
+          "SupplySideRevenue": "Generated yield excluding protocol fees",
+          "HoldersRevenue": "Staking rewards earned by veSDT holders plus liquidity incentives distributed through vote incentives."
+        },
+        "parentProtocol": "parent#stake-dao",
+        "slug": "stake-dao-yield",
+        "linkedProtocols": [
+          "Stake DAO",
+          "Stake DAO Yield",
+          "Crossworlds (by Stake DAO)"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Staking Rewards": "Staking rewards sent to the StakeDAO treasury fee recipient and veSDT fee recipient.",
+            "Bribes Rewards": "Liquidity incentives sent to the StakeDAO liquidity fee recipient."
+          },
+          "Revenue": {
+            "Staking Rewards To Protocol": "Staking rewards sent to the StakeDAO treasury fee recipient.",
+            "Staking Rewards To Holders": "Staking rewards sent to the veSDT fee recipient.",
+            "Bribes Revenue": "Liquidity incentives distributed through vote incentives."
+          },
+          "ProtocolRevenue": {
+            "Staking Rewards To Protocol": "Staking rewards sent to the StakeDAO treasury fee recipient."
+          },
+          "HoldersRevenue": {
+            "Staking Rewards To Holders": "Staking rewards sent to the veSDT fee recipient.",
+            "Bribes Revenue": "Liquidity incentives distributed through vote incentives."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "249"
+      },
+      {
+        "total24h": 1347,
+        "total48hto24h": 1344,
+        "totalLastFullDay": 1347,
+        "total7d": 9436,
+        "total14dto7d": 9567,
+        "total30d": 40949,
+        "total60dto30d": 42217,
+        "total1y": 651893,
+        "annualized1y": 651893,
+        "total7DaysAgo": 1368,
+        "total30DaysAgo": 1392,
+        "totalAllTime": 777494,
+        "average1y": "1786.0082191780823",
+        "monthlyAverage1y": "54366.09019178083",
+        "change_1d": "0.22",
+        "change_7d": "-1.54",
+        "change_1m": "-3.23",
+        "change_7dover7d": "-1.37",
+        "change_30dover30d": -3,
+        "defillamaId": "251",
+        "name": "Parallel Protocol V2",
+        "displayName": "Parallel Protocol V2",
+        "module": "parallel-protocol-v2",
+        "category": "CDP",
+        "logo": "https://icons.llamao.fi/icons/protocols/parallel-protocol-v2",
+        "chains": [
+          "Ethereum",
+          "Polygon"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/parallel-protocol-v2.ts",
+        "methodology": {
+          "UserFees": "Interest paid to borrow",
+          "Fees": "Fees paid by PAR and paUSD borrowers in the Classic Vaults: the borrowing fee (interest), the 0.2% origination fee and the liquidation fee, all added to the vaults' debt. Measured as the change in the income accrued by each VaultsCore (the debt above the PAR or paUSD the core minted, as VaultsCoreState.availableIncome() computes it, plus the interest accrued since each collateral type's last refresh), plus the income released by the FeeDistributor that day.",
+          "Revenue": "The fees without the Insurance Fund's 20%: the shares the FeeDistributor mints to the DAO Treasury and to the PRL stakers' payee, 80% of the fees. Revenue is protocol revenue plus holders revenue.",
+          "ProtocolRevenue": "The DAO Treasury's share of the fees, from the FeeDistributor's payees, without the 15% for PRL holders: 80% before that share began on 1 May 2025, 65% since. Under PGP-42, from 25 May to 1 October 2026, the Treasury received 80%, but 15% of the fees went on to PRL holders (buybacks, then September's staking rewards paid by hand), so 65% is counted here.",
+          "SupplySideRevenue": "20% of the fees, minted by the FeeDistributor to the Insurance Fund, which covers the vaults' bad debt.",
+          "HoldersRevenue": "The 15% of the fees for PRL holders since 1 May 2025, 0 before, measured at the fee source as that share of the day's fees. It is passed on to PRL stakers (sPRL1, sPRL2) through the RewardMerkleDistributor, and read from the FeeDistributor's payees. Under PGP-42, from 25 May to 31 August 2026, the DAO Treasury received that 15% to buy PRL back and burn it: a buyback funded by the fees, counted here at the fee source. September 2026, paid to PRL stakers by hand by the DAO Treasury on 1 October 2026, counts as staking rewards. The buybacks the DAO Treasury pays from its own holdings are not counted."
+        },
+        "parentProtocol": "parent#parallel-protocol",
+        "slug": "parallel-protocol-v2",
+        "linkedProtocols": [
+          "Parallel Protocol",
+          "Parallel Protocol V2",
+          "Parallel Protocol V3"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Borrowing Fees": "Every fee borrowers pay, all added to the vaults' debt: the interest compounded per second on each collateral type's debt, the 0.2% origination fee on new borrows and the liquidation fee (0 on every collateral today)."
+          },
+          "Revenue": {
+            "Borrowing Fees To Treasury": "The DAO Treasury's share of the fees, without the 15% for PRL holders: 80% before 1 May 2025, 65% since.",
+            "Borrowing Fees To PRL Holders": "15% of the fees since 1 May 2025: passed on to PRL stakers, or spent on PRL buybacks under PGP-42 (25 May to 31 August 2026)."
+          },
+          "ProtocolRevenue": {
+            "Borrowing Fees To Treasury": "The DAO Treasury's share of the fees, without the 15% for PRL holders: 80% before 1 May 2025, 65% since, including the PGP-42 period, when the Treasury received 80% and passed 15% on to PRL holders (buybacks, then September's staking rewards)."
+          },
+          "SupplySideRevenue": {
+            "Borrowing Fees To Insurance Fund": "20% of the fees, minted to the Insurance Fund, which covers the vaults' bad debt."
+          },
+          "HoldersRevenue": {
+            "Staking Rewards": "15% of the fees passed on to PRL stakers through the RewardMerkleDistributor, from 1 May 2025 to 24 May 2026 and since 1 October 2026, plus September 2026, which the DAO Treasury paid to them by hand on 1 October 2026.",
+            "Token Buy Back": "15% of the fees sent to the DAO Treasury under PGP-42, from 25 May to 31 August 2026, to buy PRL back and burn it. Counted at the fee source; the buybacks the Treasury pays from its own holdings are not counted."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "251"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 0,
+        "total1y": 0,
+        "annualized1y": null,
+        "total7DaysAgo": 0,
+        "totalAllTime": 0,
+        "defillamaId": "265",
+        "name": "Reflexer",
+        "displayName": "Reflexer",
+        "module": "reflexer",
+        "category": "CDP",
+        "logo": "https://icons.llamao.fi/icons/protocols/reflexer",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/reflexer.ts",
+        "methodology": {
+          "UserFees": "Positive stability fees and realized liquidation fees paid through Reflexer SAFEs/liquidations.",
+          "Fees": "Positive stability fees accrued by Reflexer SAFE debt, plus realized liquidation fees from collateral auctions.",
+          "Revenue": "Signed stability-fee accrual to TaxCollector receivers, plus realized liquidation fees from collateral auctions. Negative stability-fee adjustments reduce revenue but are not added to gross fees.",
+          "ProtocolRevenue": "Revenue net of FLX sent to staking rewards or burned through Reflexer mixed strategy surplus auctions.",
+          "HoldersRevenue": "FLX sent to staking rewards and burned through Reflexer mixed strategy surplus auctions."
+        },
+        "slug": "reflexer",
+        "breakdownMethodology": {
+          "Fees": {
+            "Stability Fees": "TaxCollector DistributeTax tax cuts multiplied by the SAFEEngine normalized debt for that collateral type.",
+            "Liquidation Fees": "Realized collateral-auction proceeds above the SAFE debt being covered."
+          },
+          "UserFees": {
+            "Stability Fees": "TaxCollector DistributeTax tax cuts multiplied by the SAFEEngine normalized debt for that collateral type.",
+            "Liquidation Fees": "Realized collateral-auction proceeds above the SAFE debt being covered."
+          },
+          "Revenue": {
+            "Stability Fees To Accounting Engine": "Signed TaxCollector stability-fee accrual to the AccountingEngine.",
+            "Stability Fees To Stability Fee Treasury": "Signed TaxCollector stability-fee accrual to the StabilityFeeTreasury.",
+            "Stability Fees To Protocol Receivers": "Signed TaxCollector stability-fee accrual to any other configured receiver.",
+            "Liquidation Fees To Accounting Engine": "Realized collateral-auction proceeds above the SAFE debt being covered."
+          },
+          "ProtocolRevenue": {
+            "Protocol Revenue Net Of Holder Allocations": "Revenue net of FLX sent to staking rewards or burned through Reflexer mixed strategy surplus auctions."
+          },
+          "HoldersRevenue": {
+            "Staking Rewards": "The half of settled surplus-auction FLX bids sent to the staking rewards dripper.",
+            "Token Buy Back": "The half of settled surplus-auction FLX bids burned by the auction house."
+          }
+        },
+        "id": "265"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 3974,
+        "totalLastFullDay": 0,
+        "total7d": 8931,
+        "total14dto7d": 9531,
+        "total30d": 38978,
+        "total60dto30d": "247139.75999999998",
+        "total1y": "379399.7299999999",
+        "annualized1y": "379399.7299999999",
+        "total7DaysAgo": 750,
+        "total30DaysAgo": 1597,
+        "totalAllTime": "85129772.73000003",
+        "average1y": "1039.451315068493",
+        "monthlyAverage1y": "31640.898030684926",
+        "change_1d": -100,
+        "change_7d": -100,
+        "change_1m": -100,
+        "change_7dover7d": "-6.3",
+        "change_30dover30d": "-84.23",
+        "defillamaId": "270",
+        "name": "Liquity V1",
+        "displayName": "Liquity V1",
+        "module": "liquity",
+        "category": "CDP",
+        "logo": "https://icons.llamao.fi/icons/protocols/liquity-v1",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/liquity.ts",
+        "methodology": {
+          "UserFees": "Interest paid to borrow",
+          "Fees": "Total one-time borrow fees, redemption fees paid by borrowers, liquidation gas compensations and liquidation profits.",
+          "Revenue": "Share of borrow and redemption fees distributed to the protocol and/or token holders.",
+          "ProtocolRevenue": "Share of borrow and redemption fees going to the protocol.",
+          "HoldersRevenue": "Share of borrow and redemption fees distributed to stability pool depositors and protocol token stakers.",
+          "SupplySideRevenue": "Liquidation gas compensations, and the profit on collateral seized in liquidations, which goes to stability pool depositors and to the borrowers any remainder is redistributed to."
+        },
+        "parentProtocol": "parent#liquity",
+        "slug": "liquity-v1",
+        "linkedProtocols": [
+          "Liquity",
+          "Liquity V1",
+          "Liquity V2"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Borrow Fees": "One-time borrow fees paid by borrowers.",
+            "Redemption Fees": "Redemption fees paid by borrowers.",
+            "Gas Compensation": "Gas compensations paid to liquidators when trigger liquidations.",
+            "Liquidation Profit": "Collateral seized from liquidated troves less the debt it cleared, priced on the day of the liquidation."
+          },
+          "Revenue": {
+            "Borrow Fees": "Share of one-time borrow fees paid by borrowers.",
+            "Redemption Fees": "Share of redemption fees paid by borrowers."
+          },
+          "HoldersRevenue": {
+            "Borrow Fees": "Share of one-time borrow fees paid by borrowers, distributed to stability pool depositors and protocol token stakers.",
+            "Redemption Fees": "Share of redemption fees paid by borrowers, distributed to stability pool depositors and protocol token stakers."
+          },
+          "ProtocolRevenue": {
+            "Borrow Fees": "Share of one-time borrow fees paid by borrowers, going to the protocol.",
+            "Redemption Fees": "Share of redemption fees paid by borrowers, going to the protocol."
+          },
+          "SupplySideRevenue": {
+            "Gas Compensation": "Gas compensations paid to liquidators when trigger liquidations.",
+            "Liquidation Profit": "Collateral seized from liquidated troves less the debt it cleared, going to stability pool depositors and to the borrowers any remainder is redistributed to."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "270"
+      },
+      {
+        "total24h": 17469,
+        "total48hto24h": 11532,
+        "totalLastFullDay": 17469,
+        "total7d": 113744,
+        "total14dto7d": 129873,
+        "total30d": 559444,
+        "total60dto30d": 698942,
+        "total1y": 9384397,
+        "annualized1y": 9384397,
+        "total7DaysAgo": 15793,
+        "total30DaysAgo": 19256,
+        "totalAllTime": 43433279,
+        "average1y": "25710.67671232877",
+        "monthlyAverage1y": "782632.9991232877",
+        "change_1d": "51.48",
+        "change_7d": "10.61",
+        "change_1m": "-9.28",
+        "change_7dover7d": "-12.42",
+        "change_30dover30d": "-19.96",
+        "defillamaId": "277",
+        "name": "StakeWise V3",
+        "displayName": "StakeWise V3",
+        "module": "stakewise",
+        "category": "Liquid Staking",
+        "logo": "https://icons.llamao.fi/icons/protocols/stakewise",
+        "chains": [
+          "Ethereum",
+          "Gnosis"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/stakewise.ts",
+        "methodology": {
+          "UserFees": "Percentage of rewards paid to protocol",
+          "Fees": "Total staking rewards collected from rETH2, osETH and osGNO vaults.",
+          "Revenue": "Protocol fee on staking rewards, taken as a configurable percentage set per deployment (currently ~5% on osETH/osGNO, ~10% on rETH2).",
+          "ProtocolRevenue": "Protocol fee on staking rewards, taken as a configurable percentage set per deployment (currently ~5% on osETH/osGNO, ~10% on rETH2).",
+          "SupplySideRevenue": "Staking rewards distributed to stakers after the protocol fee.",
+          "HoldersRevenue": "No revenue share to SWISE token holders."
+        },
+        "parentProtocol": "parent#stakewise",
+        "slug": "stakewise-v3",
+        "linkedProtocols": [
+          "StakeWise",
+          "StakeWise V3"
+        ],
+        "breakdownMethodology": {
+          "Fees": {
+            "Staking Rewards": "Staking rewards earned by rETH2, osETH and osGNO vault validators."
+          },
+          "Revenue": {
+            "Performance Fees": "Protocol fee deducted from staking rewards, as configured per deployment."
+          },
+          "ProtocolRevenue": {
+            "Performance Fees": "Protocol fee deducted from staking rewards, as configured per deployment."
+          },
+          "SupplySideRevenue": {
+            "Staking Rewards": "Staking rewards distributed to rETH2, osETH and osGNO holders after the protocol fee."
+          }
+        },
+        "hasLabelBreakdown": true,
+        "id": "277"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 2360,
+        "total14dto7d": 0,
+        "total30d": 5434,
+        "total60dto30d": 50386,
+        "total1y": 570455,
+        "annualized1y": "572022.184065934",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 1561,
+        "totalAllTime": 9209512,
+        "average1y": "1567.184065934066",
+        "monthlyAverage1y": "47705.08296703297",
+        "change_1m": -100,
+        "change_30dover30d": "-89.22",
+        "defillamaId": "278",
+        "name": "Ankr",
+        "displayName": "Ankr",
+        "module": "ankr-lst",
+        "category": "Liquid Staking",
+        "logo": "https://icons.llamao.fi/icons/protocols/ankr",
+        "chains": [
+          "Fantom",
+          "Ethereum",
+          "Avalanche",
+          "BSC",
+          "Flow"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/ankr-lst.ts",
+        "methodology": {
+          "UserFees": "Percentage of rewards paid to protocol",
+          "Fees": "Total staking rewards earned from Liquid Staking only (before protocol fee). Does not include RPC/API, flash loans, or other Ankr services.",
+          "Revenue": "Protocol fee collected by Ankr from Liquid Staking (10% on most chains, 15% on FTM, 5% on POL).",
+          "ProtocolRevenue": "All Liquid Staking fees go to Ankr protocol operations.",
+          "SupplySideRevenue": "Staking rewards distributed to liquid staking token holders after fees."
+        },
+        "slug": "ankr",
+        "breakdownMethodology": {
+          "Fees": {
+            "Staking Rewards": "Total staking rewards earned from Liquid Staking before protocol commission."
+          },
+          "Revenue": {
+            "Protocol Fees": "Commission taken by Ankr from staking rewards (10-15% depending on chain)."
+          },
+          "ProtocolRevenue": {
+            "Protocol Fees": "Commission taken by Ankr from staking rewards (10-15% depending on chain)."
+          },
+          "SupplySideRevenue": {
+            "Staking Rewards": "Net staking rewards distributed to liquid staking token holders after protocol commission."
+          }
+        },
+        "id": "278"
+      },
+      {
+        "total24h": null,
+        "total48hto24h": null,
+        "annualized1y": "147148.7774294671",
+        "totalAllTime": 128604,
+        "defillamaId": "281",
+        "name": "Ribbon",
+        "displayName": "Ribbon",
+        "module": "ribbon",
+        "category": "Options Vault",
+        "logo": "https://icons.llamao.fi/icons/protocols/ribbon-finance",
+        "chains": [
+          "Ethereum",
+          "Avalanche"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/907a33a21a905e24de53272e391f73b262898e8b/fees/ribbon",
+        "methodology": {
+          "Fees": "Trading fees paid by users."
+        },
+        "parentProtocol": "parent#ribbon-finance",
+        "slug": "ribbon",
+        "linkedProtocols": [
+          "Ribbon Finance",
+          "Ribbon"
+        ],
+        "id": "281"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": 0,
+        "total30d": 0,
+        "total60dto30d": 0,
+        "total1y": 394625,
+        "annualized1y": "464639.1129032258",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": 848508,
+        "average1y": "1272.983870967742",
+        "monthlyAverage1y": "38749.62903225807",
+        "defillamaId": "291",
+        "name": "Integral",
+        "displayName": "Integral",
+        "module": "integral",
+        "category": "Dexs",
+        "logo": "https://icons.llamao.fi/icons/protocols/integral",
+        "chains": [
+          "Ethereum",
+          "Arbitrum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/factory/uniV2.ts",
+        "methodology": {
+          "UserFees": "Swap fees paid by users",
+          "Fees": "Swap fees paid by users",
+          "Revenue": "Percentage of swap fees going to treasury and/or token holders",
+          "ProtocolRevenue": "Percentage of swap fees going to treasury",
+          "HoldersRevenue": "Money going to governance token holders",
+          "SupplySideRevenue": "Liquidity providers revenue"
+        },
+        "slug": "integral",
+        "id": "291"
+      },
+      {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": "0.05",
+        "total14dto7d": "0.03",
+        "total30d": "1.54",
+        "total60dto30d": "0.25999999999999995",
+        "total1y": "5.769999999999991",
+        "annualized1y": "5.769999999999991",
+        "total7DaysAgo": "0.01",
+        "total30DaysAgo": 0,
+        "totalAllTime": "56955.7700000001",
+        "average1y": "0.015808219178082165",
+        "monthlyAverage1y": "0.48120219178082113",
+        "change_7d": -100,
+        "change_7dover7d": "66.67",
+        "change_30dover30d": "492.31",
+        "defillamaId": "292",
+        "name": "Swapr V2",
+        "displayName": "Swapr V2",
+        "module": "swapr",
+        "category": "Dexs",
+        "logo": "https://icons.llamao.fi/icons/protocols/swapr-v2",
+        "chains": [
+          "Ethereum",
+          "Arbitrum",
+          "Gnosis"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/factory/uniV2.ts",
+        "methodology": {
+          "UserFees": "Swap fees paid by users.",
+          "Fees": "Swap fees paid by users.",
+          "Revenue": "10% swap fees collected by Swapr protocol.",
+          "ProtocolRevenue": "10% swap fees collected by Swapr protocol.",
+          "HoldersRevenue": "Money going to governance token holders",
+          "SupplySideRevenue": "90% swap fees distributed to LPs."
+        },
+        "parentProtocol": "parent#swapr",
+        "slug": "swapr-v2",
+        "linkedProtocols": [
+          "Swapr",
+          "Swapr V2",
+          "Swapr V3"
+        ],
+        "hasLabelBreakdown": true,
+        "id": "292"
+      },
+      {
+        "total24h": 11195,
+        "total48hto24h": 30813,
+        "totalLastFullDay": 11195,
+        "total7d": 150128,
+        "total14dto7d": 324831,
+        "total30d": 1227955,
+        "total60dto30d": 2079207,
+        "total1y": 26668573,
+        "annualized1y": 26668573,
+        "total7DaysAgo": 21890,
+        "total30DaysAgo": 12744,
+        "totalAllTime": 1059047332,
+        "average1y": "73064.58356164384",
+        "monthlyAverage1y": "2224085.9236164386",
+        "change_1d": "-63.67",
+        "change_7d": "-48.86",
+        "change_1m": "-12.15",
+        "change_7dover7d": "-53.78",
+        "change_30dover30d": "-40.94",
+        "defillamaId": "319",
+        "name": "Convex Finance",
+        "displayName": "Convex Finance",
+        "module": "convex",
+        "category": "Yield",
+        "logo": "https://icons.llamao.fi/icons/protocols/convex-finance",
+        "chains": [
+          "Ethereum"
+        ],
+        "protocolType": "protocol",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/convex.ts",
+        "methodology": {
+          "UserFees": "No user fees",
+          "Fees": "All CRV and FXS harvested through Convex: the protocol's own fee take (cvxCRV/cvxFXS stakers and CVX lockers) plus LP rewards, harvest incentives and treasury fees, plus reUSD locker revenue and Votium bribes.",
+          "Revenue": "Sum of protocol revenue and holders' revenue",
+          "ProtocolRevenue": "CRV platform fees (since 2023-01-09) and reUSD revenue directed to Convex treasury",
+          "SupplySideRevenue": "CRV rewards to pool stakers and incentives paid to harvest callers",
+          "HoldersRevenue": "CRV/CVX/FXS flowing to CVX lockers and cvxCRV/cvxFXS stakers, the CRV platform fee sent to vlCVX lockers before 2023-01-09, plus Votium bribes"
+        },
+        "slug": "convex-finance",
+        "breakdownMethodology": {
+          "Fees": {
+            "CRV Revenue": "CRV harvested through Convex: the fee take flowing to cvxCRV stakers (lockIncentive) and CVX lockers (stakerIncentive), plus LP rewards, harvest incentives and treasury fees",
+            "CVX Revenue": "CVX emissions flowing to cvxCRV stakers",
+            "FXS Revenue": "FXS flowing to cvxFXS stakers, CVX lockers and LP providers via Convex's Frax-side fee contracts",
+            "Others Revenue": "reUSD locker revenue",
+            "Bribes Rewards": "Votium bribes"
+          },
+          "Revenue": {
+            "CRV Treasury Fees": "CRV platform fees transferred to the treasury during harvests (since 2023-01-09)",
+            "CRV Platform Fees To vlCVX": "CRV platform fees sent to vlCVX staking proxies during harvests (2021-09-02 to 2023-01-09)",
+            "CRV Revenue": "CRV to cvxCRV stakers and CVX lockers",
+            "CVX Revenue": "CVX emissions to cvxCRV stakers",
+            "FXS Revenue": "FXS distributed to cvxFXS stakers and CVX lockers",
+            "Others Revenue": "reUSD revenue",
+            "Bribes Revenue": "Votium bribes"
+          },
+          "HoldersRevenue": {
+            "CRV Revenue": "CRV directed to cvxCRV stakers and CVX lockers",
+            "CRV Platform Fees To vlCVX": "CRV platform fees sent to vlCVX staking proxies during harvests (2021-09-02 to 2023-01-09)",
+            "CVX Revenue": "CVX emissions to cvxCRV stakers",
+            "FXS Revenue": "FXS directed to cvxFXS stakers and CVX lockers",
+            "Bribes Revenue": "Votium bribes"
+          },
+          "SupplySideRevenue": {
+            "Harvest Incentives": "CRV paid to callers who harvest pool rewards",
+            "CRV Revenue": "CRV rewards to LP stakers via Convex pool reward contracts",
+            "FXS Revenue": "FXS rewards to LP providers via Convex's Frax gauge integration"
+          },
+          "ProtocolRevenue": {
+            "CRV Treasury Fees": "CRV platform fees transferred to the treasury during harvests (since 2023-01-09)",
+            "Others Revenue": "reUSD yield retained by the treasury"
+          }
+        },
+        "id": "319"
+      }
+    ]
+  },
+  "provenance": {
+    "provider": "defillama",
+    "endpoint": "GET /overview/fees/Ethereum",
+    "fetched_at": "2026-12-07T01:08:52.492832Z",
+    "explorer_url": null
+  },
+  "request": {
+    "path": "/overview/fees/Ethereum",
+    "params": {
+      "dataType": "dailyFees",
+      "excludeTotalDataChart": false
+    }
+  },
+  "capture_note": "Excerpt of actual response; lists trimmed for offline normalization; never an HTTP simulation."
+}

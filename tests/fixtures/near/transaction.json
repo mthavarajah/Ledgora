@@ -1,0 +1,79 @@
+{
+  "request": {
+    "operation": "transaction",
+    "address": null,
+    "tx_hash": "e5AK4rw4c9ZnEAZy3zro6SnpZqz47k4nKpfAdctNEXG"
+  },
+  "provenance": {
+    "provider": "nearblocks",
+    "endpoint": "GET /v3/txns/e5AK4rw4c9ZnEAZy3zro6SnpZqz47k4nKpfAdctNEXG",
+    "fetched_at": "2026-12-06T23:11:53.680884Z",
+    "explorer_url": "https://nearblocks.io/txns/e5AK4rw4c9ZnEAZy3zro6SnpZqz47k4nKpfAdctNEXG"
+  },
+  "data": {
+    "data": {
+      "actions": [
+        {
+          "action": "FUNCTION_CALL",
+          "method": "execute_intents",
+          "args": {
+            "gas": 300000000000000,
+            "deposit": "0",
+            "args_json": {
+              "signed": [
+                {
+                  "payload": {
+                    "nonce": "Vij2xgAlKBKzABym8xrN7hjsMDGD4nthP5rb3FUOTGs=",
+                    "message": "{\\\\\\\"deadline\\\\\\\":\\\\\\\"2026-12-06T23:13:37.008Z\\\\\\\",\\\\\\\"intents\\\\\\\":[{\\\\\\\"intent\\\\\\\":\\\\\\\"transfer\\\\\\\",\\\\\\\"receiver_id\\\\\\\":\\\\\\\"f5ef8b59748c664c5fd993407e0df75de58d9c5849e3ff2b39123e8a0ab3e375\\\\\\\",\\\\\\\"tokens\\\\\\\":{\\\\\\\"nep141:wrap.near\\\\\\\":\\\\\\\"3448275862179308109824\\\\\\\"}}],\\\\\\\"signer_id\\\\\\\":\\\\\\\"824ffeb7b8a5c11a96845503894731aa87bad638c186f91e8f730a0552e7d4c4\\\\\\\"}",
+                    "recipient": "intents.near"
+                  },
+                  "standard": "nep413",
+                  "signature": "ed25519:22fVBUpmFJWqDRsSnfkTNk3V51XqLvS1yhmRfxudJzW3fxbBPGaEnLDUHGoWooBp2qBXPotu47VTtstWdMPFCQZm",
+                  "public_key": "ed25519:9mgkRaK72eV8N9pyf7UddCEbm5Hzj3wE1UbzUKV9dmkw"
+                },
+                {
+                  "payload": {
+                    "nonce": "Vij2xgAlKBKzAGU/530D+Bht0p6vKJIazhOn53+TJmU=",
+                    "message": "{\\\\\\\"deadline\\\\\\\":\\\\\\\"2027-01-05T23:31:30.420Z\\\\\\\",\\\\\\\"intents\\\\\\\":[{\\\\\\\"deposit_for_account_id\\\\\\\":\\\\\\\"aa65cb94a5d2c1f8c101975422418d501fc102a39cf3fe10fae36ba9e2f41571\\\\\\\",\\\\\\\"amount\\\\\\\":\\\\\\\"3448275862179308109824\\\\\\\",\\\\\\\"contract_id\\\\\\\":\\\\\\\"omni.bridge.near\\\\\\\",\\\\\\\"intent\\\\\\\":\\\\\\\"storage_deposit\\\\\\\"},{\\\\\\\"intent\\\\\\\":\\\\\\\"ft_withdraw\\\\\\\",\\\\\\\"token\\\\\\\":\\\\\\\"sol.omft.near\\\\\\\",\\\\\\\"receiver_id\\\\\\\":\\\\\\\"omni.bridge.near\\\\\\\",\\\\\\\"amount\\\\\\\":\\\\\\\"4099835984\\\\\\\",\\\\\\\"msg\\\\\\\":\\\\\\\"{\\\\\\\\\\\\\\\"recipient\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"sol:F12XhyUCzMaPSf6WJQxbpBeCafXBMSZhYxr9TSZKTnse\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"fee\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"0\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"native_token_fee\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"3448275862179308109824\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"external_id\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"d45b3c58-c8d0-46aa-bc31-55639120c075\\\\\\\\\\\\\\\"}\\\\\\\",\\\\\\\"min_gas\\\\\\\":\\\\\\\"37400000000000\\\\\\\"},{\\\\\\\"intent\\\\\\\":\\\\\\\"transfer\\\\\\\",\\\\\\\"receiver_id\\\\\\\":\\\\\\\"609214950ce11a0c38e0d562c8575285fc29770a86cd16259831ab009b1392c6\\\\\\\",\\\\\\\"tokens\\\\\\\":{\\\\\\\"nep141:sol.omft.near\\\\\\\":\\\\\\\"164016\\\\\\\"}}],\\\\\\\"signer_id\\\\\\\":\\\\\\\"f5ef8b59748c664c5fd993407e0df75de58d9c5849e3ff2b39123e8a0ab3e375\\\\\\\"}",
+                    "recipient": "intents.near"
+                  },
+                  "standard": "nep413",
+                  "signature": "ed25519:5uLT2MEyMzrikatc6tN9MfS75rZWGf3wUWAayuMcyyDAzKs6q8DjBE9u9mdWcdJSBnuTFSZcHPjTvpup9b14cRxB",
+                  "public_key": "ed25519:HZ2jvwwsFku1zphShB8P9eH4Kiw9AHmkFeSdr1ramXF2"
+                }
+              ]
+            },
+            "args_base64": null,
+            "method_name": "execute_intents"
+          },
+          "rlp_hash": null
+        }
+      ],
+      "actions_agg": {
+        "deposit": "0",
+        "gas_attached": "300000000000000"
+      },
+      "block": {
+        "block_hash": "5BMuMWSiRR6qGQr2YJYMEDRj32J7P6c1otnqwUVeHT4A",
+        "block_height": "227880815",
+        "block_timestamp": "1796598697806880560"
+      },
+      "block_timestamp": "1796598697806880560",
+      "index_in_chunk": 0,
+      "outcomes": {
+        "status": true,
+        "status_key": "SUCCESS_VALUE"
+      },
+      "outcomes_agg": {
+        "gas_used": "31979514721813",
+        "transaction_fee": "2974768909681300000000"
+      },
+      "receipt_conversion_gas_burnt": "312178090428",
+      "receipt_conversion_tokens_burnt": "31217809042800000000",
+      "receiver_account_id": "intents.near",
+      "shard_id": 7,
+      "signer_account_id": "intents.near",
+      "transaction_hash": "e5AK4rw4c9ZnEAZy3zro6SnpZqz47k4nKpfAdctNEXG"
+    }
+  }
+}

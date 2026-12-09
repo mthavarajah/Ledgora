@@ -1,0 +1,80 @@
+{
+  "request": {
+    "operation": "txfts",
+    "address": null,
+    "tx_hash": "e5AK4rw4c9ZnEAZy3zro6SnpZqz47k4nKpfAdctNEXG"
+  },
+  "provenance": {
+    "provider": "nearblocks",
+    "endpoint": "GET /v3/txns/e5AK4rw4c9ZnEAZy3zro6SnpZqz47k4nKpfAdctNEXG/fts",
+    "fetched_at": "2026-12-06T23:12:13.622196Z",
+    "explorer_url": "https://nearblocks.io/txns/e5AK4rw4c9ZnEAZy3zro6SnpZqz47k4nKpfAdctNEXG"
+  },
+  "data": {
+    "data": [
+      {
+        "affected_account_id": "intents.near",
+        "block_timestamp": "1796598698362057354",
+        "cause": "TRANSFER",
+        "contract_account_id": "sol.omft.near",
+        "delta_amount": "-4099835984",
+        "event_index": 0,
+        "event_type": 1,
+        "involved_account_id": "omni.bridge.near",
+        "meta": {
+          "contract": "sol.omft.near",
+          "decimals": 9,
+          "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciICB2aWV3Qm94PSIwIDAgNjQgNjQiIHdpZHRoPSI5NnB4IiBoZWlnaHQ9Ijk2cHgiIGJhc2VQcm9maWxlPSJiYXNpYyI+PGxpbmVhckdyYWRpZW50IGlkPSIyeHlQOElUdncyQXlOOUo2MmRVQWJhIiB4MT0iMzIiIHgyPSIzMiIgeTE9IjE3LjkzNiIgeTI9IjQzLjA2OCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzZkYzdmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2U2YWJmZiIvPjwvbGluZWFyR3JhZGllbnQ+PHBhdGggZmlsbD0idXJsKCMyeHlQOElUdncyQXlOOUo2MmRVQWJhKSIgZD0iTTQxLjgwNiwyNUgxNy4wMzJsNS4xNjEtNmgyNC43NzRMNDEuODA2LDI1eiBNMTcuMDMyLDQ1aDI0Ljc3NGw1LjE2MS02SDIyLjE5NEwxNy4wMzIsNDV6IE0xNy4wMzIsMjlsNS4xNjEsNmgyNC43NzRsLTUuMTYxLTZIMTcuMDMyeiIvPjxsaW5lYXJHcmFkaWVudCBpZD0iMnh5UDhJVHZ3MkF5TjlKNjJkVUFiYiIgeDE9IjMyIiB4Mj0iMzIiIHkxPSI4LjU1MyIgeTI9IjU1LjMzMSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzFhNmRmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2M4MjJmZiIvPjwvbGluZWFyR3JhZGllbnQ+PHBhdGggZmlsbD0idXJsKCMyeHlQOElUdncyQXlOOUo2MmRVQWJiKSIgZD0iTTMyLDU4QzE3LjY2Myw1OCw2LDQ2LjMzNyw2LDMyCUM2LDE3LjY2NCwxNy42NjMsNiwzMiw2czI2LDExLjY2NCwyNiwyNkM1OCw0Ni4zMzcsNDYuMzM3LDU4LDMyLDU4eiBNMzIsOEMxOC43NjcsOCw4LDE4Ljc2Nyw4LDMyczEwLjc2NywyNCwyNCwyNHMyNC0xMC43NjcsMjQtMjQJUzQ1LjIzMyw4LDMyLDh6Ii8+PC9zdmc+",
+          "name": "Solana",
+          "price": "60.900000000000",
+          "reference": null,
+          "symbol": "SOL"
+        },
+        "receipt_id": "2P1q85YsRDR2suLTNPFrRciVaEvnBwZmHh7eZnS1NYgp",
+        "shard_id": 4
+      },
+      {
+        "affected_account_id": "omni.bridge.near",
+        "block_timestamp": "1796598698362057354",
+        "cause": "TRANSFER",
+        "contract_account_id": "sol.omft.near",
+        "delta_amount": "4099835984",
+        "event_index": 1,
+        "event_type": 1,
+        "involved_account_id": "intents.near",
+        "meta": {
+          "contract": "sol.omft.near",
+          "decimals": 9,
+          "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciICB2aWV3Qm94PSIwIDAgNjQgNjQiIHdpZHRoPSI5NnB4IiBoZWlnaHQ9Ijk2cHgiIGJhc2VQcm9maWxlPSJiYXNpYyI+PGxpbmVhckdyYWRpZW50IGlkPSIyeHlQOElUdncyQXlOOUo2MmRVQWJhIiB4MT0iMzIiIHgyPSIzMiIgeTE9IjE3LjkzNiIgeTI9IjQzLjA2OCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzZkYzdmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2U2YWJmZiIvPjwvbGluZWFyR3JhZGllbnQ+PHBhdGggZmlsbD0idXJsKCMyeHlQOElUdncyQXlOOUo2MmRVQWJhKSIgZD0iTTQxLjgwNiwyNUgxNy4wMzJsNS4xNjEtNmgyNC43NzRMNDEuODA2LDI1eiBNMTcuMDMyLDQ1aDI0Ljc3NGw1LjE2MS02SDIyLjE5NEwxNy4wMzIsNDV6IE0xNy4wMzIsMjlsNS4xNjEsNmgyNC43NzRsLTUuMTYxLTZIMTcuMDMyeiIvPjxsaW5lYXJHcmFkaWVudCBpZD0iMnh5UDhJVHZ3MkF5TjlKNjJkVUFiYiIgeDE9IjMyIiB4Mj0iMzIiIHkxPSI4LjU1MyIgeTI9IjU1LjMzMSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzFhNmRmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2M4MjJmZiIvPjwvbGluZWFyR3JhZGllbnQ+PHBhdGggZmlsbD0idXJsKCMyeHlQOElUdncyQXlOOUo2MmRVQWJiKSIgZD0iTTMyLDU4QzE3LjY2Myw1OCw2LDQ2LjMzNyw2LDMyCUM2LDE3LjY2NCwxNy42NjMsNiwzMiw2czI2LDExLjY2NCwyNiwyNkM1OCw0Ni4zMzcsNDYuMzM3LDU4LDMyLDU4eiBNMzIsOEMxOC43NjcsOCw4LDE4Ljc2Nyw4LDMyczEwLjc2NywyNCwyNCwyNHMyNC0xMC43NjcsMjQtMjQJUzQ1LjIzMyw4LDMyLDh6Ii8+PC9zdmc+",
+          "name": "Solana",
+          "price": "60.900000000000",
+          "reference": null,
+          "symbol": "SOL"
+        },
+        "receipt_id": "2P1q85YsRDR2suLTNPFrRciVaEvnBwZmHh7eZnS1NYgp",
+        "shard_id": 4
+      },
+      {
+        "affected_account_id": "intents.near",
+        "block_timestamp": "1796598698362057354",
+        "cause": "BURN",
+        "contract_account_id": "wrap.near",
+        "delta_amount": "-3448275862179308109824",
+        "event_index": 0,
+        "event_type": 2,
+        "involved_account_id": null,
+        "meta": {
+          "contract": "wrap.near",
+          "decimals": 24,
+          "icon": null,
+          "name": "Wrapped NEAR fungible token",
+          "price": "2.900000000000",
+          "reference": null,
+          "symbol": "wNEAR"
+        },
+        "receipt_id": "BEQF3tMboT1MJaRJY2gHEnr8uSRfdADsBwUEeUNcDFQk",
+        "shard_id": 13
+      }
+    ]
+  }
+}

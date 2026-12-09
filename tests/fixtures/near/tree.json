@@ -1,0 +1,749 @@
+{
+  "request": {
+    "operation": "tree",
+    "address": null,
+    "tx_hash": "e5AK4rw4c9ZnEAZy3zro6SnpZqz47k4nKpfAdctNEXG"
+  },
+  "provenance": {
+    "provider": "nearblocks",
+    "endpoint": "GET /v3/txns/e5AK4rw4c9ZnEAZy3zro6SnpZqz47k4nKpfAdctNEXG/receipts",
+    "fetched_at": "2026-12-06T23:12:03.745042Z",
+    "explorer_url": "https://nearblocks.io/txns/e5AK4rw4c9ZnEAZy3zro6SnpZqz47k4nKpfAdctNEXG"
+  },
+  "data": {
+    "data": {
+      "actions": [
+        {
+          "action": "FUNCTION_CALL",
+          "args": {
+            "gas": 300000000000000,
+            "deposit": "0",
+            "args_json": {
+              "signed": [
+                {
+                  "payload": {
+                    "nonce": "Vij2xgAlKBKzABym8xrN7hjsMDGD4nthP5rb3FUOTGs=",
+                    "message": "{\\\\\\\"deadline\\\\\\\":\\\\\\\"2026-12-06T23:13:37.008Z\\\\\\\",\\\\\\\"intents\\\\\\\":[{\\\\\\\"intent\\\\\\\":\\\\\\\"transfer\\\\\\\",\\\\\\\"receiver_id\\\\\\\":\\\\\\\"f5ef8b59748c664c5fd993407e0df75de58d9c5849e3ff2b39123e8a0ab3e375\\\\\\\",\\\\\\\"tokens\\\\\\\":{\\\\\\\"nep141:wrap.near\\\\\\\":\\\\\\\"3448275862179308109824\\\\\\\"}}],\\\\\\\"signer_id\\\\\\\":\\\\\\\"824ffeb7b8a5c11a96845503894731aa87bad638c186f91e8f730a0552e7d4c4\\\\\\\"}",
+                    "recipient": "intents.near"
+                  },
+                  "standard": "nep413",
+                  "signature": "ed25519:22fVBUpmFJWqDRsSnfkTNk3V51XqLvS1yhmRfxudJzW3fxbBPGaEnLDUHGoWooBp2qBXPotu47VTtstWdMPFCQZm",
+                  "public_key": "ed25519:9mgkRaK72eV8N9pyf7UddCEbm5Hzj3wE1UbzUKV9dmkw"
+                },
+                {
+                  "payload": {
+                    "nonce": "Vij2xgAlKBKzAGU/530D+Bht0p6vKJIazhOn53+TJmU=",
+                    "message": "{\\\\\\\"deadline\\\\\\\":\\\\\\\"2027-01-05T23:31:30.420Z\\\\\\\",\\\\\\\"intents\\\\\\\":[{\\\\\\\"deposit_for_account_id\\\\\\\":\\\\\\\"aa65cb94a5d2c1f8c101975422418d501fc102a39cf3fe10fae36ba9e2f41571\\\\\\\",\\\\\\\"amount\\\\\\\":\\\\\\\"3448275862179308109824\\\\\\\",\\\\\\\"contract_id\\\\\\\":\\\\\\\"omni.bridge.near\\\\\\\",\\\\\\\"intent\\\\\\\":\\\\\\\"storage_deposit\\\\\\\"},{\\\\\\\"intent\\\\\\\":\\\\\\\"ft_withdraw\\\\\\\",\\\\\\\"token\\\\\\\":\\\\\\\"sol.omft.near\\\\\\\",\\\\\\\"receiver_id\\\\\\\":\\\\\\\"omni.bridge.near\\\\\\\",\\\\\\\"amount\\\\\\\":\\\\\\\"4099835984\\\\\\\",\\\\\\\"msg\\\\\\\":\\\\\\\"{\\\\\\\\\\\\\\\"recipient\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"sol:F12XhyUCzMaPSf6WJQxbpBeCafXBMSZhYxr9TSZKTnse\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"fee\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"0\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"native_token_fee\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"3448275862179308109824\\\\\\\\\\\\\\\",\\\\\\\\\\\\\\\"external_id\\\\\\\\\\\\\\\":\\\\\\\\\\\\\\\"d45b3c58-c8d0-46aa-bc31-55639120c075\\\\\\\\\\\\\\\"}\\\\\\\",\\\\\\\"min_gas\\\\\\\":\\\\\\\"37400000000000\\\\\\\"},{\\\\\\\"intent\\\\\\\":\\\\\\\"transfer\\\\\\\",\\\\\\\"receiver_id\\\\\\\":\\\\\\\"609214950ce11a0c38e0d562c8575285fc29770a86cd16259831ab009b1392c6\\\\\\\",\\\\\\\"tokens\\\\\\\":{\\\\\\\"nep141:sol.omft.near\\\\\\\":\\\\\\\"164016\\\\\\\"}}],\\\\\\\"signer_id\\\\\\\":\\\\\\\"f5ef8b59748c664c5fd993407e0df75de58d9c5849e3ff2b39123e8a0ab3e375\\\\\\\"}",
+                    "recipient": "intents.near"
+                  },
+                  "standard": "nep413",
+                  "signature": "ed25519:5uLT2MEyMzrikatc6tN9MfS75rZWGf3wUWAayuMcyyDAzKs6q8DjBE9u9mdWcdJSBnuTFSZcHPjTvpup9b14cRxB",
+                  "public_key": "ed25519:HZ2jvwwsFku1zphShB8P9eH4Kiw9AHmkFeSdr1ramXF2"
+                }
+              ]
+            },
+            "args_base64": null,
+            "method_name": "execute_intents"
+          },
+          "method": "execute_intents",
+          "rlp_hash": null
+        }
+      ],
+      "block": {
+        "block_hash": "5BMuMWSiRR6qGQr2YJYMEDRj32J7P6c1otnqwUVeHT4A",
+        "block_height": "227880815",
+        "block_timestamp": "1796598697806880560"
+      },
+      "outcome": {
+        "executor_account_id": "intents.near",
+        "gas_burnt": "10400586633549",
+        "logs": [
+          "EVENT_JSON:{\"standard\":\"dip4\",\"version\":\"0.4.3\",\"event\":\"transfer\",\"data\":[{\"intent_hash\":\"6tTV373mFroosyJFb7Y9tpAQKhZucFHA29oErbJWtfY\",\"account_id\":\"824ffeb7b8a5c11a96845503894731aa87bad638c186f91e8f730a0552e7d4c4\",\"receiver_id\":\"f5ef8b59748c664c5fd993407e0df75de58d9c5849e3ff2b39123e8a0ab3e375\",\"tokens\":{\"nep141:wrap.near\":\"3448275862179308109824\"}}]}",
+          "EVENT_JSON:{\"standard\":\"dip4\",\"version\":\"0.4.3\",\"event\":\"storage_deposit\",\"data\":[{\"intent_hash\":\"7pShj9SDzJsD3KHufWRAqch3FNDdmscyeGP7nqkTfhu\",\"account_id\":\"f5ef8b59748c664c5fd993407e0df75de58d9c5849e3ff2b39123e8a0ab3e375\",\"contract_id\":\"omni.bridge.near\",\"deposit_for_account_id\":\"aa65cb94a5d2c1f8c101975422418d501fc102a39cf3fe10fae36ba9e2f41571\",\"amount\":\"3448275862179308109824\"}]}",
+          "EVENT_JSON:{\"standard\":\"dip4\",\"version\":\"0.4.3\",\"event\":\"ft_withdraw\",\"data\":[{\"intent_hash\":\"7pShj9SDzJsD3KHufWRAqch3FNDdmscyeGP7nqkTfhu\",\"account_id\":\"f5ef8b59748c664c5fd993407e0df75de58d9c5849e3ff2b39123e8a0ab3e375\",\"token\":\"sol.omft.near\",\"receiver_id\":\"omni.bridge.near\",\"amount\":\"4099835984\",\"msg\":\"{\\\"recipient\\\":\\\"sol:F12XhyUCzMaPSf6WJQxbpBeCafXBMSZhYxr9TSZKTnse\\\",\\\"fee\\\":\\\"0\\\",\\\"native_token_fee\\\":\\\"3448275862179308109824\\\",\\\"external_id\\\":\\\"d45b3c58-c8d0-46aa-bc31-55639120c075\\\"}\",\"min_gas\":\"37400000000000\"}]}",
+          "EVENT_JSON:{\"standard\":\"dip4\",\"version\":\"0.4.3\",\"event\":\"transfer\",\"data\":[{\"intent_hash\":\"7pShj9SDzJsD3KHufWRAqch3FNDdmscyeGP7nqkTfhu\",\"account_id\":\"f5ef8b59748c664c5fd993407e0df75de58d9c5849e3ff2b39123e8a0ab3e375\",\"receiver_id\":\"609214950ce11a0c38e0d562c8575285fc29770a86cd16259831ab009b1392c6\",\"tokens\":{\"nep141:sol.omft.near\":\"164016\"}}]}",
+          "EVENT_JSON:{\"standard\":\"dip4\",\"version\":\"0.4.3\",\"event\":\"intents_executed\",\"data\":[{\"intent_hash\":\"6tTV373mFroosyJFb7Y9tpAQKhZucFHA29oErbJWtfY\",\"account_id\":\"824ffeb7b8a5c11a96845503894731aa87bad638c186f91e8f730a0552e7d4c4\",\"nonce\":\"Vij2xgAlKBKzABym8xrN7hjsMDGD4nthP5rb3FUOTGs=\"},{\"intent_hash\":\"7pShj9SDzJsD3KHufWRAqch3FNDdmscyeGP7nqkTfhu\",\"account_id\":\"f5ef8b59748c664c5fd993407e0df75de58d9c5849e3ff2b39123e8a0ab3e375\",\"nonce\":\"Vij2xgAlKBKzAGU/530D+Bht0p6vKJIazhOn53+TJmU=\"}]}",
+          "EVENT_JSON:{\"standard\":\"nep245\",\"version\":\"1.0.0\",\"event\":\"mt_transfer\",\"data\":[{\"old_owner_id\":\"824ffeb7b8a5c11a96845503894731aa87bad638c186f91e8f730a0552e7d4c4\",\"new_owner_id\":\"f5ef8b59748c664c5fd993407e0df75de58d9c5849e3ff2b39123e8a0ab3e375\",\"token_ids\":[\"nep141:wrap.near\"],\"amounts\":[\"3448275862179308109824\"]},{\"old_owner_id\":\"f5ef8b59748c664c5fd993407e0df75de58d9c5849e3ff2b39123e8a0ab3e375\",\"new_owner_id\":\"609214950ce11a0c38e0d562c8575285fc29770a86cd16259831ab009b1392c6\",\"token_ids\":[\"nep141:sol.omft.near\"],\"amounts\":[\"164016\"]}]}",
+          "EVENT_JSON:{\"standard\":\"nep245\",\"version\":\"1.0.0\",\"event\":\"mt_burn\",\"data\":[{\"owner_id\":\"f5ef8b59748c664c5fd993407e0df75de58d9c5849e3ff2b39123e8a0ab3e375\",\"token_ids\":[\"nep141:wrap.near\"],\"amounts\":[\"3448275862179308109824\"],\"memo\":\"withdraw\"},{\"owner_id\":\"f5ef8b59748c664c5fd993407e0df75de58d9c5849e3ff2b39123e8a0ab3e375\",\"token_ids\":[\"nep141:sol.omft.near\"],\"amounts\":[\"4099835984\"],\"memo\":\"withdraw\"}]}"
+        ],
+        "result": "",
+        "status": true,
+        "status_key": "SUCCESS_VALUE",
+        "tokens_burnt": "1040058663354900000000"
+      },
+      "predecessor_account_id": "intents.near",
+      "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+      "receipt_id": "SuM2FnpJEwMpjV1axfKYhuAJgKqaCMVyskt343ozm9L",
+      "receipts": [
+        {
+          "actions": [
+            {
+              "action": "FUNCTION_CALL",
+              "args": {
+                "gas": 10000000000000,
+                "deposit": "1",
+                "args_json": {
+                  "amount": "3448275862179308109824"
+                },
+                "args_base64": null,
+                "method_name": "near_withdraw"
+              },
+              "method": "near_withdraw",
+              "rlp_hash": null
+            }
+          ],
+          "block": {
+            "block_hash": "5L1utqBTi8cGisGQVekukhEcts8iaEBZ27dsSdxPWsEQ",
+            "block_height": "227880816",
+            "block_timestamp": "1796598698362057354"
+          },
+          "outcome": {
+            "executor_account_id": "wrap.near",
+            "gas_burnt": "1825297923553",
+            "logs": [
+              "Withdraw 3448275862179308109824 NEAR from intents.near"
+            ],
+            "result": "DvKJGzaR14G3aKe1GfSMg2QEtpeBEG65SUi3FCwM3S1E",
+            "status": true,
+            "status_key": "SUCCESS_RECEIPT_ID",
+            "tokens_burnt": "182529792355300000000"
+          },
+          "predecessor_account_id": "intents.near",
+          "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+          "receipt_id": "BEQF3tMboT1MJaRJY2gHEnr8uSRfdADsBwUEeUNcDFQk",
+          "receipts": [
+            {
+              "actions": [
+                {
+                  "action": "TRANSFER",
+                  "args": {
+                    "deposit": "3448275862179308109825"
+                  },
+                  "method": null,
+                  "rlp_hash": null
+                }
+              ],
+              "block": {
+                "block_hash": "BdpWrrP2BNs4YfBJkLN6KnECe7T3GnVMDbfNbVyCtego",
+                "block_height": "227880817",
+                "block_timestamp": "1796598698840284598"
+              },
+              "outcome": {
+                "executor_account_id": "intents.near",
+                "gas_burnt": "223182562500",
+                "logs": [],
+                "result": "",
+                "status": true,
+                "status_key": "SUCCESS_VALUE",
+                "tokens_burnt": "22318256250000000000"
+              },
+              "predecessor_account_id": "wrap.near",
+              "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+              "receipt_id": "DvKJGzaR14G3aKe1GfSMg2QEtpeBEG65SUi3FCwM3S1E",
+              "receipts": [
+                {
+                  "actions": [
+                    {
+                      "action": "TRANSFER",
+                      "args": {
+                        "deposit": "200864306250000000000"
+                      },
+                      "method": null,
+                      "rlp_hash": null
+                    }
+                  ],
+                  "block": {
+                    "block_hash": "6jFg33gzgi7b5dUBRCZV8cMLxjju9WuqMTwSsi98vb1B",
+                    "block_height": "227880818",
+                    "block_timestamp": "1796598699427090364"
+                  },
+                  "outcome": {
+                    "executor_account_id": "intents.near",
+                    "gas_burnt": "223182562500",
+                    "logs": [],
+                    "result": "",
+                    "status": true,
+                    "status_key": "SUCCESS_VALUE",
+                    "tokens_burnt": "0"
+                  },
+                  "predecessor_account_id": "system",
+                  "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+                  "receipt_id": "GtZ7JNcVvqEpdMZv7WZUkB5zK3SG1hjzbBC6vtQJH53t",
+                  "receipts": [],
+                  "receiver_account_id": "intents.near"
+                }
+              ],
+              "receiver_account_id": "intents.near"
+            },
+            {
+              "actions": [
+                {
+                  "action": "TRANSFER",
+                  "args": {
+                    "deposit": "10482454469976700000000"
+                  },
+                  "method": null,
+                  "rlp_hash": null
+                }
+              ],
+              "block": {
+                "block_hash": "BdpWrrP2BNs4YfBJkLN6KnECe7T3GnVMDbfNbVyCtego",
+                "block_height": "227880817",
+                "block_timestamp": "1796598698840284598"
+              },
+              "outcome": {
+                "executor_account_id": "intents.near",
+                "gas_burnt": "223182562500",
+                "logs": [],
+                "result": "",
+                "status": true,
+                "status_key": "SUCCESS_VALUE",
+                "tokens_burnt": "0"
+              },
+              "predecessor_account_id": "system",
+              "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+              "receipt_id": "2AG67Y25RNao69faViHfLeoXorRaGyZDE6WFxvSLD1PU",
+              "receipts": [],
+              "receiver_account_id": "intents.near"
+            }
+          ],
+          "receiver_account_id": "wrap.near"
+        },
+        {
+          "actions": [
+            {
+              "action": "FUNCTION_CALL",
+              "args": {
+                "gas": 15000000000000,
+                "deposit": "0",
+                "args_json": {
+                  "storage_deposit": {
+                    "amount": "3448275862179308109824",
+                    "contract_id": "omni.bridge.near",
+                    "deposit_for_account_id": "aa65cb94a5d2c1f8c101975422418d501fc102a39cf3fe10fae36ba9e2f41571"
+                  }
+                },
+                "args_base64": null,
+                "method_name": "do_storage_deposit"
+              },
+              "method": "do_storage_deposit",
+              "rlp_hash": null
+            }
+          ],
+          "block": {
+            "block_hash": "6jFg33gzgi7b5dUBRCZV8cMLxjju9WuqMTwSsi98vb1B",
+            "block_height": "227880818",
+            "block_timestamp": "1796598699427090364"
+          },
+          "outcome": {
+            "executor_account_id": "intents.near",
+            "gas_burnt": "2693886137127",
+            "logs": [],
+            "result": "HjE5oJoSkmxtBXdKEWPhpgVEPt4vuWm3kygdqLXM8XYD",
+            "status": true,
+            "status_key": "SUCCESS_RECEIPT_ID",
+            "tokens_burnt": "269388613712700000000"
+          },
+          "predecessor_account_id": "intents.near",
+          "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+          "receipt_id": "BWC89vNDazy6cGCftJc7VmwnoeWchoXYviRfJgkca9LZ",
+          "receipts": [
+            {
+              "actions": [
+                {
+                  "action": "FUNCTION_CALL",
+                  "args": {
+                    "gas": 10000000000000,
+                    "deposit": "3448275862179308109824",
+                    "args_json": {
+                      "account_id": "aa65cb94a5d2c1f8c101975422418d501fc102a39cf3fe10fae36ba9e2f41571",
+                      "registration_only": null
+                    },
+                    "args_base64": null,
+                    "method_name": "storage_deposit"
+                  },
+                  "method": "storage_deposit",
+                  "rlp_hash": null
+                }
+              ],
+              "block": {
+                "block_hash": "xU5vCGDMi89YdnyEP6zn136H2QLPrVbzKeq9sqAHvzF",
+                "block_height": "227880819",
+                "block_timestamp": "1796598700048572222"
+              },
+              "outcome": {
+                "executor_account_id": "omni.bridge.near",
+                "gas_burnt": "2251969000114",
+                "logs": [],
+                "result": "eyJ0b3RhbCI6IjM0NDgyNzU4NjIxNzkzMDgxMDk4MjQiLCJhdmFpbGFibGUiOiIyMDM4Mjc1ODYyMTc5MzA4MTA5ODI0In0=",
+                "status": true,
+                "status_key": "SUCCESS_VALUE",
+                "tokens_burnt": "225196900011400000000"
+              },
+              "predecessor_account_id": "intents.near",
+              "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+              "receipt_id": "HjE5oJoSkmxtBXdKEWPhpgVEPt4vuWm3kygdqLXM8XYD",
+              "receipts": [
+                {
+                  "actions": [
+                    {
+                      "action": "TRANSFER",
+                      "args": {
+                        "deposit": "10663133148002600000000"
+                      },
+                      "method": null,
+                      "rlp_hash": null
+                    }
+                  ],
+                  "block": {
+                    "block_hash": "8kLLNsEYvAr49SiuW2aYKZA5MgZaek5ERmYpEWwNL71D",
+                    "block_height": "227880820",
+                    "block_timestamp": "1796598700719584796"
+                  },
+                  "outcome": {
+                    "executor_account_id": "intents.near",
+                    "gas_burnt": "223182562500",
+                    "logs": [],
+                    "result": "",
+                    "status": true,
+                    "status_key": "SUCCESS_VALUE",
+                    "tokens_burnt": "0"
+                  },
+                  "predecessor_account_id": "system",
+                  "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+                  "receipt_id": "3amnbrrH1fUSorS2iVbeV7vfJfWVER9y7obTpigC7bgK",
+                  "receipts": [],
+                  "receiver_account_id": "intents.near"
+                }
+              ],
+              "receiver_account_id": "omni.bridge.near"
+            },
+            {
+              "actions": [
+                {
+                  "action": "TRANSFER",
+                  "args": {
+                    "deposit": "4730783553205300000000"
+                  },
+                  "method": null,
+                  "rlp_hash": null
+                }
+              ],
+              "block": {
+                "block_hash": "xU5vCGDMi89YdnyEP6zn136H2QLPrVbzKeq9sqAHvzF",
+                "block_height": "227880819",
+                "block_timestamp": "1796598700048572222"
+              },
+              "outcome": {
+                "executor_account_id": "intents.near",
+                "gas_burnt": "223182562500",
+                "logs": [],
+                "result": "",
+                "status": true,
+                "status_key": "SUCCESS_VALUE",
+                "tokens_burnt": "0"
+              },
+              "predecessor_account_id": "system",
+              "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+              "receipt_id": "2NtcZv4KoTHTiiSYSqSGZDQjiZUfrDu7SpWTCJ8qsYL3",
+              "receipts": [],
+              "receiver_account_id": "intents.near"
+            }
+          ],
+          "receiver_account_id": "intents.near"
+        },
+        {
+          "actions": [
+            {
+              "action": "FUNCTION_CALL",
+              "args": {
+                "gas": 246937819606155,
+                "deposit": "1",
+                "args_json": {
+                  "msg": "{\\\\\\\"recipient\\\\\\\":\\\\\\\"sol:F12XhyUCzMaPSf6WJQxbpBeCafXBMSZhYxr9TSZKTnse\\\\\\\",\\\\\\\"fee\\\\\\\":\\\\\\\"0\\\\\\\",\\\\\\\"native_token_fee\\\\\\\":\\\\\\\"3448275862179308109824\\\\\\\",\\\\\\\"external_id\\\\\\\":\\\\\\\"d45b3c58-c8d0-46aa-bc31-55639120c075\\\\\\\"}",
+                  "memo": null,
+                  "amount": "4099835984",
+                  "receiver_id": "omni.bridge.near"
+                },
+                "args_base64": null,
+                "method_name": "ft_transfer_call"
+              },
+              "method": "ft_transfer_call",
+              "rlp_hash": null
+            }
+          ],
+          "block": {
+            "block_hash": "5L1utqBTi8cGisGQVekukhEcts8iaEBZ27dsSdxPWsEQ",
+            "block_height": "227880816",
+            "block_timestamp": "1796598698362057354"
+          },
+          "outcome": {
+            "executor_account_id": "sol.omft.near",
+            "gas_burnt": "2682378214460",
+            "logs": [
+              "EVENT_JSON:{\"standard\":\"nep141\",\"version\":\"1.0.0\",\"event\":\"ft_transfer\",\"data\":[{\"old_owner_id\":\"intents.near\",\"new_owner_id\":\"omni.bridge.near\",\"amount\":\"4099835984\"}]}"
+            ],
+            "result": "4Viyg3KKdmhMtJT9dZtitVsE6z6gPrvBTrRMv1hmnhoi",
+            "status": true,
+            "status_key": "SUCCESS_RECEIPT_ID",
+            "tokens_burnt": "268237821446000000000"
+          },
+          "predecessor_account_id": "intents.near",
+          "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+          "receipt_id": "2P1q85YsRDR2suLTNPFrRciVaEvnBwZmHh7eZnS1NYgp",
+          "receipts": [
+            {
+              "actions": [
+                {
+                  "action": "FUNCTION_CALL",
+                  "args": {
+                    "gas": 238367198545107,
+                    "deposit": "0",
+                    "args_json": {
+                      "msg": "{\\\\\\\"recipient\\\\\\\":\\\\\\\"sol:F12XhyUCzMaPSf6WJQxbpBeCafXBMSZhYxr9TSZKTnse\\\\\\\",\\\\\\\"fee\\\\\\\":\\\\\\\"0\\\\\\\",\\\\\\\"native_token_fee\\\\\\\":\\\\\\\"3448275862179308109824\\\\\\\",\\\\\\\"external_id\\\\\\\":\\\\\\\"d45b3c58-c8d0-46aa-bc31-55639120c075\\\\\\\"}",
+                      "amount": "4099835984",
+                      "sender_id": "intents.near"
+                    },
+                    "args_base64": null,
+                    "method_name": "ft_on_transfer"
+                  },
+                  "method": "ft_on_transfer",
+                  "rlp_hash": null
+                }
+              ],
+              "block": {
+                "block_hash": "BdpWrrP2BNs4YfBJkLN6KnECe7T3GnVMDbfNbVyCtego",
+                "block_height": "227880817",
+                "block_timestamp": "1796598698840284598"
+              },
+              "outcome": {
+                "executor_account_id": "omni.bridge.near",
+                "gas_burnt": "3887508145145",
+                "logs": [
+                  "{\"InitTransferEvent\":{\"transfer_message\":{\"origin_nonce\":1151122,\"token\":\"near:sol.omft.near\",\"amount\":\"4099835984\",\"recipient\":\"sol:F12XhyUCzMaPSf6WJQxbpBeCafXBMSZhYxr9TSZKTnse\",\"fee\":{\"fee\":\"0\",\"native_fee\":\"3448275862179308109824\"},\"sender\":\"near:intents.near\",\"msg\":\"\",\"destination_nonce\":761419,\"origin_transfer_id\":null}}}"
+                ],
+                "result": "IjAi",
+                "status": true,
+                "status_key": "SUCCESS_VALUE",
+                "tokens_burnt": "388750814514500000000"
+              },
+              "predecessor_account_id": "sol.omft.near",
+              "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+              "receipt_id": "HboSNAs8py6XfaFfeHSvzR8hNekbrVACrg43RwbW9FQk",
+              "receipts": [
+                {
+                  "actions": [
+                    {
+                      "action": "FUNCTION_CALL",
+                      "args": {
+                        "gas": 234480211372584,
+                        "deposit": "0",
+                        "args_json": {
+                          "amount": "4099835984"
+                        },
+                        "args_base64": null,
+                        "method_name": "burn"
+                      },
+                      "method": "burn",
+                      "rlp_hash": null
+                    }
+                  ],
+                  "block": {
+                    "block_hash": "6jFg33gzgi7b5dUBRCZV8cMLxjju9WuqMTwSsi98vb1B",
+                    "block_height": "227880818",
+                    "block_timestamp": "1796598699427090364"
+                  },
+                  "outcome": {
+                    "executor_account_id": "sol.omft.near",
+                    "gas_burnt": "1579612280220",
+                    "logs": [],
+                    "result": "",
+                    "status": true,
+                    "status_key": "SUCCESS_VALUE",
+                    "tokens_burnt": "157961228022000000000"
+                  },
+                  "predecessor_account_id": "omni.bridge.near",
+                  "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+                  "receipt_id": "8eFx4nm9cYVxK5ANjU474RbcLKfxHpYyJFV7SZnwRXHk",
+                  "receipts": [
+                    {
+                      "actions": [
+                        {
+                          "action": "TRANSFER",
+                          "args": {
+                            "deposit": "235210370014780000000000"
+                          },
+                          "method": null,
+                          "rlp_hash": null
+                        }
+                      ],
+                      "block": {
+                        "block_hash": "xU5vCGDMi89YdnyEP6zn136H2QLPrVbzKeq9sqAHvzF",
+                        "block_height": "227880819",
+                        "block_timestamp": "1796598700048572222"
+                      },
+                      "outcome": {
+                        "executor_account_id": "intents.near",
+                        "gas_burnt": "223182562500",
+                        "logs": [],
+                        "result": "",
+                        "status": true,
+                        "status_key": "SUCCESS_VALUE",
+                        "tokens_burnt": "0"
+                      },
+                      "predecessor_account_id": "system",
+                      "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+                      "receipt_id": "HFMDJJjs37QP1UJ7KVGFY26j7RxQcDpRu3JkmFa1T1Jr",
+                      "receipts": [],
+                      "receiver_account_id": "intents.near"
+                    }
+                  ],
+                  "receiver_account_id": "sol.omft.near"
+                },
+                {
+                  "actions": [
+                    {
+                      "action": "TRANSFER",
+                      "args": {
+                        "deposit": "3498757330630500000000"
+                      },
+                      "method": null,
+                      "rlp_hash": null
+                    }
+                  ],
+                  "block": {
+                    "block_hash": "6jFg33gzgi7b5dUBRCZV8cMLxjju9WuqMTwSsi98vb1B",
+                    "block_height": "227880818",
+                    "block_timestamp": "1796598699427090364"
+                  },
+                  "outcome": {
+                    "executor_account_id": "intents.near",
+                    "gas_burnt": "223182562500",
+                    "logs": [],
+                    "result": "",
+                    "status": true,
+                    "status_key": "SUCCESS_VALUE",
+                    "tokens_burnt": "0"
+                  },
+                  "predecessor_account_id": "system",
+                  "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+                  "receipt_id": "HKSbyww42JqQhe7LovuH2UB8GXAzb8XWEaRkjNLGxdkW",
+                  "receipts": [],
+                  "receiver_account_id": "intents.near"
+                }
+              ],
+              "receiver_account_id": "omni.bridge.near"
+            },
+            {
+              "actions": [
+                {
+                  "action": "FUNCTION_CALL",
+                  "args": {
+                    "gas": 5000000000000,
+                    "deposit": "0",
+                    "args_json": {
+                      "amount": "4099835984",
+                      "sender_id": "intents.near",
+                      "receiver_id": "omni.bridge.near"
+                    },
+                    "args_base64": null,
+                    "method_name": "ft_resolve_transfer"
+                  },
+                  "method": "ft_resolve_transfer",
+                  "rlp_hash": null
+                }
+              ],
+              "block": {
+                "block_hash": "6jFg33gzgi7b5dUBRCZV8cMLxjju9WuqMTwSsi98vb1B",
+                "block_height": "227880818",
+                "block_timestamp": "1796598699427090364"
+              },
+              "outcome": {
+                "executor_account_id": "sol.omft.near",
+                "gas_burnt": "1358930100260",
+                "logs": [],
+                "result": "IjQwOTk4MzU5ODQi",
+                "status": true,
+                "status_key": "SUCCESS_VALUE",
+                "tokens_burnt": "135893010026000000000"
+              },
+              "predecessor_account_id": "sol.omft.near",
+              "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+              "receipt_id": "4Viyg3KKdmhMtJT9dZtitVsE6z6gPrvBTrRMv1hmnhoi",
+              "receipts": [
+                {
+                  "actions": [
+                    {
+                      "action": "TRANSFER",
+                      "args": {
+                        "deposit": "5752394555242000000000"
+                      },
+                      "method": null,
+                      "rlp_hash": null
+                    }
+                  ],
+                  "block": {
+                    "block_hash": "xU5vCGDMi89YdnyEP6zn136H2QLPrVbzKeq9sqAHvzF",
+                    "block_height": "227880819",
+                    "block_timestamp": "1796598700048572222"
+                  },
+                  "outcome": {
+                    "executor_account_id": "intents.near",
+                    "gas_burnt": "223182562500",
+                    "logs": [],
+                    "result": "",
+                    "status": true,
+                    "status_key": "SUCCESS_VALUE",
+                    "tokens_burnt": "0"
+                  },
+                  "predecessor_account_id": "system",
+                  "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+                  "receipt_id": "GCCn69jrEXPJAEQHL6WrSHw3q2VrFoafq4UEpkTVzaML",
+                  "receipts": [],
+                  "receiver_account_id": "intents.near"
+                }
+              ],
+              "receiver_account_id": "sol.omft.near"
+            },
+            {
+              "actions": [
+                {
+                  "action": "TRANSFER",
+                  "args": {
+                    "deposit": "2414140393014000000000"
+                  },
+                  "method": null,
+                  "rlp_hash": null
+                }
+              ],
+              "block": {
+                "block_hash": "BdpWrrP2BNs4YfBJkLN6KnECe7T3GnVMDbfNbVyCtego",
+                "block_height": "227880817",
+                "block_timestamp": "1796598698840284598"
+              },
+              "outcome": {
+                "executor_account_id": "intents.near",
+                "gas_burnt": "223182562500",
+                "logs": [],
+                "result": "",
+                "status": true,
+                "status_key": "SUCCESS_VALUE",
+                "tokens_burnt": "0"
+              },
+              "predecessor_account_id": "system",
+              "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+              "receipt_id": "8vNNrsh6hCHXng3iB6sWnMfZaMbNjf7Z1DsJGsBHdH3V",
+              "receipts": [],
+              "receiver_account_id": "intents.near"
+            }
+          ],
+          "receiver_account_id": "sol.omft.near"
+        },
+        {
+          "actions": [
+            {
+              "action": "FUNCTION_CALL",
+              "args": {
+                "gas": 15000000000000,
+                "deposit": "0",
+                "args_json": {
+                  "token": "sol.omft.near",
+                  "amount": "4099835984",
+                  "is_call": true,
+                  "sender_id": "f5ef8b59748c664c5fd993407e0df75de58d9c5849e3ff2b39123e8a0ab3e375"
+                },
+                "args_base64": null,
+                "method_name": "ft_resolve_withdraw"
+              },
+              "method": "ft_resolve_withdraw",
+              "rlp_hash": null
+            }
+          ],
+          "block": {
+            "block_hash": "xU5vCGDMi89YdnyEP6zn136H2QLPrVbzKeq9sqAHvzF",
+            "block_height": "227880819",
+            "block_timestamp": "1796598700048572222"
+          },
+          "outcome": {
+            "executor_account_id": "intents.near",
+            "gas_burnt": "2532160009457",
+            "logs": [],
+            "result": "IjQwOTk4MzU5ODQi",
+            "status": true,
+            "status_key": "SUCCESS_VALUE",
+            "tokens_burnt": "253216000945700000000"
+          },
+          "predecessor_account_id": "intents.near",
+          "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+          "receipt_id": "HbW1wmax4btyW3hRjRmirPCGYZLfa7k2ob4dGd6DNnok",
+          "receipts": [
+            {
+              "actions": [
+                {
+                  "action": "TRANSFER",
+                  "args": {
+                    "deposit": "15635201248494300000000"
+                  },
+                  "method": null,
+                  "rlp_hash": null
+                }
+              ],
+              "block": {
+                "block_hash": "8kLLNsEYvAr49SiuW2aYKZA5MgZaek5ERmYpEWwNL71D",
+                "block_height": "227880820",
+                "block_timestamp": "1796598700719584796"
+              },
+              "outcome": {
+                "executor_account_id": "intents.near",
+                "gas_burnt": "223182562500",
+                "logs": [],
+                "result": "",
+                "status": true,
+                "status_key": "SUCCESS_VALUE",
+                "tokens_burnt": "0"
+              },
+              "predecessor_account_id": "system",
+              "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+              "receipt_id": "Ec4bCHUnWwHwpd3TnYtbk5kYUd2Yciy6TqLk63YMcepF",
+              "receipts": [],
+              "receiver_account_id": "intents.near"
+            }
+          ],
+          "receiver_account_id": "intents.near"
+        },
+        {
+          "actions": [
+            {
+              "action": "TRANSFER",
+              "args": {
+                "deposit": "9360527970194100000000"
+              },
+              "method": null,
+              "rlp_hash": null
+            }
+          ],
+          "block": {
+            "block_hash": "5L1utqBTi8cGisGQVekukhEcts8iaEBZ27dsSdxPWsEQ",
+            "block_height": "227880816",
+            "block_timestamp": "1796598698362057354"
+          },
+          "outcome": {
+            "executor_account_id": "intents.near",
+            "gas_burnt": "223182562500",
+            "logs": [],
+            "result": "",
+            "status": true,
+            "status_key": "SUCCESS_VALUE",
+            "tokens_burnt": "0"
+          },
+          "predecessor_account_id": "system",
+          "public_key": "ed25519:oxEocH88sCavwDRXqoMtryK2Qm9Af72jxMsvsQGHQJx",
+          "receipt_id": "GAPa8DXiByTBGKcwD7J5HTY1jMUUNu1EMFu2z3L34qcE",
+          "receipts": [],
+          "receiver_account_id": "intents.near"
+        }
+      ],
+      "receiver_account_id": "intents.near"
+    }
+  }
+}

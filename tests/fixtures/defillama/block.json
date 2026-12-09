@@ -1,0 +1,17 @@
+{
+  "data": {
+    "height": 26524698,
+    "timestamp": 1796000891
+  },
+  "provenance": {
+    "provider": "defillama",
+    "endpoint": "GET /block/ethereum/1796000902",
+    "fetched_at": "2026-12-07T01:08:35.419272Z",
+    "explorer_url": null
+  },
+  "request": {
+    "path": "/block/ethereum/1796000902",
+    "params": {}
+  },
+  "capture_note": "Excerpt of actual response; lists trimmed for offline normalization; never an HTTP simulation."
+}

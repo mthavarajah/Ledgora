@@ -1,0 +1,248 @@
+{
+  "native_out": [
+    {
+      "action": "txlist",
+      "row": {
+        "hash": "0x0000000000000000000000000000000000000000000000000000000000000001",
+        "blockNumber": "1001",
+        "timeStamp": "1700000001",
+        "from": "0x1111111111111111111111111111111111111111",
+        "to": "0x2222222222222222222222222222222222222222",
+        "value": "1000000000000000000",
+        "gasUsed": "21000",
+        "gasPrice": "1000000000",
+        "transactionIndex": "0",
+        "input": "0x",
+        "isError": "0",
+        "txreceipt_status": "1"
+      }
+    }
+  ],
+  "native_in": [
+    {
+      "action": "txlist",
+      "row": {
+        "hash": "0x0000000000000000000000000000000000000000000000000000000000000002",
+        "blockNumber": "1002",
+        "timeStamp": "1700000002",
+        "from": "0x2222222222222222222222222222222222222222",
+        "to": "0x1111111111111111111111111111111111111111",
+        "value": "1000000000000000000",
+        "gasUsed": "21000",
+        "gasPrice": "1000000000",
+        "transactionIndex": "0",
+        "input": "0x",
+        "isError": "0",
+        "txreceipt_status": "1"
+      }
+    }
+  ],
+  "failed": [
+    {
+      "action": "txlist",
+      "row": {
+        "hash": "0x0000000000000000000000000000000000000000000000000000000000000003",
+        "blockNumber": "1003",
+        "timeStamp": "1700000003",
+        "from": "0x1111111111111111111111111111111111111111",
+        "to": "0x2222222222222222222222222222222222222222",
+        "value": "1000000000000000000",
+        "gasUsed": "21000",
+        "gasPrice": "1000000000",
+        "transactionIndex": "0",
+        "input": "0x",
+        "isError": "1",
+        "txreceipt_status": "0"
+      }
+    }
+  ],
+  "self": [
+    {
+      "action": "txlist",
+      "row": {
+        "hash": "0x0000000000000000000000000000000000000000000000000000000000000004",
+        "blockNumber": "1004",
+        "timeStamp": "1700000004",
+        "from": "0x1111111111111111111111111111111111111111",
+        "to": "0x1111111111111111111111111111111111111111",
+        "value": "1000000000000000000",
+        "gasUsed": "21000",
+        "gasPrice": "1000000000",
+        "transactionIndex": "0",
+        "input": "0x",
+        "isError": "0",
+        "txreceipt_status": "1"
+      }
+    }
+  ],
+  "internal": [
+    {
+      "action": "txlistinternal",
+      "row": {
+        "hash": "0x0000000000000000000000000000000000000000000000000000000000000005",
+        "blockNumber": "1005",
+        "timeStamp": "1700000005",
+        "from": "0x1111111111111111111111111111111111111111",
+        "to": "0x2222222222222222222222222222222222222222",
+        "value": "1000000000000000000",
+        "gasUsed": "21000",
+        "gasPrice": "1000000000",
+        "transactionIndex": "0",
+        "input": "0x",
+        "isError": "0",
+        "txreceipt_status": "1",
+        "traceId": "0_1"
+      }
+    }
+  ],
+  "swap": [
+    {
+      "action": "txlist",
+      "row": {
+        "hash": "0x0000000000000000000000000000000000000000000000000000000000000006",
+        "blockNumber": "1006",
+        "timeStamp": "1700000006",
+        "from": "0x1111111111111111111111111111111111111111",
+        "to": "0x2222222222222222222222222222222222222222",
+        "value": "0",
+        "gasUsed": "21000",
+        "gasPrice": "1000000000",
+        "transactionIndex": "0",
+        "input": "0x12345678",
+        "isError": "0",
+        "txreceipt_status": "1"
+      }
+    },
+    {
+      "action": "tokentx",
+      "row": {
+        "hash": "0x0000000000000000000000000000000000000000000000000000000000000006",
+        "blockNumber": "1006",
+        "timeStamp": "1700000006",
+        "from": "0x1111111111111111111111111111111111111111",
+        "to": "0x2222222222222222222222222222222222222222",
+        "value": "1250000",
+        "gasUsed": "21000",
+        "gasPrice": "1000000000",
+        "transactionIndex": "0",
+        "input": "0x",
+        "isError": "0",
+        "txreceipt_status": "1",
+        "contractAddress": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tokenDecimal": "6",
+        "tokenName": "Token A",
+        "tokenSymbol": "DUP",
+        "logIndex": "0"
+      }
+    },
+    {
+      "action": "tokentx",
+      "row": {
+        "hash": "0x0000000000000000000000000000000000000000000000000000000000000006",
+        "blockNumber": "1006",
+        "timeStamp": "1700000006",
+        "from": "0x3333333333333333333333333333333333333333",
+        "to": "0x1111111111111111111111111111111111111111",
+        "value": "2500000000000000000",
+        "gasUsed": "21000",
+        "gasPrice": "1000000000",
+        "transactionIndex": "0",
+        "input": "0x",
+        "isError": "0",
+        "txreceipt_status": "1",
+        "contractAddress": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "tokenDecimal": "18",
+        "tokenName": "Token B",
+        "tokenSymbol": "DUP",
+        "logIndex": "1"
+      }
+    }
+  ],
+  "l2_fee": [
+    {
+      "action": "txlist",
+      "row": {
+        "hash": "0x0000000000000000000000000000000000000000000000000000000000000007",
+        "blockNumber": "1007",
+        "timeStamp": "1700000007",
+        "from": "0x1111111111111111111111111111111111111111",
+        "to": "0x2222222222222222222222222222222222222222",
+        "value": "1000000000000000000",
+        "gasUsed": "21000",
+        "gasPrice": "1000000000",
+        "transactionIndex": "0",
+        "input": "0x",
+        "isError": "0",
+        "txreceipt_status": "1",
+        "effectiveGasPrice": "2000000000",
+        "l1Fee": "100"
+      }
+    }
+  ],
+  "nft": [
+    {
+      "action": "tokennfttx",
+      "row": {
+        "hash": "0x0000000000000000000000000000000000000000000000000000000000000008",
+        "blockNumber": "1008",
+        "timeStamp": "1700000008",
+        "from": "0x1111111111111111111111111111111111111111",
+        "to": "0x2222222222222222222222222222222222222222",
+        "value": "1000000000000000000",
+        "gasUsed": "21000",
+        "gasPrice": "1000000000",
+        "transactionIndex": "0",
+        "input": "0x",
+        "isError": "0",
+        "txreceipt_status": "1",
+        "contractAddress": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tokenID": "123",
+        "tokenName": "NFT",
+        "tokenSymbol": "NFT"
+      }
+    }
+  ],
+  "1155": [
+    {
+      "action": "token1155tx",
+      "row": {
+        "hash": "0x0000000000000000000000000000000000000000000000000000000000000009",
+        "blockNumber": "1009",
+        "timeStamp": "1700000009",
+        "from": "0x1111111111111111111111111111111111111111",
+        "to": "0x2222222222222222222222222222222222222222",
+        "value": "1000000000000000000",
+        "gasUsed": "21000",
+        "gasPrice": "1000000000",
+        "transactionIndex": "0",
+        "input": "0x",
+        "isError": "0",
+        "txreceipt_status": "1",
+        "contractAddress": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "tokenID": "42",
+        "tokenValue": "3",
+        "tokenName": "NFT",
+        "tokenSymbol": "NFT"
+      }
+    }
+  ],
+  "approval": [
+    {
+      "action": "txlist",
+      "row": {
+        "hash": "0x000000000000000000000000000000000000000000000000000000000000000a",
+        "blockNumber": "1010",
+        "timeStamp": "1700000010",
+        "from": "0x1111111111111111111111111111111111111111",
+        "to": "0x2222222222222222222222222222222222222222",
+        "value": "0",
+        "gasUsed": "21000",
+        "gasPrice": "1000000000",
+        "transactionIndex": "0",
+        "input": "0x095ea7b300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "isError": "0",
+        "txreceipt_status": "1"
+      }
+    }
+  ]
+}

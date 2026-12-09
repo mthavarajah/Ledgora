@@ -1,0 +1,14 @@
+{
+  "data": "13711954457.215168",
+  "provenance": {
+    "provider": "defillama",
+    "endpoint": "GET /tvl/aave",
+    "fetched_at": "2026-12-07T01:08:26.323942Z",
+    "explorer_url": null
+  },
+  "request": {
+    "path": "/tvl/aave",
+    "params": {}
+  },
+  "capture_note": "Excerpt of actual response; lists trimmed for offline normalization; never an HTTP simulation."
+}

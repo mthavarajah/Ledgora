@@ -1,0 +1,166 @@
+{
+  "request": {
+    "operation": "block",
+    "address": null
+  },
+  "provenance": {
+    "provider": "nearblocks",
+    "endpoint": "GET /v3/blocks/latest",
+    "fetched_at": "2026-12-06T23:12:43.885833Z",
+    "explorer_url": null
+  },
+  "data": {
+    "data": [
+      {
+        "author_account_id": "staked.poolv1.near",
+        "block_hash": "Bm37P89BwUKGCitfgfFwFE7mkAn4sEaPR2hH4Dz5ejKC",
+        "block_height": "227880923",
+        "block_timestamp": "1796598761183060800",
+        "chunks_agg": {
+          "count": 10,
+          "gas_limit": "10000000000000000",
+          "gas_used": "39614796559425"
+        },
+        "gas_price": "100000000",
+        "transactions_agg": {
+          "count": 2
+        }
+      },
+      {
+        "author_account_id": "d1.poolv1.near",
+        "block_hash": "EBvbYqRhWZF9vnbz7QpBWccunE9o4N87zeCG98ZFL4bT",
+        "block_height": "227880922",
+        "block_timestamp": "1796598760626641325",
+        "chunks_agg": {
+          "count": 10,
+          "gas_limit": "10000000000000000",
+          "gas_used": "40535095144052"
+        },
+        "gas_price": "100000000",
+        "transactions_agg": {
+          "count": 12
+        }
+      },
+      {
+        "author_account_id": "aca87218e28c41f5a693dee3dff12238.poolv1.near",
+        "block_hash": "35TmrxoB1krLn5kGky2QLEpBsQpvU8MjuCxgFqf4JSPC",
+        "block_height": "227880921",
+        "block_timestamp": "1796598759789387487",
+        "chunks_agg": {
+          "count": 10,
+          "gas_limit": "10000000000000000",
+          "gas_used": "103575443103846"
+        },
+        "gas_price": "100000000",
+        "transactions_agg": {
+          "count": 0
+        }
+      },
+      {
+        "author_account_id": "ledgerbyfigment.poolv1.near",
+        "block_hash": "2hJizEVuPNysswPJ7KwPrnkmaMRpLNu4p44NYiYvHLLF",
+        "block_height": "227880920",
+        "block_timestamp": "1796598759670346079",
+        "chunks_agg": {
+          "count": 10,
+          "gas_limit": "10000000000000000",
+          "gas_used": "96487659334930"
+        },
+        "gas_price": "100000000",
+        "transactions_agg": {
+          "count": 6
+        }
+      },
+      {
+        "author_account_id": "falcon.pool.near",
+        "block_hash": "6DTZHxu858k3g98idWR4gbhjhFDG9Ragaw2vuYH4maxh",
+        "block_height": "227880919",
+        "block_timestamp": "1796598758520144700",
+        "chunks_agg": {
+          "count": 10,
+          "gas_limit": "10000000000000000",
+          "gas_used": "110844019189562"
+        },
+        "gas_price": "100000000",
+        "transactions_agg": {
+          "count": 1
+        }
+      },
+      {
+        "author_account_id": "aca87218e28c41f5a693dee3dff12238.poolv1.near",
+        "block_hash": "CCduFECwMmn9ajuREfjYU3vTS9WmKeLZsaiR5zwUzvHh",
+        "block_height": "227880918",
+        "block_timestamp": "1796598757939211371",
+        "chunks_agg": {
+          "count": 10,
+          "gas_limit": "10000000000000000",
+          "gas_used": "139534625048447"
+        },
+        "gas_price": "100000000",
+        "transactions_agg": {
+          "count": 4
+        }
+      },
+      {
+        "author_account_id": "svrn-luganodes.pool.near",
+        "block_hash": "CyCJxGNsRnEc9TLXGiuAk2bTCurZtiV7etR4ZLfRPYkR",
+        "block_height": "227880917",
+        "block_timestamp": "1796598757316545909",
+        "chunks_agg": {
+          "count": 10,
+          "gas_limit": "10000000000000000",
+          "gas_used": "124611567285228"
+        },
+        "gas_price": "100000000",
+        "transactions_agg": {
+          "count": 0
+        }
+      },
+      {
+        "author_account_id": "bitwise_2.poolv1.near",
+        "block_hash": "51Ubd3b2xZMCp5TCySUTGDh6cq2dEE7QGWThah22paPM",
+        "block_height": "227880916",
+        "block_timestamp": "1796598757106516798",
+        "chunks_agg": {
+          "count": 10,
+          "gas_limit": "10000000000000000",
+          "gas_used": "109241000213355"
+        },
+        "gas_price": "100000000",
+        "transactions_agg": {
+          "count": 10
+        }
+      },
+      {
+        "author_account_id": "sumerian.poolv1.near",
+        "block_hash": "58SGsx7knTuu1bAZ1iBqEqVUBgE63g5ZuXqxTwj9AtKY",
+        "block_height": "227880915",
+        "block_timestamp": "1796598755906832883",
+        "chunks_agg": {
+          "count": 9,
+          "gas_limit": "9000000000000000",
+          "gas_used": "186681918883803"
+        },
+        "gas_price": "100000000",
+        "transactions_agg": {
+          "count": 3
+        }
+      },
+      {
+        "author_account_id": "liver.pool.near",
+        "block_hash": "4viTtHmKQ8TQ9BJsvcQVCUewerWwn5se9kR4GbGnWyA9",
+        "block_height": "227880914",
+        "block_timestamp": "1796598755497386640",
+        "chunks_agg": {
+          "count": 10,
+          "gas_limit": "10000000000000000",
+          "gas_used": "150397612670857"
+        },
+        "gas_price": "100000000",
+        "transactions_agg": {
+          "count": 4
+        }
+      }
+    ]
+  }
+}

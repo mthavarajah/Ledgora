@@ -1,0 +1,54 @@
+{
+  "data": [
+    {
+      "blockNumber": "101500247",
+      "blockHash": "0x8d4b6edbeb074e4a43be274fc8b62f1b27c7a6d2b035ec9c122a9ece3e338c90",
+      "timeStamp": "1795746087",
+      "hash": "0x777a2c48176432bbcf11f4ab7f998c193d96c4db187157b92d3ab327d67f3925",
+      "nonce": "0",
+      "transactionIndex": "0",
+      "from": "0x46d3ff85a2e57f16542db9a035e72d4c3177097e",
+      "to": "0x0000000000000000000000000000000000000000",
+      "value": "259464500000000000",
+      "gas": "31500",
+      "gasPrice": "9500000000",
+      "input": "0x",
+      "methodId": "0x",
+      "functionName": "",
+      "contractAddress": "",
+      "cumulativeGasUsed": "21000",
+      "txreceipt_status": "1",
+      "gasUsed": "21000",
+      "confirmations": "900178",
+      "isError": "0"
+    },
+    {
+      "blockNumber": "101492248",
+      "blockHash": "0x2a043df168b2e285757b1b9b580937c1ec35a617bb8bfaa8da05dab13d82d334",
+      "timeStamp": "1795738875",
+      "hash": "0x3c39c64414bf03a2e4078559e29ffc03d772def6919f1a2828d60267b6abed6c",
+      "nonce": "1",
+      "transactionIndex": "0",
+      "from": "0x6ee9472c3183237ae76aaaa5ffd1a36412869d72",
+      "to": "0x0000000000000000000000000000000000000000",
+      "value": "281290488368848479",
+      "gas": "21000",
+      "gasPrice": "7510000000",
+      "input": "0x",
+      "methodId": "0x",
+      "functionName": "",
+      "contractAddress": "",
+      "cumulativeGasUsed": "21000",
+      "txreceipt_status": "1",
+      "gasUsed": "21000",
+      "confirmations": "908177",
+      "isError": "0"
+    }
+  ],
+  "provenance": {
+    "provider": "routescan",
+    "endpoint": "account/txlist",
+    "fetched_at": "2026-12-06T16:27:17.919249Z",
+    "explorer_url": null
+  }
+}

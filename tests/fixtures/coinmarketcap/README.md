@@ -1,0 +1,1 @@
+These are actual HTTP 429 response bodies from GET /v1/cryptocurrency/map?symbol=BTC under the public-api and trial-pro-api prefixes of https://pro-api.coinmarketcap.com. UTC timestamps are in status.timestamp. No key was supplied; no successful CMC payload is represented. These are evidence of anonymous-access limits, not HTTP mocks.

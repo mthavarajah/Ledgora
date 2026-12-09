@@ -1,0 +1,104 @@
+{
+  "data": {
+    "data": [
+      {
+        "actions": [
+          {
+            "action": "FUNCTION_CALL",
+            "method": "execute_intents"
+          }
+        ],
+        "actions_agg": {
+          "deposit": "0"
+        },
+        "block": {
+          "block_hash": "gq9PRbm16JaVjkhpspzuuyfu1xjE1NVTRV4EnR7nkns",
+          "block_height": "227884580",
+          "block_timestamp": "1796600858202230024"
+        },
+        "block_timestamp": "1796600858202230024",
+        "index_in_chunk": 1,
+        "outcomes": {
+          "status": true
+        },
+        "outcomes_agg": {
+          "transaction_fee": "30951956490200000000"
+        },
+        "receiver_account_id": "intents.near",
+        "shard_id": 7,
+        "signer_account_id": "intents.near",
+        "transaction_hash": "FSYDw98BiuQbpDwkZpnQSLetVjEoMU1UNzuRqdKfw3vT"
+      },
+      {
+        "actions": [
+          {
+            "action": "FUNCTION_CALL",
+            "method": "execute_intents"
+          }
+        ],
+        "actions_agg": {
+          "deposit": "0"
+        },
+        "block": {
+          "block_hash": "gq9PRbm16JaVjkhpspzuuyfu1xjE1NVTRV4EnR7nkns",
+          "block_height": "227884580",
+          "block_timestamp": "1796600858202230024"
+        },
+        "block_timestamp": "1796600858202230024",
+        "index_in_chunk": 0,
+        "outcomes": {
+          "status": true
+        },
+        "outcomes_agg": {
+          "transaction_fee": "30982365192600000000"
+        },
+        "receiver_account_id": "intents.near",
+        "shard_id": 7,
+        "signer_account_id": "intents.near",
+        "transaction_hash": "D4CxozUhpeuXgHBLdntHW1dwNJ2dNryNKbKZx9A37Y6a"
+      },
+      {
+        "actions": [
+          {
+            "action": "FUNCTION_CALL",
+            "method": "execute_intents"
+          }
+        ],
+        "actions_agg": {
+          "deposit": "0"
+        },
+        "block": {
+          "block_hash": "BkEEBVMSkBQFv6URGL9CzcyFg7WBNE8kD2dufj1cjdcb",
+          "block_height": "227884579",
+          "block_timestamp": "1796600857671064414"
+        },
+        "block_timestamp": "1796600857671064414",
+        "index_in_chunk": 0,
+        "outcomes": {
+          "status": true
+        },
+        "outcomes_agg": {
+          "transaction_fee": "585564069331500000000"
+        },
+        "receiver_account_id": "intents.near",
+        "shard_id": 7,
+        "signer_account_id": "intents.near",
+        "transaction_hash": "7Y69Lxx4Mab8bXyhss4tLFfSZQNnf6RG9dEPrjiB2BuY"
+      }
+    ],
+    "meta": {
+      "next_page": "eyJpbmRleCI6MCwic2hhcmQiOjcsInRpbWVzdGFtcCI6IjE3OTY2MDA4NTc2NzEwNjQ0MTQifQ=="
+    }
+  },
+  "provenance": {
+    "provider": "nearblocks",
+    "endpoint": "GET /v3/accounts/intents.near/txns",
+    "fetched_at": "2026-12-06T23:47:40.707101Z",
+    "explorer_url": null
+  },
+  "request": {
+    "operation": "txns",
+    "address": "intents.near",
+    "limit": 3
+  }
+}

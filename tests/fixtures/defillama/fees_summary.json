@@ -1,0 +1,849 @@
+{
+  "data": {
+    "id": "parent#aave",
+    "name": "Aave",
+    "url": "https://aave.com",
+    "description": "Aave is an Open Source and Non-Custodial protocol to earn interest on deposits and borrow assets",
+    "logo": "https://icons.llamao.fi/icons/protocols/aave",
+    "chains": [
+      "Ethereum",
+      "Polygon",
+      "Avalanche",
+      "Fantom",
+      "Arbitrum",
+      "OP Mainnet",
+      "Metis",
+      "Base",
+      "Gnosis",
+      "BSC",
+      "Scroll",
+      "ZKsync Era",
+      "Linea",
+      "Celo",
+      "Sonic",
+      "Soneium",
+      "Plasma",
+      "Mantle",
+      "MegaETH",
+      "X Layer",
+      "Monad",
+      "Arc"
+    ],
+    "gecko_id": "aave",
+    "cmcId": "7278",
+    "treasury": "aave.js",
+    "twitter": "aave",
+    "governanceID": [
+      "snapshot:aave.eth",
+      "eip155:1:0xEC568fffba86c094cf06b22134B23074DFE2252c"
+    ],
+    "wrongLiquidity": true,
+    "github": [
+      "aave",
+      "aave-dao"
+    ],
+    "stablecoins": [
+      "gho"
+    ],
+    "symbol": "AAVE",
+    "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+    "linkedProtocols": [
+      "Aave",
+      "Aave V2",
+      "Aave V3",
+      "Aave Arc",
+      "Aave V4"
+    ],
+    "childProtocols": [
+      {
+        "name": "Aave V2",
+        "defillamaId": "111",
+        "displayName": "Aave V2",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/aave.ts",
+        "methodology": {
+          "UserFees": "Interest paid by borrowers",
+          "Fees": "Include borrow interest, flashloan fee, liquidation fee and penalty paid by borrowers.",
+          "Revenue": "Amount of fees go to Aave treasury.",
+          "ProtocolRevenue": "Amount of fees go to Aave treasury.",
+          "SupplySideRevenue": "Amount of fees distributed to suppliers."
+        },
+        "defaultChartView": null,
+        "breakdownMethodology": {
+          "Fees": {
+            "Borrow Interest": "All interest paid by borrowers from all markets (excluding GHO).",
+            "Borrow Interest GHO": "All interest paid by borrowers from GHO only.",
+            "Liquidation Fees": "Fees from liquidation penalty and bonuses.",
+            "Flashloan Fees": "Flashloan fees paid by flashloan borrowers and executors."
+          },
+          "Revenue": {
+            "Borrow Interest": "A portion of interest paid by borrowers from all markets (excluding GHO).",
+            "Borrow Interest GHO": "All 100% interest paid by GHO borrowers.",
+            "Liquidation Fees": "A portion of fees from liquidation penalty and bonuses.",
+            "Flashloan Fees": "A portion of fees paid by flashloan borrowers and executors."
+          },
+          "SupplySideRevenue": {
+            "Borrow Interest": "Amount of interest distributed to lenders from all markets (excluding GHO).",
+            "Borrow Interest GHO": "No supply side revenue for lenders on GHO market.",
+            "Liquidation Fees": "Fees from liquidation penalty and bonuses are distributed to lenders.",
+            "Flashloan Fees": "Flashloan fees paid by flashloan borrowers and executors are distributed to lenders."
+          },
+          "ProtocolRevenue": {
+            "Borrow Interest": "Amount of interest distributed to lenders from all markets (excluding GHO) are collected by Aave treasury.",
+            "Borrow Interest GHO": "All interest paid on GHO market are collected by Aave treasury.",
+            "Liquidation Fees": "A portion of fees from liquidation penalty and bonuses are colected by Aave treasury.",
+            "Flashloan Fees": "A portion of fees paid by flashloan borrowers and executors are collected by Aave treasury."
+          }
+        },
+        "unknownBreakdownMethodology": null
+      },
+      {
+        "name": "Aave V3",
+        "defillamaId": "1599",
+        "displayName": "Aave V3",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/aave-v3.ts",
+        "methodology": {
+          "UserFees": "Interest paid by borrowers",
+          "Fees": "Include borrow interest, flashloan fee, liquidation fee, penalty paid by borrowers, swap fees from the Aave frontend (Paraswap, then CoW Swap), Chainlink SVR (MEV recapture from Ethereum liquidations; on Base and Arbitrum it is part of the liquidation bonus already counted), and GHO Stability Module swap fees on Ethereum, Arbitrum, Plasma and Monad.",
+          "Revenue": "Amount of fees go to Aave treasury.",
+          "ProtocolRevenue": "Amount of fees go to Aave treasury.",
+          "SupplySideRevenue": "Amount of fees distributed to suppliers.",
+          "HoldersRevenue": "Aave starts buy back AAVE tokens using Aave Treasury after 9th April 2025."
+        },
+        "defaultChartView": null,
+        "breakdownMethodology": {
+          "Fees": {
+            "Borrow Interest": "All interest paid by borrowers from all markets (excluding GHO).",
+            "Borrow Interest GHO": "Interest paid by GHO borrowers in the Core market, and in the Prime and Horizon markets the part of GHO supplier interest earned by the Aave DAO GHO facilitators (GhoDirectMinter) that supply GHO there.",
+            "Liquidation Fees": "Fees from liquidation penalty and bonuses.",
+            "Flashloan Fees": "Flashloan fees paid by flashloan borrowers and executors.",
+            "Paraswap Partner Fees": "Swap fees share from Paraswap from users by using Aave frontend.",
+            "CowSwap Partner Fees": "Partner fee on swaps made through CoW Swap from the Aave frontend, paid weekly by CoW Protocol to the Aave Collector since 23 April 2026.",
+            "Chainlink SVR": "MEV recapture from Aave V3 Ethereum liquidations via Chainlink Smart Value Recapture infrastructure (Flashbots MEV-Share). 100% of recaptured value is forwarded to the Aave Collector. Available from April 2025.",
+            "GSM Swap Fees": "GHO fee charged on each swap between GHO and USDC or USDT (or their Aave waToken wrappers) in the GHO Stability Modules on Ethereum, Arbitrum, Plasma and Monad, counted when the swap happens.",
+            "Borrow Interest GSM": "Supplier interest on the USDC and USDT that the GHO Stability Modules hold as Aave waTokens: in the Ethereum Core market since 17 March 2025, on Plasma since 9 March 2026, on Monad since 2 September 2026 and on Arbitrum since 16 September 2026."
+          },
+          "Revenue": {
+            "Borrow Interest": "A portion of interest paid by borrowers from all markets (excluding GHO).",
+            "Borrow Interest GHO": "100% of GHO interest in the Core market, and the GHO supplier interest earned by the Aave DAO GHO facilitators in the Prime and Horizon markets.",
+            "Liquidation Fees": "A portion of fees from liquidation penalty and bonuses.",
+            "Flashloan Fees": "A portion of fees paid by flashloan borrowers and executors.",
+            "Paraswap Partner Fees": "Swap fees share from Paraswap from users by using Aave frontend.",
+            "CowSwap Partner Fees": "All of the CoW Swap partner fee from the Aave frontend is paid to the Aave Collector.",
+            "Chainlink SVR": "100% of MEV recapture from Aave V3 Ethereum liquidations accrues to the Aave Collector. On Base and Arbitrum, 65% of the winning Chainlink SVR auction bids in Aave liquidations, counted at the liquidation.",
+            "GSM Swap Fees": "All GHO Stability Module swap fees accrue to the Aave Collector, the GSM GHO treasury.",
+            "Borrow Interest GSM": "All interest on the USDC and USDT waTokens held by the GHO Stability Modules, which the modules turn into GHO fees for the Aave Collector."
+          },
+          "SupplySideRevenue": {
+            "Borrow Interest": "Amount of interest distributed to lenders from all markets (excluding GHO).",
+            "Borrow Interest GHO": "No supply side revenue for lenders on GHO market, nor on the GHO supplied by the Aave DAO GHO facilitators in the Prime and Horizon markets.",
+            "Liquidation Fees": "Liquidation bonuses kept by liquidators, less the share of their Chainlink SVR bids on Base and Arbitrum that goes to the Aave Collector.",
+            "Flashloan Fees": "Flashloan fees paid by flashloan borrowers and executors are distributed to lenders.",
+            "Borrow Interest GSM": "No supply side revenue on the USDC and USDT waTokens held by the GHO Stability Modules."
+          },
+          "ProtocolRevenue": {
+            "Borrow Interest": "Amount of interest distributed to lenders from all markets (excluding GHO) are collected by Aave treasury.",
+            "Borrow Interest GHO": "All interest paid on the Core GHO market, and the GHO supplier interest earned by the Aave DAO GHO facilitators in the Prime and Horizon markets, are collected by Aave treasury.",
+            "Liquidation Fees": "A portion of fees from liquidation penalty and bonuses are colected by Aave treasury.",
+            "Flashloan Fees": "A portion of fees paid by flashloan borrowers and executors are collected by Aave treasury.",
+            "Paraswap Partner Fees": "Swap fees share from Paraswap from users by using Aave frontend.",
+            "CowSwap Partner Fees": "All of the CoW Swap partner fee from the Aave frontend is paid to the Aave Collector.",
+            "Chainlink SVR": "100% of MEV recapture from Aave V3 Ethereum liquidations accrues to the Aave Collector. On Base and Arbitrum, 65% of the winning Chainlink SVR auction bids in Aave liquidations, counted at the liquidation.",
+            "GSM Swap Fees": "All GHO Stability Module swap fees accrue to the Aave Collector, the GSM GHO treasury.",
+            "Borrow Interest GSM": "All interest on the USDC and USDT waTokens held by the GHO Stability Modules, which the modules turn into GHO fees for the Aave Collector."
+          },
+          "HoldersRevenue": {
+            "Token Buy Back": "Aave starts buy back AAVE tokens using Aave Treasury after 9th April 2025. They bought daily basic, but there are days they didn't."
+          }
+        },
+        "unknownBreakdownMethodology": null
+      },
+      {
+        "name": "Aave Arc",
+        "defillamaId": "1839",
+        "displayName": "Aave Arc",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/aave.ts",
+        "methodology": {
+          "UserFees": "Interest paid by borrowers",
+          "Fees": "Interest paid by borrowers",
+          "Revenue": "Percentage of interest going to treasury",
+          "ProtocolRevenue": "Percentage of interest going to treasury",
+          "SupplySideRevenue": "Interest paid to lenders"
+        },
+        "defaultChartView": null,
+        "breakdownMethodology": null,
+        "unknownBreakdownMethodology": null
+      },
+      {
+        "name": "Aave V4",
+        "defillamaId": "7594",
+        "displayName": "Aave V4",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/aave-v4.ts",
+        "methodology": {
+          "UserFees": "Interest paid by borrowers",
+          "Fees": "Borrow interest paid by borrowers plus protocol share of liquidation bonuses.",
+          "Revenue": "Protocol share of borrow interest plus protocol share of liquidation bonuses, excluding the 50% that goes to Sentora on the hub it curates.",
+          "ProtocolRevenue": "Protocol share of borrow interest plus protocol share of liquidation bonuses, excluding the 50% that goes to Sentora on the hub it curates.",
+          "SupplySideRevenue": "Interest distributed to depositors after protocol fee, liquidation bonuses received by liquidators, and the 50% of protocol fees that goes to Sentora on the hub it curates.",
+          "HoldersRevenue": "No revenue shared to AAVE holders."
+        },
+        "defaultChartView": null,
+        "breakdownMethodology": {
+          "Fees": {
+            "Borrow Interest": "All interest paid by borrowers across all Hub assets.",
+            "Liquidation Fees": "Liquidation bonuses paid by borrowers."
+          },
+          "Revenue": {
+            "Borrow Interest": "Protocol share of borrow interest, after the curator share on the Sentora hub.",
+            "Liquidation Fees": "Protocol share of liquidation bonuses, after the curator share on the Sentora hub."
+          },
+          "SupplySideRevenue": {
+            "Borrow Interest": "Interest distributed to depositors after protocol fee.",
+            "Liquidation Fees": "Liquidation bonuses received by liquidators.",
+            "Curators Fees": "Sentora's 50% of the protocol fees (borrow interest and liquidations) on the Sentora hub."
+          },
+          "ProtocolRevenue": {
+            "Borrow Interest": "Protocol share of borrow interest, after the curator share on the Sentora hub.",
+            "Liquidation Fees": "Protocol share of liquidation bonuses, after the curator share on the Sentora hub."
+          }
+        },
+        "unknownBreakdownMethodology": null
+      }
+    ],
+    "hasLabelBreakdown": true,
+    "defillamaId": "parent#aave",
+    "displayName": "Aave",
+    "module": null,
+    "category": null,
+    "methodologyURL": null,
+    "methodology": null,
+    "forkedFrom": null,
+    "audits": null,
+    "audit_links": null,
+    "parentProtocol": null,
+    "previousNames": null,
+    "defaultChartView": null,
+    "doublecounted": null,
+    "breakdownMethodology": null,
+    "unknownBreakdownMethodology": null,
+    "slug": "aave",
+    "protocolType": "protocol",
+    "total24h": 4007410,
+    "total48hto24h": 20883054,
+    "total7d": 51601865,
+    "total30d": 85419566,
+    "total1y": "621073573.26",
+    "annualized1y": "621073573.26",
+    "totalAllTime": "2428856332.26",
+    "totalDataChart": [
+      [
+        1793145600,
+        1339347
+      ],
+      [
+        1793232000,
+        1402426
+      ],
+      [
+        1793318400,
+        2028544
+      ],
+      [
+        1793404800,
+        1364601
+      ],
+      [
+        1793491200,
+        1203627
+      ],
+      [
+        1793577600,
+        1197110
+      ],
+      [
+        1793664000,
+        1374455
+      ],
+      [
+        1793750400,
+        2473378
+      ],
+      [
+        1793836800,
+        1327589
+      ],
+      [
+        1793923200,
+        1186644
+      ],
+      [
+        1794009600,
+        1174964
+      ],
+      [
+        1794096000,
+        1690691
+      ],
+      [
+        1794182400,
+        1332219
+      ],
+      [
+        1794268800,
+        1452374
+      ],
+      [
+        1794355200,
+        1254078
+      ],
+      [
+        1794441600,
+        1373949
+      ],
+      [
+        1794528000,
+        2208735
+      ],
+      [
+        1794614400,
+        2307990
+      ],
+      [
+        1794700800,
+        1370019
+      ],
+      [
+        1794787200,
+        1207845
+      ],
+      [
+        1794873600,
+        1266575
+      ],
+      [
+        1794960000,
+        1385350
+      ],
+      [
+        1795046400,
+        1498063
+      ],
+      [
+        1795132800,
+        2383703
+      ],
+      [
+        1795219200,
+        2693677
+      ],
+      [
+        1795305600,
+        1102430
+      ],
+      [
+        1795392000,
+        1060958
+      ],
+      [
+        1795478400,
+        1083073
+      ],
+      [
+        1795564800,
+        1222730
+      ],
+      [
+        1795651200,
+        1433778
+      ],
+      [
+        1795737600,
+        1109541
+      ],
+      [
+        1795824000,
+        1104102
+      ],
+      [
+        1795910400,
+        1100857
+      ],
+      [
+        1795996800,
+        1130210
+      ],
+      [
+        1796083200,
+        1171595
+      ],
+      [
+        1796169600,
+        3064573
+      ],
+      [
+        1796256000,
+        6041288
+      ],
+      [
+        1796342400,
+        15303735
+      ],
+      [
+        1796428800,
+        20883054
+      ],
+      [
+        1796515200,
+        4007410
+      ]
+    ],
+    "change_1d": "-80.81",
+    "chainBreakdown": {
+      "Ethereum": {
+        "total24h": 3823347,
+        "total48hto24h": 19508460,
+        "totalLastFullDay": 3823347,
+        "total7d": 45722751,
+        "total14dto7d": 6612871,
+        "total30d": 72572014,
+        "total60dto30d": "30498639.89",
+        "total1y": "488061324.15",
+        "total7DaysAgo": 888954,
+        "total30DaysAgo": 914269,
+        "totalAllTime": "2040551854.15",
+        "average1y": "1337154.312739726",
+        "monthlyAverage1y": "40702977.279797256",
+        "change_1d": "-80.4",
+        "change_7d": "330.1",
+        "change_1m": "318.19",
+        "change_7dover7d": "591.42",
+        "change_30dover30d": "137.95"
+      },
+      "Avalanche": {
+        "total24h": "30048.739999999998",
+        "total48hto24h": 159091,
+        "totalLastFullDay": "30048.739999999998",
+        "total7d": "691946.74",
+        "total14dto7d": "209559.6",
+        "total30d": "1540968.99",
+        "total60dto30d": "722307.67",
+        "total1y": "11414114.16",
+        "total7DaysAgo": "28584.2",
+        "total30DaysAgo": 26983,
+        "totalAllTime": "94014107.15999998",
+        "average1y": "31271.545643835616",
+        "monthlyAverage1y": "951905.8493983562",
+        "change_1d": "-81.11",
+        "change_7d": "5.12",
+        "change_1m": "11.36",
+        "change_7dover7d": "230.19",
+        "change_30dover30d": "113.34"
+      },
+      "Polygon": {
+        "total24h": 5330,
+        "total48hto24h": 362852,
+        "totalLastFullDay": 5330,
+        "total7d": 856350,
+        "total14dto7d": 66470,
+        "total30d": 1228842,
+        "total60dto30d": 325693,
+        "total1y": 5893195,
+        "total7DaysAgo": 9679,
+        "total30DaysAgo": 10925,
+        "totalAllTime": 32737898,
+        "average1y": "16145.739726027397",
+        "monthlyAverage1y": "491476.317260274",
+        "change_1d": "-98.53",
+        "change_7d": "-44.93",
+        "change_1m": "-51.21",
+        "change_7dover7d": "1188.33",
+        "change_30dover30d": "277.3"
+      },
+      "MegaETH": {
+        "total24h": 108,
+        "total48hto24h": "75.16",
+        "totalLastFullDay": 108,
+        "total7d": "813.31",
+        "total14dto7d": "456.42999999999995",
+        "total30d": "7175.5599999999995",
+        "total60dto30d": 31339,
+        "total1y": "2169139.5599999996",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 180,
+        "totalAllTime": "2169139.5599999996",
+        "average1y": "5942.84810958904",
+        "monthlyAverage1y": "180900.29645589038",
+        "change_1d": "43.69",
+        "change_1m": -40,
+        "change_7dover7d": "78.19",
+        "change_30dover30d": "-77.1"
+      },
+      "Celo": {
+        "total24h": "9.38",
+        "total48hto24h": 349,
+        "totalLastFullDay": "9.38",
+        "total7d": "1714.38",
+        "total14dto7d": "123.42",
+        "total30d": "2225.63",
+        "total60dto30d": "1079.69",
+        "total1y": "158724.88000000015",
+        "total7DaysAgo": "16.51",
+        "total30DaysAgo": "26.75",
+        "totalAllTime": "280016.8799999999",
+        "average1y": "434.86268493150726",
+        "monthlyAverage1y": "13237.220129315081",
+        "change_1d": "-97.31",
+        "change_7d": "-43.19",
+        "change_1m": "-64.93",
+        "change_7dover7d": "1289.06",
+        "change_30dover30d": "106.14"
+      },
+      "Sonic": {
+        "total24h": 649,
+        "total48hto24h": 1277,
+        "totalLastFullDay": 649,
+        "total7d": 5825,
+        "total14dto7d": 4069,
+        "total30d": 21955,
+        "total60dto30d": 19890,
+        "total1y": 420645,
+        "total7DaysAgo": 568,
+        "total30DaysAgo": 792,
+        "totalAllTime": 2389799,
+        "average1y": "1152.4520547945206",
+        "monthlyAverage1y": "35080.64054794521",
+        "change_1d": "-49.18",
+        "change_7d": "14.26",
+        "change_1m": "-18.06",
+        "change_7dover7d": "43.16",
+        "change_30dover30d": "10.38"
+      },
+      "OP Mainnet": {
+        "total24h": 1429,
+        "total48hto24h": 29806,
+        "totalLastFullDay": 1429,
+        "total7d": 101722,
+        "total14dto7d": 13002,
+        "total30d": 188388,
+        "total60dto30d": 89855,
+        "total1y": 1456361,
+        "total7DaysAgo": 1843,
+        "total30DaysAgo": 3177,
+        "totalAllTime": 12888428,
+        "average1y": "3990.0301369863014",
+        "monthlyAverage1y": "121456.51736986302",
+        "change_1d": "-95.21",
+        "change_7d": "-22.46",
+        "change_1m": "-55.02",
+        "change_7dover7d": "682.36",
+        "change_30dover30d": "109.66"
+      },
+      "Monad": {
+        "total24h": 22814,
+        "total48hto24h": 25651,
+        "totalLastFullDay": 22814,
+        "total7d": 171128,
+        "total14dto7d": 165511,
+        "total30d": 832833,
+        "total60dto30d": 1248188,
+        "total1y": 4773025,
+        "total7DaysAgo": 23015,
+        "total30DaysAgo": 35157,
+        "totalAllTime": 4773025,
+        "average1y": "13076.780821917808",
+        "monthlyAverage1y": "398057.2082191781",
+        "change_1d": "-11.06",
+        "change_7d": "-0.87",
+        "change_1m": "-35.11",
+        "change_7dover7d": "3.39",
+        "change_30dover30d": "-33.28"
+      },
+      "ZKsync Era": {
+        "total24h": "67.67",
+        "total48hto24h": 440,
+        "totalLastFullDay": "67.67",
+        "total7d": "2368.67",
+        "total14dto7d": "242.31999999999996",
+        "total30d": "7397.139999999999",
+        "total60dto30d": "2575.7",
+        "total1y": "49995.079999999994",
+        "total7DaysAgo": "46.82",
+        "total30DaysAgo": 153,
+        "totalAllTime": "514118.94000000035",
+        "average1y": "136.9728219178082",
+        "monthlyAverage1y": "4169.452699178082",
+        "change_1d": "-84.62",
+        "change_7d": "44.53",
+        "change_1m": "-55.77",
+        "change_7dover7d": "877.5",
+        "change_30dover30d": "187.19"
+      },
+      "X Layer": {
+        "total24h": 8935,
+        "total48hto24h": 8653,
+        "totalLastFullDay": 8935,
+        "total7d": 65189,
+        "total14dto7d": 51268,
+        "total30d": 248331,
+        "total60dto30d": 134542,
+        "total1y": "710655.29",
+        "total7DaysAgo": 8378,
+        "total30DaysAgo": 4841,
+        "totalAllTime": "710655.29",
+        "average1y": "1947.000794520548",
+        "monthlyAverage1y": "59266.70418520548",
+        "change_1d": "3.26",
+        "change_7d": "6.65",
+        "change_1m": "84.57",
+        "change_7dover7d": "27.15",
+        "change_30dover30d": "84.58"
+      },
+      "Metis": {
+        "total24h": "3.52",
+        "total48hto24h": 150,
+        "totalLastFullDay": "3.52",
+        "total7d": "340.84999999999997",
+        "total14dto7d": "30.179999999999996",
+        "total30d": "440.46999999999997",
+        "total60dto30d": "172.31000000000006",
+        "total1y": "21223.749999999985",
+        "total7DaysAgo": "4.31",
+        "total30DaysAgo": "4.32",
+        "totalAllTime": "265883.7500000006",
+        "average1y": "58.14726027397256",
+        "monthlyAverage1y": "1770.0026027397248",
+        "change_1d": "-97.65",
+        "change_7d": "-18.33",
+        "change_1m": "-18.52",
+        "change_7dover7d": "1029.39",
+        "change_30dover30d": "155.63"
+      },
+      "Soneium": {
+        "total24h": "2.23",
+        "total48hto24h": 198,
+        "totalLastFullDay": "2.23",
+        "total7d": "662.38",
+        "total14dto7d": "41.06",
+        "total30d": "857.96",
+        "total60dto30d": "205.44000000000003",
+        "total1y": "3144.88",
+        "total7DaysAgo": "5.7",
+        "total30DaysAgo": "6.31",
+        "totalAllTime": "3144.88",
+        "average1y": "8.616109589041097",
+        "monthlyAverage1y": "262.27437589041097",
+        "change_1d": "-98.87",
+        "change_7d": "-60.88",
+        "change_1m": "-64.66",
+        "change_7dover7d": "1513.2",
+        "change_30dover30d": "317.62"
+      },
+      "Plasma": {
+        "total24h": 49777,
+        "total48hto24h": 52082,
+        "totalLastFullDay": 49777,
+        "total7d": 365651,
+        "total14dto7d": 357232,
+        "total30d": 2006361,
+        "total60dto30d": 2987030,
+        "total1y": 49778280,
+        "total7DaysAgo": 52628,
+        "total30DaysAgo": 88600,
+        "totalAllTime": 69275236,
+        "average1y": "136378.84931506848",
+        "monthlyAverage1y": "4151372.1731506847",
+        "change_1d": "-4.43",
+        "change_7d": "-5.42",
+        "change_1m": "-43.82",
+        "change_7dover7d": "2.36",
+        "change_30dover30d": "-32.83"
+      },
+      "Fantom": {
+        "total24h": 0,
+        "total48hto24h": 0,
+        "totalLastFullDay": 0,
+        "total7d": 0,
+        "total14dto7d": "4.24",
+        "total30d": "4.24",
+        "total60dto30d": 0,
+        "total1y": "47.32",
+        "total7DaysAgo": 0,
+        "total30DaysAgo": 0,
+        "totalAllTime": "66379.32",
+        "average1y": "0.12964383561643836",
+        "monthlyAverage1y": "3.946358356164384",
+        "change_7dover7d": -100
+      },
+      "Scroll": {
+        "total24h": "34.83",
+        "total48hto24h": 462,
+        "totalLastFullDay": "34.83",
+        "total7d": "2021.6",
+        "total14dto7d": "491.47",
+        "total30d": "3457.85",
+        "total60dto30d": "1700.16",
+        "total1y": "77624.38999999998",
+        "total7DaysAgo": "82.51",
+        "total30DaysAgo": "50.89",
+        "totalAllTime": "4217373.389999997",
+        "average1y": "212.66956164383558",
+        "monthlyAverage1y": "6473.661456438355",
+        "change_1d": "-92.46",
+        "change_7d": "-57.79",
+        "change_1m": "-31.56",
+        "change_7dover7d": "311.34",
+        "change_30dover30d": "103.38"
+      },
+      "BSC": {
+        "total24h": 4050,
+        "total48hto24h": 56614,
+        "totalLastFullDay": 4050,
+        "total7d": 770795,
+        "total14dto7d": 45037,
+        "total30d": 1152012,
+        "total60dto30d": 244047,
+        "total1y": 4085721,
+        "total7DaysAgo": 6028,
+        "total30DaysAgo": 8493,
+        "totalAllTime": 15419427,
+        "average1y": "11193.756164383562",
+        "monthlyAverage1y": "340737.9376438356",
+        "change_1d": "-92.85",
+        "change_7d": "-32.81",
+        "change_1m": "-52.31",
+        "change_7dover7d": "1611.47",
+        "change_30dover30d": "372.05"
+      },
+      "Mantle": {
+        "total24h": 6888,
+        "total48hto24h": 6212,
+        "totalLastFullDay": 6888,
+        "total7d": 27176,
+        "total14dto7d": 18317,
+        "total30d": 200938,
+        "total60dto30d": 480804,
+        "total1y": 7015612,
+        "total7DaysAgo": 2212,
+        "total30DaysAgo": 13706,
+        "totalAllTime": 7015612,
+        "average1y": "19220.854794520546",
+        "monthlyAverage1y": "585082.8199452055",
+        "change_1d": "10.88",
+        "change_7d": "211.39",
+        "change_1m": "-49.74",
+        "change_7dover7d": "48.36",
+        "change_30dover30d": "-58.21"
+      },
+      "Gnosis": {
+        "total24h": 1653,
+        "total48hto24h": 4886,
+        "totalLastFullDay": 1653,
+        "total7d": 24989,
+        "total14dto7d": 11583,
+        "total30d": 63360,
+        "total60dto30d": 46981,
+        "total1y": 1013843,
+        "total7DaysAgo": 1594,
+        "total30DaysAgo": 1608,
+        "totalAllTime": 3724538,
+        "average1y": "2777.6520547945206",
+        "monthlyAverage1y": "84551.72854794521",
+        "change_1d": "-66.17",
+        "change_7d": "3.7",
+        "change_1m": "2.8",
+        "change_7dover7d": "115.74",
+        "change_30dover30d": "34.86"
+      },
+      "Arbitrum": {
+        "total24h": 23212,
+        "total48hto24h": 365310,
+        "totalLastFullDay": 23212,
+        "total7d": 1518687,
+        "total14dto7d": 252890,
+        "total30d": 2619347,
+        "total60dto30d": 943183,
+        "total1y": 24369164,
+        "total7DaysAgo": 35142,
+        "total30DaysAgo": 30862,
+        "totalAllTime": 82943818,
+        "average1y": "66764.83287671233",
+        "monthlyAverage1y": "2032321.5127671235",
+        "change_1d": "-93.65",
+        "change_7d": "-33.95",
+        "change_1m": "-24.79",
+        "change_7dover7d": "500.53",
+        "change_30dover30d": "177.71"
+      },
+      "Base": {
+        "total24h": 25346,
+        "total48hto24h": 293901,
+        "totalLastFullDay": 25346,
+        "total7d": 1212414,
+        "total14dto7d": 236597,
+        "total30d": 2385539,
+        "total60dto30d": "1173581.6400000001",
+        "total1y": "18044637.689999998",
+        "total7DaysAgo": 32058,
+        "total30DaysAgo": 37196,
+        "totalAllTime": "45910154.69",
+        "average1y": "49437.36353424657",
+        "monthlyAverage1y": "1504873.3459824657",
+        "change_1d": "-91.38",
+        "change_7d": "-20.94",
+        "change_1m": "-31.86",
+        "change_7dover7d": "412.44",
+        "change_30dover30d": "103.27"
+      },
+      "Linea": {
+        "total24h": 194,
+        "total48hto24h": 2846,
+        "totalLastFullDay": 194,
+        "total7d": 9935,
+        "total14dto7d": 3198,
+        "total30d": 22641,
+        "total60dto30d": 16436,
+        "total1y": 872459,
+        "total7DaysAgo": 495,
+        "total30DaysAgo": 574,
+        "totalAllTime": 8301086,
+        "average1y": "2390.2986301369865",
+        "monthlyAverage1y": "72760.69030136988",
+        "change_1d": "-93.18",
+        "change_7d": "-60.81",
+        "change_1m": "-66.2",
+        "change_7dover7d": "210.66",
+        "change_30dover30d": "37.75"
+      },
+      "Arc": {
+        "total24h": 3511,
+        "total48hto24h": 3742,
+        "totalLastFullDay": 3511,
+        "total7d": 49387,
+        "total14dto7d": 66047,
+        "total30d": 314477,
+        "total60dto30d": 314730,
+        "total1y": "684620.5700000001",
+        "total7DaysAgo": 9523,
+        "total30DaysAgo": 9039,
+        "totalAllTime": "684620.5700000001",
+        "average1y": "1875.6727945205482",
+        "monthlyAverage1y": "57095.47986520549",
+        "change_1d": "-6.17",
+        "change_7d": "-63.13",
+        "change_1m": "-61.16",
+        "change_7dover7d": "-25.22",
+        "change_30dover30d": "-0.08"
+      }
+    }
+  },
+  "provenance": {
+    "provider": "defillama",
+    "endpoint": "GET /summary/fees/aave",
+    "fetched_at": "2026-12-07T01:08:53.103459Z",
+    "explorer_url": null
+  },
+  "request": {
+    "path": "/summary/fees/aave",
+    "params": {}
+  },
+  "capture_note": "Excerpt of actual response; lists trimmed for offline normalization; never an HTTP simulation."
+}

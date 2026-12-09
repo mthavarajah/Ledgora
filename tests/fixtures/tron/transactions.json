@@ -1,0 +1,248 @@
+{
+  "data": {
+    "normalAddressInfo": {
+      "TKWfr8GkojPyJwphVqPZypDTMF2sVDxDrA": {
+        "risk": false
+      },
+      "TXoLvJHgffFipMGn1RdREejRKtTcAVpQRv": {
+        "risk": false
+      },
+      "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5": {
+        "risk": false
+      },
+      "TD2i2B6yK6v236hwPp3z2ru7oqWRVLJAHN": {
+        "risk": false
+      }
+    },
+    "total": 10000,
+    "rangeTotal": 120582,
+    "data": [
+      {
+        "block": 88639830,
+        "hash": "1b06c95f25ed4fc07cc2d17f64d7f7ccd331ba95ecd663e754f0a33452fcb31e",
+        "timestamp": 1796594001000,
+        "ownerAddress": "TKWfr8GkojPyJwphVqPZypDTMF2sVDxDrA",
+        "toAddressList": [
+          "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5"
+        ],
+        "toAddress": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+        "contractType": 31,
+        "confirmed": true,
+        "revert": false,
+        "contractData": {
+          "data": "a9059cbb000000000000000000000000ddbe16bdfdeb8a548d096fb22793aef7458eecbf00000000000000000000000000000000000000000000128c9dd2983a42214c00",
+          "owner_address": "TKWfr8GkojPyJwphVqPZypDTMF2sVDxDrA",
+          "contract_address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5"
+        },
+        "SmartCalls": "",
+        "Events": "",
+        "id": "",
+        "data": "",
+        "dataHex": "",
+        "fee": "",
+        "contractRet": "SUCCESS",
+        "result": "SUCCESS",
+        "amount": "0",
+        "cheatStatus": false,
+        "noteLevel": 2,
+        "cost": {
+          "net_fee": 0,
+          "energy_penalty_total": 0,
+          "energy_usage": 28703,
+          "date_created": 1796594001,
+          "fee": 0,
+          "energy_fee": 0,
+          "energy_usage_total": 28703,
+          "origin_energy_usage": 0,
+          "net_usage": 345
+        },
+        "tokenInfo": {
+          "tokenId": "_",
+          "tokenAbbr": "trx",
+          "tokenName": "trx",
+          "tokenDecimal": 6,
+          "tokenCanShow": 1,
+          "tokenType": "trc10",
+          "tokenLogo": "https://static.tronscan.org/production/logo/trx.png",
+          "tokenLevel": "2",
+          "vip": true
+        },
+        "tokenType": "trc10",
+        "toAddressTag": "Staked TRX Token",
+        "trigger_info": {
+          "method": "transfer(address _recipient,uint256 _amount)",
+          "data": "a9059cbb000000000000000000000000ddbe16bdfdeb8a548d096fb22793aef7458eecbf00000000000000000000000000000000000000000000128c9dd2983a42214c00",
+          "parameter": {
+            "_recipient": "TWBg44HSyuaw36eCxMtZnX3FS765wn3bzT",
+            "_amount": "87596513181358000000000"
+          },
+          "methodId": "a9059cbb",
+          "methodName": "transfer",
+          "contract_address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+          "call_value": 0
+        },
+        "riskTransaction": false
+      },
+      {
+        "block": 88638964,
+        "hash": "c71440c48f2f11198db170e6e9428e898fae6c40d98be762f75518131e08e225",
+        "timestamp": 1796591403000,
+        "ownerAddress": "TXoLvJHgffFipMGn1RdREejRKtTcAVpQRv",
+        "toAddressList": [
+          "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5"
+        ],
+        "toAddress": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+        "contractType": 31,
+        "confirmed": true,
+        "revert": false,
+        "contractData": {
+          "data": "c377303c",
+          "owner_address": "TXoLvJHgffFipMGn1RdREejRKtTcAVpQRv",
+          "contract_address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5"
+        },
+        "SmartCalls": "",
+        "Events": "",
+        "id": "",
+        "data": "",
+        "dataHex": "",
+        "fee": "",
+        "contractRet": "SUCCESS",
+        "result": "SUCCESS",
+        "amount": "0",
+        "cheatStatus": false,
+        "noteLevel": 2,
+        "cost": {
+          "net_fee": 0,
+          "energy_penalty_total": 0,
+          "energy_usage": 122493,
+          "date_created": 1796591403,
+          "fee": 0,
+          "energy_fee": 0,
+          "energy_usage_total": 122493,
+          "origin_energy_usage": 0,
+          "net_usage": 280
+        },
+        "tokenInfo": {
+          "tokenId": "_",
+          "tokenAbbr": "trx",
+          "tokenName": "trx",
+          "tokenDecimal": 6,
+          "tokenCanShow": 1,
+          "tokenType": "trc10",
+          "tokenLogo": "https://static.tronscan.org/production/logo/trx.png",
+          "tokenLevel": "2",
+          "vip": true
+        },
+        "tokenType": "trc10",
+        "toAddressTag": "Staked TRX Token",
+        "trigger_info": {
+          "method": "unfreezeBalance()",
+          "data": "c377303c",
+          "parameter": {},
+          "methodId": "c377303c",
+          "methodName": "unfreezeBalance",
+          "contract_address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+          "call_value": 0
+        },
+        "riskTransaction": false
+      },
+      {
+        "block": 88638550,
+        "hash": "9989c86a92e690846d99b20adda2d248fa9d6315dc5c2ba82918a331cc69586f",
+        "timestamp": 1796590161000,
+        "ownerAddress": "TD2i2B6yK6v236hwPp3z2ru7oqWRVLJAHN",
+        "toAddressList": [
+          "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5"
+        ],
+        "toAddress": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+        "contractType": 31,
+        "confirmed": true,
+        "revert": false,
+        "contractData": {
+          "data": "2e1a7d4d000000000000000000000000000000000000000000000018565aa6bbdd7c3400",
+          "owner_address": "TD2i2B6yK6v236hwPp3z2ru7oqWRVLJAHN",
+          "contract_address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5"
+        },
+        "SmartCalls": "",
+        "Events": "",
+        "id": "",
+        "data": "",
+        "dataHex": "",
+        "fee": "",
+        "contractRet": "OUT_OF_ENERGY",
+        "result": "FAIL",
+        "amount": "0",
+        "cheatStatus": false,
+        "noteLevel": 2,
+        "cost": {
+          "net_fee": 0,
+          "energy_penalty_total": 0,
+          "energy_usage": 0,
+          "date_created": 1796590161,
+          "fee": 0,
+          "energy_fee": 0,
+          "energy_usage_total": 0,
+          "origin_energy_usage": 0,
+          "net_usage": 313
+        },
+        "tokenInfo": {
+          "tokenId": "_",
+          "tokenAbbr": "trx",
+          "tokenName": "trx",
+          "tokenDecimal": 6,
+          "tokenCanShow": 1,
+          "tokenType": "trc10",
+          "tokenLogo": "https://static.tronscan.org/production/logo/trx.png",
+          "tokenLevel": "2",
+          "vip": true
+        },
+        "tokenType": "trc10",
+        "toAddressTag": "Staked TRX Token",
+        "trigger_info": {
+          "method": "withdraw(uint256 tokenAmount)",
+          "data": "2e1a7d4d000000000000000000000000000000000000000000000018565aa6bbdd7c3400",
+          "parameter": {
+            "tokenAmount": "448944326930000000000"
+          },
+          "methodId": "2e1a7d4d",
+          "methodName": "withdraw",
+          "contract_address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+          "call_value": 0
+        },
+        "riskTransaction": false
+      }
+    ],
+    "wholeChainTxCount": 16468295123,
+    "contractMap": {
+      "TKWfr8GkojPyJwphVqPZypDTMF2sVDxDrA": false,
+      "TXoLvJHgffFipMGn1RdREejRKtTcAVpQRv": false,
+      "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5": true,
+      "TD2i2B6yK6v236hwPp3z2ru7oqWRVLJAHN": false
+    },
+    "contractInfo": {
+      "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5": {
+        "isToken": true,
+        "tag1": "Staked TRX Token",
+        "tag1Url_level": 1,
+        "tag1Url": "justlend.org",
+        "name": "STRXProxy",
+        "risk": false,
+        "publicTagDesc": "The JustLend Staked TRX Contract issues sTRX token and rewards for staked TRX. The assets in the contract are the assets participated by many users and do not belong to a specific entity.",
+        "vip": true,
+        "publicTag": "Staked TRX Token"
+      }
+    }
+  },
+  "request": {
+    "operation": "transactions",
+    "address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+    "limit": 3
+  },
+  "provenance": {
+    "provider": "tronscan",
+    "endpoint": "GET /transaction",
+    "fetched_at": "2026-12-06T23:49:06.749136Z",
+    "explorer_url": null
+  },
+  "capture_note": "Real legacy /transaction address-filter capture; does not verify the later /new/transaction sender-filtered endpoint."
+}

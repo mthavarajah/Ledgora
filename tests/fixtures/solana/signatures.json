@@ -1,0 +1,51 @@
+{
+  "request": {
+    "method": "getSignaturesForAddress",
+    "address": "richxrG4HX8Fb8KaXndpKAB4xcgYe24arFu1hCfcXbV",
+    "limit": 4
+  },
+  "provenance": {
+    "provider": "solana_rpc",
+    "endpoint": "getSignaturesForAddress",
+    "fetched_at": "2026-12-06T18:02:31.232120Z",
+    "explorer_url": null
+  },
+  "data": [
+    {
+      "blockTime": 1796580129,
+      "confirmationStatus": "finalized",
+      "err": null,
+      "memo": null,
+      "signature": "524nS43ZRPrGSqjtSPCzDqdLVh3agTyQCyuqJBBkxs9CqXDxWFbzWhW7H5eSCseq8yYK8pcPj3HtmPPtHu2fo3eh",
+      "slot": 478275365,
+      "transactionIndex": 181
+    },
+    {
+      "blockTime": 1796580097,
+      "confirmationStatus": "finalized",
+      "err": null,
+      "memo": null,
+      "signature": "4BDvGKDcpqwpqmodiNamQ2ffQp8thAgAgvmUehZwf9aVRb7gsz8APKpnw6EfU9N2n2u97dATdGKypXQyishZQ8sT",
+      "slot": 478275217,
+      "transactionIndex": 420
+    },
+    {
+      "blockTime": 1796580049,
+      "confirmationStatus": "finalized",
+      "err": null,
+      "memo": null,
+      "signature": "3g8P7xU4oPKHuG3RJQ4d3p6eYSWgwHYSuVr41GHEd1WBL6vSNzARwNHbAj25BZXr9bUFSrusCXpMmngQYrYrB65",
+      "slot": 478274991,
+      "transactionIndex": 270
+    },
+    {
+      "blockTime": 1796580005,
+      "confirmationStatus": "finalized",
+      "err": null,
+      "memo": null,
+      "signature": "36jkrhV7KiPUYYecmq2dWSHmQEoQHtDEigtvdyL7vDYTEgng4TY3cTH2fqwigP9FyEfcWejeFJ7MdrDgwRwQ1MEM",
+      "slot": 478274787,
+      "transactionIndex": 340
+    }
+  ]
+}

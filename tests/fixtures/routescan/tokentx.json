@@ -1,0 +1,56 @@
+{
+  "data": [
+    {
+      "blockNumber": "102400409",
+      "timeStamp": "1796574412",
+      "hash": "0x8ed29bebc7ee9857e98fd75b28ec34f053edccd7e4da6f6581cf3983bedfabac",
+      "nonce": "562880",
+      "blockHash": "0xf4675a0e51d3f360853cb58428d324d784339f8938ffe146f34570e8b1c15f83",
+      "from": "0x0000000000000000000000000000000000000000",
+      "contractAddress": "0x1ad5d102e269f2f52be892c6296027d5d36e5442",
+      "to": "0xda7889960161f5a260a82386d8644943afac0b32",
+      "value": "2126000000000000000000",
+      "tokenName": "Kitocoin",
+      "tokenSymbol": "KTC",
+      "tokenDecimal": "18",
+      "transactionIndex": "4",
+      "gas": "76334",
+      "gasPrice": "7610000000",
+      "gasUsed": "62852",
+      "cumulativeGasUsed": "1115073",
+      "input": "deprecated",
+      "methodId": "0x40c10f19",
+      "functionName": "mint(address to, uint256 amount)",
+      "confirmations": "16"
+    },
+    {
+      "blockNumber": "102400403",
+      "timeStamp": "1796574408",
+      "hash": "0xeab858d2ff070cf9fc3ee37671509f0c1f171588df63430e662ac61b08c57cfa",
+      "nonce": "24",
+      "blockHash": "0x2d5405870c33c612f079223da04c9de75a0785cb046f5861c670d908b0e7decf",
+      "from": "0x0000000000000000000000000000000000000000",
+      "contractAddress": "0x5d557b07776d12967914379c71a1310e917c7555",
+      "to": "0x94c3b7340a502cf4f47ffbf49da076eddb244577",
+      "value": "819000001",
+      "tokenName": "Aave Avalanche Variable Debt EURC",
+      "tokenSymbol": "variableDebtAvaEURC",
+      "tokenDecimal": "6",
+      "transactionIndex": "0",
+      "gas": "449470",
+      "gasPrice": "9000000000",
+      "gasUsed": "379456",
+      "cumulativeGasUsed": "379456",
+      "input": "deprecated",
+      "methodId": "0xa415bcad",
+      "functionName": "borrow(address asset, uint256 amount, uint256 interestRateMode, uint16 referralCode, address onBehalfOf)",
+      "confirmations": "22"
+    }
+  ],
+  "provenance": {
+    "provider": "routescan",
+    "endpoint": "account/tokentx",
+    "fetched_at": "2026-12-06T16:27:18.072207Z",
+    "explorer_url": null
+  }
+}

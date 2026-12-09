@@ -1,0 +1,328 @@
+{
+  "data": {
+    "id": "parent#lyra",
+    "name": "Derive",
+    "url": "https://app.derive.xyz",
+    "referralUrl": "https://app.derive.xyz?ref=defillama",
+    "description": "Trade options & perps. Earn yield with restaking derivatives.",
+    "logo": "https://icons.llamao.fi/icons/protocols/derive",
+    "gecko_id": "derive",
+    "cmcId": "35014",
+    "chains": [
+      "OP Mainnet",
+      "Arbitrum",
+      "Derive Chain",
+      "Derive V3"
+    ],
+    "twitter": "derivexyz",
+    "governanceID": [
+      "snapshot:lyra.eth"
+    ],
+    "github": [
+      "lyra-finance"
+    ],
+    "treasury": "lyra.js",
+    "symbol": "DRV",
+    "address": "0xb1d1eae60eea9525032a6dcb4c1ce336a1de71be",
+    "linkedProtocols": [
+      "Derive",
+      "Derive V1",
+      "Derive Options",
+      "Derive V3 Options"
+    ],
+    "childProtocols": [
+      {
+        "name": "Derive V1",
+        "defillamaId": "503",
+        "displayName": "Derive V1",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/1e8620166b5772c02e5e68e9dcd2cbb818724d69/dead/options/lyra",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "defaultChartView": null,
+        "breakdownMethodology": null,
+        "unknownBreakdownMethodology": null
+      },
+      {
+        "name": "Derive Options",
+        "defillamaId": "5060",
+        "displayName": "Derive Options",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/c6dbda42d2466dd673b7432a4ff16dc38d1132e1/options/lyra-v2",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue"
+        },
+        "defaultChartView": null,
+        "breakdownMethodology": null,
+        "unknownBreakdownMethodology": null
+      },
+      {
+        "name": "Derive V3 Options",
+        "defillamaId": "8931",
+        "displayName": "Derive V3 Options",
+        "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/options/derive-v3.ts",
+        "methodology": {
+          "UserFees": "Fees paid by users",
+          "Fees": "Fees paid by users",
+          "Revenue": "Treasury and token holders revenue",
+          "ProtocolRevenue": "Fees going to treasury",
+          "HoldersRevenue": "Fees going to governance token holders",
+          "SupplySideRevenue": "LPs revenue",
+          "NotionalVolume": "Notional value of options traded on Derive.",
+          "PremiumVolume": "Premium paid on options traded on Derive."
+        },
+        "defaultChartView": null,
+        "breakdownMethodology": null,
+        "unknownBreakdownMethodology": null
+      }
+    ],
+    "hasLabelBreakdown": false,
+    "defillamaId": "parent#lyra",
+    "displayName": "Derive",
+    "module": null,
+    "category": null,
+    "methodologyURL": null,
+    "methodology": null,
+    "forkedFrom": null,
+    "audits": null,
+    "audit_links": null,
+    "parentProtocol": null,
+    "previousNames": null,
+    "defaultChartView": null,
+    "doublecounted": null,
+    "breakdownMethodology": null,
+    "unknownBreakdownMethodology": null,
+    "slug": "derive",
+    "protocolType": "protocol",
+    "total24h": 10770412,
+    "total48hto24h": 11629676,
+    "total7d": 50313736,
+    "total30d": 185993483,
+    "total1y": 684099706,
+    "annualized1y": "685979100.7967033",
+    "totalAllTime": 937284255,
+    "totalDataChart": [
+      [
+        1793145600,
+        2789328
+      ],
+      [
+        1793232000,
+        5381412
+      ],
+      [
+        1793318400,
+        5361439
+      ],
+      [
+        1793404800,
+        667772
+      ],
+      [
+        1793491200,
+        445579
+      ],
+      [
+        1793577600,
+        1381725
+      ],
+      [
+        1793664000,
+        1945589
+      ],
+      [
+        1793750400,
+        2043601
+      ],
+      [
+        1793836800,
+        3997573
+      ],
+      [
+        1793923200,
+        1931925
+      ],
+      [
+        1794009600,
+        378508
+      ],
+      [
+        1794096000,
+        2070801
+      ],
+      [
+        1794182400,
+        18880505
+      ],
+      [
+        1794268800,
+        34157577
+      ],
+      [
+        1794355200,
+        2252409
+      ],
+      [
+        1794441600,
+        4436044
+      ],
+      [
+        1794528000,
+        5425696
+      ],
+      [
+        1794614400,
+        8169574
+      ],
+      [
+        1794700800,
+        3958489
+      ],
+      [
+        1794787200,
+        2239044
+      ],
+      [
+        1794873600,
+        2515893
+      ],
+      [
+        1794960000,
+        1481979
+      ],
+      [
+        1795046400,
+        2220199
+      ],
+      [
+        1795132800,
+        7138552
+      ],
+      [
+        1795219200,
+        13063599
+      ],
+      [
+        1795305600,
+        1522159
+      ],
+      [
+        1795392000,
+        10737369
+      ],
+      [
+        1795478400,
+        2479062
+      ],
+      [
+        1795564800,
+        6844239
+      ],
+      [
+        1795651200,
+        1481342
+      ],
+      [
+        1795737600,
+        926724
+      ],
+      [
+        1795824000,
+        798575
+      ],
+      [
+        1795910400,
+        2501408
+      ],
+      [
+        1795996800,
+        2086780
+      ],
+      [
+        1796083200,
+        2590187
+      ],
+      [
+        1796169600,
+        1229265
+      ],
+      [
+        1796256000,
+        9501414
+      ],
+      [
+        1796342400,
+        12506002
+      ],
+      [
+        1796428800,
+        11629676
+      ],
+      [
+        1796515200,
+        10770412
+      ]
+    ],
+    "change_1d": "-7.39",
+    "chainBreakdown": {
+      "Derive V3": {
+        "total24h": 10770412,
+        "total48hto24h": 11629676,
+        "totalLastFullDay": 10770412,
+        "total7d": 50313736,
+        "total14dto7d": 25768719,
+        "total30d": 185993483,
+        "total60dto30d": 71006612,
+        "total1y": 259650131,
+        "total7DaysAgo": 2501408,
+        "total30DaysAgo": 1931925,
+        "totalAllTime": 259650131,
+        "average1y": "713324.5357142857",
+        "monthlyAverage1y": "21713598.867142856",
+        "change_1d": "-7.39",
+        "change_7d": "330.57",
+        "change_1m": "457.5",
+        "change_7dover7d": "95.25",
+        "change_30dover30d": "161.94"
+      },
+      "Derive Chain": {
+        "total24h": null,
+        "total48hto24h": null,
+        "total1y": 424449575,
+        "totalAllTime": 625324237,
+        "average1y": "1166070.260989011",
+        "monthlyAverage1y": "35495178.744505495"
+      },
+      "OP Mainnet": {
+        "total24h": null,
+        "total48hto24h": null,
+        "totalAllTime": 40830880
+      },
+      "Arbitrum": {
+        "total24h": null,
+        "total48hto24h": null,
+        "totalAllTime": 11479007
+      }
+    }
+  },
+  "provenance": {
+    "provider": "defillama",
+    "endpoint": "GET /summary/options/derive",
+    "fetched_at": "2026-12-07T01:08:49.047221Z",
+    "explorer_url": null
+  },
+  "request": {
+    "path": "/summary/options/derive",
+    "params": {}
+  },
+  "capture_note": "Excerpt of actual response; lists trimmed for offline normalization; never an HTTP simulation."
+}

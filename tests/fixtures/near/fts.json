@@ -1,0 +1,98 @@
+{
+  "request": {
+    "operation": "fts",
+    "address": "wrap.near",
+    "limit": 3
+  },
+  "provenance": {
+    "provider": "nearblocks",
+    "endpoint": "GET /v3/accounts/wrap.near/ft-txns",
+    "fetched_at": "2026-12-06T23:11:33.622660Z",
+    "explorer_url": null
+  },
+  "data": {
+    "data": [
+      {
+        "affected_account_id": "wrap.near",
+        "block": {
+          "block_hash": "7yoWrtAqxWFoxAxABbG2CKNhp1avcAY66vSBwWaqWBwz",
+          "block_height": "225088781",
+          "block_timestamp": "1794992323838459789"
+        },
+        "block_timestamp": "1794992324359500905",
+        "cause": "TRANSFER",
+        "contract_account_id": "wrap.near",
+        "delta_amount": "300000000000000000000000",
+        "event_index": 5,
+        "event_type": 2,
+        "involved_account_id": "intents.near",
+        "meta": {
+          "contract": "wrap.near",
+          "decimals": 24,
+          "icon": null,
+          "name": "Wrapped NEAR fungible token",
+          "reference": null,
+          "symbol": "wNEAR"
+        },
+        "receipt_id": "4qhzNqsJjJGGz41E6L7VragFNeRQm8ntogigKVR36MMq",
+        "shard_id": 13,
+        "transaction_hash": "JUsW1szkTVqDDWvcirA5z464sj41s5u5jfHq8XLwVQP"
+      },
+      {
+        "affected_account_id": "wrap.near",
+        "block": {
+          "block_hash": "4B2a6URYR9YaH8a2tzxE9SzLxsEomgpVqGkmhhby9ugV",
+          "block_height": "224838319",
+          "block_timestamp": "1794844178273943559"
+        },
+        "block_timestamp": "1794844179526197762",
+        "cause": "TRANSFER",
+        "contract_account_id": "token.sweat",
+        "delta_amount": "6855000000000000",
+        "event_index": 1,
+        "event_type": 1,
+        "involved_account_id": "f92665c06520aacab3e56593c16ed6e955c57f994661908f8801b199127ff2b8",
+        "meta": {
+          "contract": "token.sweat",
+          "decimals": 18,
+          "icon": "data:image/svg+xml,%3Csvg viewBox='0 0 100 100' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='100' height='100' rx='50' fill='%23FF0D75'/%3E%3Cg clip-path='url(%23clip0_283_2788)'%3E%3Cpath d='M39.4653 77.5455L19.0089 40.02L35.5411 22.2805L55.9975 59.806L39.4653 77.5455Z' stroke='white' stroke-width='10'/%3E%3Cpath d='M66.0253 77.8531L45.569 40.3276L62.1012 22.5882L82.5576 60.1136L66.0253 77.8531Z' stroke='white' stroke-width='10'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0_283_2788'%3E%3Crect width='100' height='56' fill='white' transform='translate(0 22)'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E%0A",
+          "name": "SWEAT",
+          "reference": null,
+          "symbol": "SWEAT"
+        },
+        "receipt_id": "GFYGzZGJxBYQ9CzWEiM1Aek11sNwXw45DK9toNXCfhCX",
+        "shard_id": 12,
+        "transaction_hash": "8K1JRu6XL4oTxc1VKr4Jf8E2GjARFgUR1DaYgDNhhhEE"
+      },
+      {
+        "affected_account_id": "wrap.near",
+        "block": {
+          "block_hash": "44Z6uu27wkHze3q7YYtiqtgAnhfC2jWHCsEXhP6RreYx",
+          "block_height": "220266263",
+          "block_timestamp": "1792179712997393068"
+        },
+        "block_timestamp": "1792179714241023140",
+        "cause": "TRANSFER",
+        "contract_account_id": "token.sweat",
+        "delta_amount": "1197963000000000000",
+        "event_index": 3,
+        "event_type": 1,
+        "involved_account_id": "70f0b5924b94377eff1bebf6b8946d7325cfa247ae9b14df30f7c5ea0441d7a2",
+        "meta": {
+          "contract": "token.sweat",
+          "decimals": 18,
+          "icon": "data:image/svg+xml,%3Csvg viewBox='0 0 100 100' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='100' height='100' rx='50' fill='%23FF0D75'/%3E%3Cg clip-path='url(%23clip0_283_2788)'%3E%3Cpath d='M39.4653 77.5455L19.0089 40.02L35.5411 22.2805L55.9975 59.806L39.4653 77.5455Z' stroke='white' stroke-width='10'/%3E%3Cpath d='M66.0253 77.8531L45.569 40.3276L62.1012 22.5882L82.5576 60.1136L66.0253 77.8531Z' stroke='white' stroke-width='10'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0_283_2788'%3E%3Crect width='100' height='56' fill='white' transform='translate(0 22)'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E%0A",
+          "name": "SWEAT",
+          "reference": null,
+          "symbol": "SWEAT"
+        },
+        "receipt_id": "DRyfciem31Q3mciM3TSe7Joz5ioMYY2WMo41L1yKKdeg",
+        "shard_id": 12,
+        "transaction_hash": "2FWYLML5BrmnTDDTU3VkT2uNa43DDNpMTQSZzKF6BZtk"
+      }
+    ],
+    "meta": {
+      "next_page": "eyJpbmRleCI6Mywic2hhcmQiOjEyLCJ0aW1lc3RhbXAiOiIxNzkyMTc5NzE0MjQxMDIzMTQwIiwidHlwZSI6MX0="
+    }
+  }
+}

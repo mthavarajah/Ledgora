@@ -1,0 +1,198 @@
+{
+  "request": {
+    "operation": "trc20",
+    "address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+    "limit": 3
+  },
+  "provenance": {
+    "provider": "tronscan",
+    "endpoint": "GET /token_trc20/transfers",
+    "fetched_at": "2026-12-06T23:11:20.206531Z",
+    "explorer_url": null
+  },
+  "data": {
+    "total": 127,
+    "contractInfo": {
+      "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5": {
+        "isToken": true,
+        "tag1": "Staked TRX Token",
+        "tag1Url_level": 1,
+        "tag1Url": "justlend.org",
+        "name": "STRXProxy",
+        "risk": false,
+        "publicTagDesc": "The JustLend Staked TRX Contract issues sTRX token and rewards for staked TRX. The assets in the contract are the assets participated by many users and do not belong to a specific entity.",
+        "vip": true,
+        "publicTag": "Staked TRX Token"
+      }
+    },
+    "rangeTotal": 127,
+    "token_transfers": [
+      {
+        "transaction_id": "d13bbc5e30e2e69e211e4a0336c89bd0f322d8ee3a5434d4b6decbad136d8ff3",
+        "status": 0,
+        "block_ts": 1791243852000,
+        "from_address": "TQctTcUFRhu92nbdM61CWK12LbG2NrHj2H",
+        "to_address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+        "block": 86857050,
+        "contract_address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+        "quant": "98837100000000000000",
+        "approval_amount": "0",
+        "event_type": "Transfer",
+        "confirmed": true,
+        "contractRet": "SUCCESS",
+        "finalResult": "SUCCESS",
+        "tokenType2": "trc20",
+        "tokenInfo": {
+          "tokenId": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+          "tokenAbbr": "sTRX",
+          "tokenName": "Staked TRX",
+          "tokenDecimal": 18,
+          "tokenCanShow": 1,
+          "tokenType": "trc20",
+          "tokenLogo": "https://static.tronscan.org/production/upload/logo/new/TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5.png",
+          "tokenLevel": "2",
+          "issuerAddr": "TZHPiv9dNUZ9s8XLn5ihVvYc8GHFbwEAeM",
+          "vip": true
+        },
+        "fromAddressIsContract": false,
+        "from_address_tag": {
+          "from_address_tag_logo": ""
+        },
+        "toAddressIsContract": true,
+        "to_address_tag": {
+          "to_address_tag": "Staked TRX Token"
+        },
+        "trigger_info": {
+          "method": "transfer(address _recipient,uint256 _amount)",
+          "data": "a9059cbb000000000000000000000000c64e69acde1c7b16c2a3efcdbbdaa96c3644c2b30000000000000000000000000000000000000000000000055ba3eac9e1c2c000",
+          "parameter": {
+            "_recipient": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+            "_amount": "98837100000000000000"
+          },
+          "methodName": "transfer",
+          "contract_address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+          "call_value": 0
+        },
+        "revert": false,
+        "contract_type": "trc20",
+        "riskTransaction": false
+      },
+      {
+        "transaction_id": "671c6c869e1e3c5e68cef7b6405b6555304369a4e271bc2fda9c28d96825eee5",
+        "status": 0,
+        "block_ts": 1789966425000,
+        "from_address": "TKwK3SzSDYvSgDMUUiN8WTjC4PyLgzN8Uf",
+        "to_address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+        "block": 86431384,
+        "contract_address": "TQ3RmfMdxJ58GTJHJtYf2vjDTbh2AZf5ko",
+        "quant": "8000000000000000000",
+        "approval_amount": "0",
+        "event_type": "Transfer",
+        "confirmed": true,
+        "contractRet": "SUCCESS",
+        "finalResult": "SUCCESS",
+        "tokenType2": "trc20",
+        "tokenInfo": {
+          "tokenId": "TQ3RmfMdxJ58GTJHJtYf2vjDTbh2AZf5ko",
+          "tokenAbbr": "@zapzee",
+          "tokenName": "ZapZee.io",
+          "tokenDecimal": 18,
+          "tokenCanShow": 1,
+          "tokenType": "trc20",
+          "tokenLogo": "https://static.tronscan.org/production/upload/logo/new/TQ3RmfMdxJ58GTJHJtYf2vjDTbh2AZf5ko.jpeg?t=1789965237952",
+          "tokenLevel": "3",
+          "issuerAddr": "TKwK3SzSDYvSgDMUUiN8WTjC4PyLgzN8Uf",
+          "vip": false
+        },
+        "fromAddressIsContract": false,
+        "from_address_tag": {
+          "from_address_tag_logo": ""
+        },
+        "toAddressIsContract": true,
+        "to_address_tag": {
+          "to_address_tag_logo": "",
+          "to_address_tag": "Staked TRX Token"
+        },
+        "trigger_info": {
+          "method": "batchTransferSameEventOnly(address[] recipients,uint256 amountPerRecipient)",
+          "data": "0bc220bb00000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000006f05b59d3b200000000000000000000000000000000000000000000000000000000000000000002a000000000000000000000000bcad8025010a73291019953d0457680953e60c21000000000000000000000000f7c3feccb6461aab0fd25f61d9560645b08228cb000000000000000000000000adb950581c7e9d5ad70c83664a3fe6bc67e45c8d0000000000000000000000007fdbd9f32f45503e293a9333bf8f230eb2a9131c000000000000000000000000ee6b044882a3ea9ae985f966f11dcefa99d9fc00000000000000000000000000c44f0fd69b6352d73d3f1735bcd34b396366784b000000000000000000000000b06b4139895c9f51c967c9f3d9089ca721e8e34c00000000000000000000000092f9e324b4ebfc646fe7ca146bb8f0911a7d552b0000000000000000000000004e38268e3fc8d9c632791372ef782feb305cde370000000000000000000000003015b16fa82a73af92c1bda42079e2da44f14900000000000000000000000000313bd9f0dc4e4b2a787470b8dea27e58be82fc53000000000000000000000000d3682962027e721c5247a9faf7865fe4a71d5438000000000000000000000000818d1448da95ea0f0aab91fcb1223335f8c2404300000000000000000000000009c27aed0ca1bbc408f6cc3e875844cdef1dc2520000000000000000000000004cef54dfe8053a3216eef32e5618c7527728c9b9000000000000000000000000b20fa83a5c80e602c20affbacb80a92eef1286150000000000000000000000002b1e3be0c1ad45620abb5e45c1576c8e8ad2dedc000000000000000000000000343f38a02cafc5fcb7f7d223d7557266616cbf86000000000000000000000000445019760058392e413f998794310eaee02fbfa8000000000000000000000000751ecfb083bd83124ffc29a8176bdf154914e6da0000000000000000000000002f8e8202d2debb358a25d4ed9c15c74ba6e2f1d3000000000000000000000000070c41efc912ed115167679b15f7e8bc771488a4000000000000000000000000aba9a32d76c501f8e8a8eb335bbd4e63ecc4db7e000000000000000000000000d29eaa18ae92a2d12b7d233a57798bf9d5469328000000000000000000000000a2a859bb4d83dd0b00219909a1d842596e3c194d0000000000000000000000007ab50f22c0a4b6bbf6b1ff5bd455b096401d04f50000000000000000000000007b9edd6e2976d6db519938526eeadeec1aa3280c0000000000000000000000006150319ca521d6e52078ca223077f2814052eb20000000000000000000000000aa712bf84f52496523688597dffba355cc388ea5000000000000000000000000f38939f2fcdeb65a3439f92353531dbe316df52a000000000000000000000000c64e69acde1c7b16c2a3efcdbbdaa96c3644c2b3000000000000000000000000891cdb91d149f23b1a45d9c5ca78a88d0cb44c18000000000000000000000000bb1712d44d09feee51d071219b4c5d9792b76b29000000000000000000000000e28b3cfd4e0e909077821478e9fcb86b84be786e0000000000000000000000002c7c9963111905d29eb8da37d28b0f53a7bb5c28000000000000000000000000e8f190615f76ded8dc1d92487ac5b459b1e2d43900000000000000000000000099ab9df0bab6385c5ecade8b0f7a7e914502f6fc000000000000000000000000ecdade40a07d858f45bd77e487ac40a852db0c790000000000000000000000005245db48265d9551b7b40377c0a5c1be1f11f2b70000000000000000000000004aab0c7945da56434110cba4944300da9a9d6d1c000000000000000000000000afbc53ffe33ef85655431fbebd9f2dc5221222b60000000000000000000000004e6ed6c33ab0f8fd0fd678fc2828df1b7eb6deb6",
+          "parameter": {
+            "recipients": "0xbcad8025010a73291019953d0457680953e60c21\n0xf7c3feccb6461aab0fd25f61d9560645b08228cb\n0xadb950581c7e9d5ad70c83664a3fe6bc67e45c8d\n0x7fdbd9f32f45503e293a9333bf8f230eb2a9131c\n0xee6b044882a3ea9ae985f966f11dcefa99d9fc00\n0xc44f0fd69b6352d73d3f1735bcd34b396366784b\n0xb06b4139895c9f51c967c9f3d9089ca721e8e34c\n0x92f9e324b4ebfc646fe7ca146bb8f0911a7d552b\n0x4e38268e3fc8d9c632791372ef782feb305cde37\n0x3015b16fa82a73af92c1bda42079e2da44f14900\n0x313bd9f0dc4e4b2a787470b8dea27e58be82fc53\n0xd3682962027e721c5247a9faf7865fe4a71d5438\n0x818d1448da95ea0f0aab91fcb1223335f8c24043\n0x09c27aed0ca1bbc408f6cc3e875844cdef1dc252\n0x4cef54dfe8053a3216eef32e5618c7527728c9b9\n0xb20fa83a5c80e602c20affbacb80a92eef128615\n0x2b1e3be0c1ad45620abb5e45c1576c8e8ad2dedc\n0x343f38a02cafc5fcb7f7d223d7557266616cbf86\n0x445019760058392e413f998794310eaee02fbfa8\n0x751ecfb083bd83124ffc29a8176bdf154914e6da\n0x2f8e8202d2debb358a25d4ed9c15c74ba6e2f1d3\n0x070c41efc912ed115167679b15f7e8bc771488a4\n0xaba9a32d76c501f8e8a8eb335bbd4e63ecc4db7e\n0xd29eaa18ae92a2d12b7d233a57798bf9d5469328\n0xa2a859bb4d83dd0b00219909a1d842596e3c194d\n0x7ab50f22c0a4b6bbf6b1ff5bd455b096401d04f5\n0x7b9edd6e2976d6db519938526eeadeec1aa3280c\n0x6150319ca521d6e52078ca223077f2814052eb20\n0xaa712bf84f52496523688597dffba355cc388ea5\n0xf38939f2fcdeb65a3439f92353531dbe316df52a\n0xc64e69acde1c7b16c2a3efcdbbdaa96c3644c2b3\n0x891cdb91d149f23b1a45d9c5ca78a88d0cb44c18\n0xbb1712d44d09feee51d071219b4c5d9792b76b29\n0xe28b3cfd4e0e909077821478e9fcb86b84be786e\n0x2c7c9963111905d29eb8da37d28b0f53a7bb5c28\n0xe8f190615f76ded8dc1d92487ac5b459b1e2d439\n0x99ab9df0bab6385c5ecade8b0f7a7e914502f6fc\n0xecdade40a07d858f45bd77e487ac40a852db0c79\n0x5245db48265d9551b7b40377c0a5c1be1f11f2b7\n0x4aab0c7945da56434110cba4944300da9a9d6d1c\n0xafbc53ffe33ef85655431fbebd9f2dc5221222b6\n0x4e6ed6c33ab0f8fd0fd678fc2828df1b7eb6deb6",
+            "amountPerRecipient": "8000000000000000000"
+          },
+          "methodName": "batchTransferSameEventOnly",
+          "contract_address": "TQ3RmfMdxJ58GTJHJtYf2vjDTbh2AZf5ko",
+          "call_value": 0
+        },
+        "revert": false,
+        "contract_type": "trc20",
+        "riskTransaction": true
+      },
+      {
+        "transaction_id": "4e49146b3ee29f66ab505a83c2a7bcf709d3844bfd3837399ac062604fd67b7c",
+        "status": 0,
+        "block_ts": 1782952554000,
+        "from_address": "TF2o9ALL19F2LDk5kXf2tTmAHK3UjUgaWX",
+        "to_address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5",
+        "block": 84094260,
+        "contract_address": "TGz8gG7rn5n129Jci5AvABaEHHJCamLr4B",
+        "quant": "100000000000000000000000000000000",
+        "approval_amount": "0",
+        "event_type": "Transfer",
+        "confirmed": true,
+        "contractRet": "SUCCESS",
+        "finalResult": "SUCCESS",
+        "tokenType2": "trc20",
+        "tokenInfo": {
+          "tokenId": "TGz8gG7rn5n129Jci5AvABaEHHJCamLr4B",
+          "tokenAbbr": "USDT",
+          "tokenName": "Tether Tron USDT",
+          "tokenDecimal": 18,
+          "tokenCanShow": 3,
+          "tokenType": "trc20",
+          "tokenLogo": "https://static.tronscan.org/production/upload/logo/default.png",
+          "tokenLevel": "4",
+          "issuerAddr": "TF2o9ALL19F2LDk5kXf2tTmAHK3UjUgaWX",
+          "vip": false
+        },
+        "fromAddressIsContract": false,
+        "from_address_tag": {
+          "from_address_tag_logo": ""
+        },
+        "toAddressIsContract": true,
+        "to_address_tag": {
+          "to_address_tag_logo": "",
+          "to_address_tag": "Staked TRX Token"
+        },
+        "trigger_info": {
+          "method": "transfer(address to,uint256 amount)",
+          "data": "a9059cbb000000000000000000000041c64e69acde1c7b16c2a3efcdbbdaa96c3644c2b300000000000000000000000000000000000004ee2d6d415b85acef8100000000",
+          "parameter": {
+            "amount": "100000000000000000000000000000000",
+            "to": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5"
+          },
+          "methodName": "transfer",
+          "contract_address": "TGz8gG7rn5n129Jci5AvABaEHHJCamLr4B",
+          "call_value": 0
+        },
+        "revert": false,
+        "contract_type": "trc20",
+        "riskTransaction": true
+      }
+    ],
+    "normalAddressInfo": {
+      "TQctTcUFRhu92nbdM61CWK12LbG2NrHj2H": {
+        "risk": false
+      },
+      "TKwK3SzSDYvSgDMUUiN8WTjC4PyLgzN8Uf": {
+        "risk": false
+      },
+      "TF2o9ALL19F2LDk5kXf2tTmAHK3UjUgaWX": {
+        "risk": false
+      },
+      "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5": {
+        "risk": false
+      }
+    }
+  }
+}

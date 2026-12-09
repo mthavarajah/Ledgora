@@ -1,0 +1,18 @@
+{
+  "data": {
+    "coins": {
+      "coingecko:ethereum": "6.736917541413429"
+    }
+  },
+  "provenance": {
+    "provider": "defillama",
+    "endpoint": "GET /percentage/coingecko:ethereum",
+    "fetched_at": "2026-12-07T01:08:33.387594Z",
+    "explorer_url": null
+  },
+  "request": {
+    "path": "/percentage/coingecko:ethereum",
+    "params": {}
+  },
+  "capture_note": "Excerpt of actual response; lists trimmed for offline normalization; never an HTTP simulation."
+}

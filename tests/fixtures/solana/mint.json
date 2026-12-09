@@ -1,0 +1,39 @@
+{
+  "request": {
+    "method": "getAccountInfo",
+    "address": "So11111111111111111111111111111111111111112"
+  },
+  "provenance": {
+    "provider": "solana_rpc",
+    "endpoint": "getAccountInfo",
+    "fetched_at": "2026-12-06T18:02:29.730229Z",
+    "explorer_url": null
+  },
+  "data": {
+    "context": {
+      "apiVersion": "4.5.0-rc.1",
+      "slot": 478275457
+    },
+    "value": {
+      "data": {
+        "parsed": {
+          "info": {
+            "decimals": 9,
+            "freezeAuthority": null,
+            "isInitialized": true,
+            "mintAuthority": null,
+            "supply": "0"
+          },
+          "type": "mint"
+        },
+        "program": "spl-token",
+        "space": 82
+      },
+      "executable": false,
+      "lamports": 1938999914401,
+      "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "rentEpoch": 18446744073709551615,
+      "space": 82
+    }
+  }
+}
